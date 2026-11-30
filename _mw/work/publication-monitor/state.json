@@ -14,9 +14,9 @@
     },
     "budget_all": {
       "first_seen_at": "2026-11-10T16:19:48Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:32Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_29_Budget_all.xlsx",
-      "sha256": "6031546c293a5c0a5dbbd9e2b4aa539994d9a7ce9b00661c3cc03b876cefe4c9"
+      "sha256": "1358d9d07a75bdbe6aed50cc4b1b774014d85f298d24aea1c5b0b06688a642e3"
     },
     "corp_debt_a": {
       "first_seen_at": "2026-11-10T16:19:20Z",
@@ -80,33 +80,33 @@
     },
     "dep_corp": {
       "first_seen_at": "2026-11-10T16:19:41Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:23Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_05_Dep_corp.xlsx",
-      "sha256": "714ca872d9ff2d3ef2996e6311147fe13907fe83572e033a292ba310c15b33b5"
+      "sha256": "d391380048d86b668f6c0966d27d4caa63f4177bbf13713694d3e73b6b69656e"
     },
     "dep_entrepreneur": {
       "first_seen_at": "2026-11-10T16:19:46Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:29Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_07_Dep_enterpreneur.xlsx",
-      "sha256": "3bf595e73ea44b894024461161d8ae424372e42ea7016ae6f414af9204194b52"
+      "sha256": "c8d224aa2fe7c7c4072d151cbfa90533e2482ac732f1b88309842924bdb795a7"
     },
     "dep_ind": {
       "first_seen_at": "2026-11-10T16:19:42Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:25Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_06_Dep_ind.xlsx",
-      "sha256": "213955aaded94ed6ab09a0ed669e625b93d1f0d93d2f86b2e909c7468eb65381"
+      "sha256": "f4cb9f62c645b2303b641dd923b8dc90976d8965092a37ec813bc79b28d2fe4d"
     },
     "dep_ind_no_escrow": {
       "first_seen_at": "2026-11-10T16:19:43Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:27Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx",
-      "sha256": "b35ad9f3e8d01372cbf07a60bbc8d278a7eff768dd4257a28d1f740ae79d3876"
+      "sha256": "9485e1696606a99409dcafdd814e840308e62d41ae322afbce5f20022bff782d"
     },
     "escrow_accounts": {
       "first_seen_at": "2026-11-10T16:19:48Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:31Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_28_Escrow_accounts.xlsx",
-      "sha256": "142b27e406beec9954b37385b441d082e0a8891aa330186f93186a6ea037066e"
+      "sha256": "39e506ae4c4be4ae86eb65670231e923164521e931e5b53a1ba5e6fa69529b97"
     },
     "exchange_rate": {
       "first_seen_at": "2026-11-10T16:23:30Z",
@@ -116,21 +116,21 @@
     },
     "funds_all": {
       "first_seen_at": "2026-11-10T16:19:37Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:16Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_01_Funds_all.xlsx",
-      "sha256": "e76062dc62b42206d7a237e538c62c7d43d7097f9b062ad55a29ea6554380ff7"
+      "sha256": "c42ed23667afba4fb223f037f535438f7f596e00abb8e19cda078c87957daf85"
     },
     "funds_clients": {
       "first_seen_at": "2026-11-10T16:19:38Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:18Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_02_Funds_clients.xlsx",
-      "sha256": "4297c76b5575ed9635ff202f9d9309cf820e63bd487dfcc81e268ebd747bcea3"
+      "sha256": "030931018768531960e0a324cc46eebb7be16981149369e7c03f491d045afe1a"
     },
     "funds_org": {
       "first_seen_at": "2026-11-10T16:19:40Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:21Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Borrowings/02_04_Funds_org.xlsx",
-      "sha256": "ea542abf995e0eccc524a582e8694ebe199c5721098a1e78f71dec7fcffd46f9"
+      "sha256": "719a9b30f3b7c6bb5c0974bb1f33ac38a3cbd30e7ca8bfc8e609f3a45621ecf5"
     },
     "households_bm": {
       "first_seen_at": "2026-11-10T16:23:26Z",
@@ -170,39 +170,39 @@
     },
     "mortgage_debt": {
       "first_seen_at": "2026-11-10T16:19:11Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:28:55Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Mortgage/02_14_Debt_mortgage.xlsx",
-      "sha256": "c9331e7c16d12730aaa9c70180669097760aeb7d5d1860f72d22f92ccc27005c"
+      "sha256": "2057cb07b24a0e53157240daa22d28d5d0ad68882c2021bfd68a85059394e689"
     },
     "mortgage_debt_ind": {
       "first_seen_at": "2026-11-10T16:19:10Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:28:52Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Mortgage/02_05_Debt_ind.xlsx",
-      "sha256": "4bc8e551dc82e1a3cf4e3fa9878aec8e3e52ca0d9a7b0a08c3105364bc675346"
+      "sha256": "fc0251d08967ef325258a2df32210aec0e0d268f1749c87b187f47c005ebe43c"
     },
     "mortgage_full": {
       "first_seen_at": "2026-11-10T16:19:15Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:00Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Mortgage/02_02_Mortgage.xlsx",
-      "sha256": "6bc0041be01a6f4d0cb862aef6f3f8967d0465450ed189e85b82fd2c24797842"
+      "sha256": "86f9a4ff8dd40c640dfb390a3b298eeaf9a95900c98bb752cb78a5fa40b06522"
     },
     "mortgage_ihc": {
       "first_seen_at": "2026-11-10T16:19:14Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:28:59Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/banksector/mortgage/02_41_Mortgage_ihc.xlsx",
-      "sha256": "89ffbc4822f7232e3775b37525e9d1009b1b613517786bb9397dbc1be6eb4b87"
+      "sha256": "8419066c08a63a211114e6781358d9771f85307ddff30a0cce0238596f7bf9b4"
     },
     "mortgage_scpa_debt": {
       "first_seen_at": "2026-11-10T16:19:13Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:28:57Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Mortgage/02_18_Debt_scpa_mortgage.xlsx",
-      "sha256": "bad9f9094d66ccd4d5c5f598d8f46a0f5dc465d954921e429cc9a9fd42e06f01"
+      "sha256": "14abedab1a191624ff819efc7fd1c3e8a48866297b82c0c92435f86ee07213e9"
     },
     "mortgage_scpa_full": {
       "first_seen_at": "2026-11-10T16:19:16Z",
-      "last_change_at": null,
+      "last_change_at": "2026-11-30T17:29:02Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Mortgage/02_03_Scpa_mortgage.xlsx",
-      "sha256": "7bfdbedb06f4a26c4d8b88963b609b7ca546ca9a48692df4cc4df5524ce597f4"
+      "sha256": "7c75d7df657dc5634b89790b5cdfd2d63af62dfa1c9801ba2c2afc89fb72b975"
     },
     "obs_table_20s": {
       "first_seen_at": "2026-11-10T16:20:01Z",
