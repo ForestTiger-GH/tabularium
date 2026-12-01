@@ -6,6 +6,7 @@
 
 - [`organizations/`](organizations/) — populations and registries of organizational and entrepreneurial units.
 - [`banking/`](banking/) — banking service infrastructure.
+- [`ifrs/`](ifrs/) — directly reported financial observations from IFRS disclosures.
 
 Selected untouched source files live in [`originals/`](../originals/); source-faithful AI-readable publications and source bridges live in [`scrolls/`](../scrolls/). Link a flake to either local layer only when the supporting artifact is actually retained there. Direct external captures need no invented archived-source link: retrieval rules remain in collector code.
 
