@@ -19,7 +19,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 |---|---:|---|
 | АКБАРС | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АКБАРС_2026М6_МСФО.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/АКБАРС_2026М6_ЭМИТЕНТ.md) |
 | АКБАРС | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/АКБАРС_2025М12_ГОДОВОЙ.md) |
-| АЛЬФАБАНК | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АЛЬФАБАНК_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/АЛЬФАБАНК_2026М6_РСБУ.md) |
+| АЛЬФАБАНК | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АЛЬФАБАНК_2026М9_МСФО.md) |
+| АЛЬФАБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/АЛЬФАБАНК_2026М6_РСБУ.md) |
 | АЛЬФАБАНК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/АЛЬФАБАНК_2025М12_ГОДОВОЙ.md)<br>[ГОДОВОЙ_ESG](../scrolls/russia/corporate-disclosures/annual-reports/АЛЬФАБАНК_2025М12_ГОДОВОЙ_ESG.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/АЛЬФАБАНК_2025М12_ЭМИТЕНТ.md) |
 | АФКСИСТЕМА | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АФКСИСТЕМА_2026М6_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АФКСИСТЕМА_2026М6_МСФО_ПРЕЗ.md)<br>[МСФО_РЕЛИЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/АФКСИСТЕМА_2026М6_МСФО_РЕЛИЗ.md) |
 | АФКСИСТЕМА | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/АФКСИСТЕМА_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/АФКСИСТЕМА_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/АФКСИСТЕМА_2025М12_ЭМИТЕНТ.md) |
@@ -29,7 +30,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | БАНКДОМРФ | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/БАНКДОМРФ_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/БАНКДОМРФ_2026М6_ЭМИТЕНТ.md) |
 | БАНКДОМРФ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/БАНКДОМРФ_2025М12_ГОДОВОЙ.md) |
 | БАНКДОМРФ | 2024М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/БАНКДОМРФ_2024М12_ESG.md) |
-| БСПБ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/БСПБ_2026М6_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/БСПБ_2026М6_МСФО_ПРЕЗ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/БСПБ_2026М6_ЭМИТЕНТ.md) |
+| БСПБ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/БСПБ_2026М9_МСФО.md) |
+| БСПБ | 2026М6 | [МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/БСПБ_2026М6_МСФО_ПРЕЗ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/БСПБ_2026М6_ЭМИТЕНТ.md) |
 | БСПБ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/БСПБ_2025М12_ГОДОВОЙ.md) |
 | ВАЙЛДБЕРРИЗ | 2025М12 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ВАЙЛДБЕРРИЗ_2025М12_РСБУ.md)<br>[РСБУ_КОММЕНТ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ВАЙЛДБЕРРИЗ_2025М12_РСБУ_КОММЕНТ.md) |
 | ВББАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ВББАНК_2026М6_РСБУ.md) |
@@ -42,7 +44,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | ГАЗПРОМ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ГАЗПРОМ_2026М6_МСФО.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ГАЗПРОМ_2026М6_ЭМИТЕНТ.md) |
 | ГАЗПРОМ | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/ГАЗПРОМ_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ГАЗПРОМ_2025М12_ГОДОВОЙ.md) |
 | ГЛОРАКС | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ГЛОРАКС_2026М6_МСФО.md) |
-| ГПБ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ГПБ_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ГПБ_2026М6_РСБУ.md) |
+| ГПБ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ГПБ_2026М9_МСФО.md) |
+| ГПБ | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ГПБ_2026М6_РСБУ.md) |
 | ГПБ | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/ГПБ_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ГПБ_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ГПБ_2025М12_ЭМИТЕНТ.md) |
 | ДОМРФ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ДОМРФ_2026М9_МСФО.md)<br>[МСФО_ЗВОНОК](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ДОМРФ_2026М9_МСФО_ЗВОНОК.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ДОМРФ_2026М9_МСФО_ПРЕЗ.md)<br>[МСФО_РЕЛИЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ДОМРФ_2026М9_МСФО_РЕЛИЗ.md) |
 | ДОМРФ | 2026М6 | [ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ДОМРФ_2026М6_ЭМИТЕНТ.md) |
@@ -53,7 +56,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | ЛСР | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ЛСР_2026М6_МСФО.md) |
 | МАТЬИДИТЯ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МАТЬИДИТЯ_2026М6_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МАТЬИДИТЯ_2026М6_МСФО_ПРЕЗ.md)<br>[МСФО_РЕЛИЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МАТЬИДИТЯ_2026М6_МСФО_РЕЛИЗ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МАТЬИДИТЯ_2026М6_ЭМИТЕНТ.md) |
 | МАТЬИДИТЯ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/МАТЬИДИТЯ_2025М12_ГОДОВОЙ.md) |
-| МКБ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МКБ_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/МКБ_2026М6_РСБУ.md) |
+| МКБ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МКБ_2026М9_МСФО.md) |
+| МКБ | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/МКБ_2026М6_РСБУ.md) |
 | МКБ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/МКБ_2025М12_ГОДОВОЙ.md)<br>[ГОДОВОЙ_ПРЕЗ](../scrolls/russia/corporate-disclosures/annual-reports/МКБ_2025М12_ГОДОВОЙ_ПРЕЗ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МКБ_2025М12_ЭМИТЕНТ.md) |
 | МКБ | 2024М12 | [МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2024/МКБ_2024М12_МСФО_ПРЕЗ.md) |
 | МОСБИРЖА | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МОСБИРЖА_2026М6_МСФО.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МОСБИРЖА_2026М6_ЭМИТЕНТ.md) |
@@ -62,16 +66,20 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | МСПБАНК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/МСПБАНК_2025М12_ГОДОВОЙ.md) |
 | МТС | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МТС_2026М6_МСФО.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МТС_2026М6_ЭМИТЕНТ.md) |
 | МТС | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/МТС_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/МТС_2025М12_ГОДОВОЙ.md) |
-| МТСБАНК | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МТСБАНК_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/МТСБАНК_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МТСБАНК_2026М6_ЭМИТЕНТ.md) |
+| МТСБАНК | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МТСБАНК_2026М9_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МТСБАНК_2026М9_МСФО_ПРЕЗ.md)<br>[МСФО_СТРАТ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/МТСБАНК_2026М9_МСФО_СТРАТ.md) |
+| МТСБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/МТСБАНК_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/МТСБАНК_2026М6_ЭМИТЕНТ.md) |
 | МТСБАНК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/МТСБАНК_2025М12_ГОДОВОЙ.md) |
 | ОАК | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОАК_2026М6_МСФО.md) |
 | ОАК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ОАК_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ОАК_2025М12_ЭМИТЕНТ.md) |
-| ОЗОН | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОЗОН_2026М6_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОЗОН_2026М6_МСФО_ПРЕЗ.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ОЗОН_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ОЗОН_2026М6_ЭМИТЕНТ.md) |
+| ОЗОН | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОЗОН_2026М9_МСФО.md) |
+| ОЗОН | 2026М6 | [МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОЗОН_2026М6_МСФО_ПРЕЗ.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ОЗОН_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ОЗОН_2026М6_ЭМИТЕНТ.md) |
 | ОЗОН | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ОЗОН_2025М12_ГОДОВОЙ.md) |
 | ОЗОНБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ОЗОНБАНК_2026М6_РСБУ.md) |
-| ОТПБАНК | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОТПБАНК_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ОТПБАНК_2026М6_РСБУ.md) |
+| ОТПБАНК | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ОТПБАНК_2026М9_МСФО.md) |
+| ОТПБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ОТПБАНК_2026М6_РСБУ.md) |
 | ОТПБАНК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ОТПБАНК_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ОТПБАНК_2025М12_ЭМИТЕНТ.md) |
-| ПСБ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ПСБ_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ПСБ_2026М6_РСБУ.md) |
+| ПСБ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ПСБ_2026М9_МСФО.md) |
+| ПСБ | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ПСБ_2026М6_РСБУ.md) |
 | ПСБ | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/ПСБ_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ПСБ_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ПСБ_2025М12_ЭМИТЕНТ.md) |
 | РВБ | 2025М12 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/РВБ_2025М12_РСБУ.md)<br>[РСБУ_КОММЕНТ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/РВБ_2025М12_РСБУ_КОММЕНТ.md) |
 | РЖД | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/РЖД_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/РЖД_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/РЖД_2026М6_ЭМИТЕНТ.md) |
@@ -81,7 +89,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | РСХБ | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/РСХБ_2026М9_МСФО.md) |
 | РСХБ | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/РСХБ_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/РСХБ_2026М6_ЭМИТЕНТ.md) |
 | РСХБ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/РСХБ_2025М12_ГОДОВОЙ.md) |
-| САМОЛЕТ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/САМОЛЕТ_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/САМОЛЕТ_2026М6_РСБУ.md) |
+| САМОЛЕТ | 2026М9 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/САМОЛЕТ_2026М9_РСБУ.md) |
+| САМОЛЕТ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/САМОЛЕТ_2026М6_МСФО.md) |
 | САМОЛЕТ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/САМОЛЕТ_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/САМОЛЕТ_2025М12_ЭМИТЕНТ.md) |
 | СБЕР | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/СБЕР_2026М9_МСФО.md)<br>[МСФО_ПРЕЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/СБЕР_2026М9_МСФО_ПРЕЗ.md)<br>[МСФО_РЕЛИЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/СБЕР_2026М9_МСФО_РЕЛИЗ.md) |
 | СБЕР | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/СБЕР_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/СБЕР_2026М6_ЭМИТЕНТ.md) |
@@ -94,7 +103,8 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | СОВКОМФЛОТ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/СОВКОМФЛОТ_2025М12_ГОДОВОЙ.md) |
 | СПББИРЖА | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/СПББИРЖА_2026М6_МСФО.md) |
 | СПББИРЖА | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/СПББИРЖА_2025М12_ГОДОВОЙ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/СПББИРЖА_2025М12_ЭМИТЕНТ.md) |
-| ТБАНК | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ТБАНК_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ТБАНК_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ТБАНК_2026М6_ЭМИТЕНТ.md) |
+| ТБАНК | 2026М9 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ТБАНК_2026М9_МСФО.md) |
+| ТБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ТБАНК_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ТБАНК_2026М6_ЭМИТЕНТ.md) |
 | ТБАНК | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ТБАНК_2025М12_ГОДОВОЙ.md) |
 | ТИНЬКОФФБАНК | 2023М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ТИНЬКОФФБАНК_2023М12_ГОДОВОЙ.md) |
 | ТКСХОЛДИНГ | 2023М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ТКСХОЛДИНГ_2023М12_ГОДОВОЙ.md) |
@@ -105,6 +115,7 @@ Included routes: Russian financial reporting, annual reports, and issuer reports
 | УРАЛСИБ | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/УРАЛСИБ_2026М6_МСФО.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/УРАЛСИБ_2026М6_ЭМИТЕНТ.md) |
 | УРАЛСИБ | 2025М12 | [ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/УРАЛСИБ_2025М12_ГОДОВОЙ.md) |
 | ЭТАЛОН | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ЭТАЛОН_2026М6_МСФО.md) |
+| ЯНДЕКС | 2026М9 | [МСФО_РЕЛИЗ](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ЯНДЕКС_2026М9_МСФО_РЕЛИЗ.md) |
 | ЯНДЕКС | 2026М6 | [МСФО](../scrolls/russia/corporate-disclosures/financial-reporting/ifrs/2026/ЯНДЕКС_2026М6_МСФО.md)<br>[РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ЯНДЕКС_2026М6_РСБУ.md)<br>[ЭМИТЕНТ](../scrolls/russia/corporate-disclosures/issuer-reports/ЯНДЕКС_2026М6_ЭМИТЕНТ.md) |
 | ЯНДЕКС | 2025М12 | [ESG](../scrolls/russia/corporate-disclosures/annual-reports/ЯНДЕКС_2025М12_ESG.md)<br>[ГОДОВОЙ](../scrolls/russia/corporate-disclosures/annual-reports/ЯНДЕКС_2025М12_ГОДОВОЙ.md) |
 | ЯНДЕКСБАНК | 2026М6 | [РСБУ](../scrolls/russia/corporate-disclosures/financial-reporting/ras/ЯНДЕКСБАНК_2026М6_РСБУ.md) |
