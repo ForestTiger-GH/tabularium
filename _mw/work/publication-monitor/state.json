@@ -134,15 +134,15 @@
     },
     "households_bm": {
       "first_seen_at": "2026-11-10T16:23:26Z",
-      "last_change_at": null,
-      "resolved_url": "https://www.cbr.ru/vfs/statistics/households/households_bm.xlsx",
-      "sha256": "5a674ae4bd0acf836889e2aff216c5b3c75c2e522a63582da3b89c600291abb0"
+      "last_change_at": "2026-12-04T19:25:48Z",
+      "resolved_url": "https://cbr.ru/vfs/statistics/households/households_bm.xlsx",
+      "sha256": "b10be179e7d67dbd92df3cba06a56f30a88110c97902047e047c0d9ea321fc8e"
     },
     "households_om": {
       "first_seen_at": "2026-11-10T16:23:28Z",
-      "last_change_at": null,
-      "resolved_url": "https://www.cbr.ru/vfs/statistics/households/households_om.xlsx",
-      "sha256": "f48a0e4e74c4e61977353fe9caf6aaa362baa95aa8b9ae73dc1a69deea38e7f9"
+      "last_change_at": "2026-12-04T19:25:50Z",
+      "resolved_url": "https://cbr.ru/vfs/statistics/households/households_om.xlsx",
+      "sha256": "e6e5633d6cfd737a4f507cda073eb9b800b3306a754ed7f39fc4c9ba9303b1cf"
     },
     "minfin-fedbud-annual": {
       "first_seen_at": "2026-11-10T16:20:08Z",
