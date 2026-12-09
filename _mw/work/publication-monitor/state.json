@@ -20,33 +20,33 @@
     },
     "corp_debt_a": {
       "first_seen_at": "2026-11-10T16:19:20Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:01Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_02_A_Debt_corp_by_activity.xlsx",
-      "sha256": "f4adcfcab352ceb22dd0a88fa73fb9689538111cc8a25dd92c29eecde11d55b0"
+      "sha256": "14bf88af28fa77488e4c833033e6bf6c592c2c6ac5c9558399f9a5150e7f3bef"
     },
     "corp_debt_c": {
       "first_seen_at": "2026-11-10T16:19:22Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:03Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_02_C_Debt_corp_by_activity.xlsx",
-      "sha256": "ab1f2530c85717ad7e8709e540d46a14399a74d2af1038ce7d468ccc780da820"
+      "sha256": "67abb122ed667825c72aecf301936880918c20ba2fda3d0631e24db763186119"
     },
     "corp_debt_subj": {
       "first_seen_at": "2026-11-10T16:19:31Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:11Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx",
-      "sha256": "08b72276b597cc8151c8acafe11af281401f59aa065b3d6b506e08c2d5e48911"
+      "sha256": "8890596dc1aa3ed8e5e32ef0a68d66447d38d9f90cf13ef5d13250c84f916309"
     },
     "corp_new_loans_a": {
       "first_seen_at": "2026-11-10T16:19:17Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:28:59Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_01_A_New_loans_corp_by_activity.xlsx",
-      "sha256": "0af9d8add4a607d8bde48592bbaf5c7cccc1bc3f66cf9b83d1d5ab5db7207562"
+      "sha256": "f1a87b306837215417453f83a0cc87f38d13e4fd72bf7630458e74837a628b52"
     },
     "corp_new_loans_c": {
       "first_seen_at": "2026-11-10T16:19:19Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:00Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_01_C_New_loans_corp_by_activity.xlsx",
-      "sha256": "d0bc4f0a7e22afec3e4ede0590b3edbfcf6d35040e78aaf1a1c6a3743f7217b3"
+      "sha256": "8296669457690b503317142e190a8b5f5e99cb95c6c28d6ef8c869a04d9626f3"
     },
     "debt_cur-mat_new": {
       "first_seen_at": "2026-11-10T16:19:59Z",
@@ -74,9 +74,9 @@
     },
     "debt_structure_benchmark_rate": {
       "first_seen_at": "2026-11-10T16:23:23Z",
-      "last_change_at": null,
-      "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/02_03_Debt_structure_by_benchmark_interest_rate_type.xlsx",
-      "sha256": "db82d749a5725959a61f744207a0e020fc73d0d0b8c79da1ca43f097549862cd"
+      "last_change_at": "2026-12-09T19:29:12Z",
+      "resolved_url": "https://cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/02_03_Debt_structure_by_benchmark_interest_rate_type.xlsx",
+      "sha256": "b4ef13c6fc4b0214a51e2731c0e2d8d2a25d219395632dafe91c7bc18e01ca9d"
     },
     "dep_corp": {
       "first_seen_at": "2026-11-10T16:19:41Z",
@@ -212,39 +212,39 @@
     },
     "sme_borrowers_info": {
       "first_seen_at": "2026-11-10T16:19:33Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:13Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/banksector/loans_to_corporations/02_02_SME_Borrowers_info.xlsx",
-      "sha256": "5b68a536d8530f810dfab6f8ee440317e0b17905795bd6c6dc5946ee46be6474"
+      "sha256": "3f0185cc649fef421539f5e5b6c7126f4e4459aafc5bbac8744b2b202c0c3e68"
     },
     "sme_by_activity": {
       "first_seen_at": "2026-11-10T16:19:34Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:14Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_10_F_New_loans_sme_by_activity.xlsx",
-      "sha256": "0e9ae86129ee69ce332aac4fde337689e0478c6a13fae6aae7b18875a7155d31"
+      "sha256": "04bf69c45cb4c1d66ef8d95626170f313ce497e446eccf1e381e1d22811ff490"
     },
     "sme_debt": {
       "first_seen_at": "2026-11-10T16:19:23Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:04Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_11_Debt_sme.xlsx",
-      "sha256": "18eecd1fc3182e0d9da36476f0dd9c303b58e1647091de63eca3962129799b54"
+      "sha256": "fd1d3f459732c80baa540da5f43702e93a1e6e362278658cc239defd77c9c8e8"
     },
     "sme_debt_activity": {
       "first_seen_at": "2026-11-10T16:19:25Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:06Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_11_F_Debt_sme_by_activity.xlsx",
-      "sha256": "282e3d7d1bcf5ec3ecd58606224e2a5d3af25ba8dbcd61c559e7d24348baf693"
+      "sha256": "88b5912dca2ef5a45fef444b02c29538ebc1c99689069ab1ed0364619439c3a2"
     },
     "sme_debt_subj_f": {
       "first_seen_at": "2026-11-10T16:19:28Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:08Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_13_F_Debt_sme_subj.xlsx",
-      "sha256": "0daf38691254836fa1920ca703d04095a957eb5421e55fba6114eff8d6b8073b"
+      "sha256": "e0d053bdb346bfb1019ef97755ef9dd9d978d96ef29355e73b0c703bf931c6d2"
     },
     "sme_debt_subj_i": {
       "first_seen_at": "2026-11-10T16:19:29Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-09T19:29:09Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_13_I_Debt_sme_subj.xlsx",
-      "sha256": "07c80e06af09be207e5bc9f89e20798df9d126fe52dda3e6a58ae6f6e3629f79"
+      "sha256": "ccff79139d624f8dcd3d20a140a3dabbf61cd81a31fc17b7c7c015686b9339f6"
     },
     "survey_cb": {
       "first_seen_at": "2026-11-10T16:19:52Z",
