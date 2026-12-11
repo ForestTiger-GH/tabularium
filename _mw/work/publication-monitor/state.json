@@ -110,9 +110,9 @@
     },
     "exchange_rate": {
       "first_seen_at": "2026-11-10T16:23:30Z",
-      "last_change_at": "2026-12-01T16:52:21Z",
+      "last_change_at": "2026-12-11T07:40:32Z",
       "resolved_url": "https://cbr.ru/vfs/statistics/credit_statistics/ex_rate_ind/exchange_rate.xlsx",
-      "sha256": "5a0889dbe406c1c23827e2d788caafdd311c9fb5e251e6e895a47020a5176a1f"
+      "sha256": "f0b0fed2f875134d59b70a4e964289de2b14b461fda80f4ea1f7c9a33511aeb8"
     },
     "funds_all": {
       "first_seen_at": "2026-11-10T16:19:37Z",
