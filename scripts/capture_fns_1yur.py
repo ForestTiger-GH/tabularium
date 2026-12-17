@@ -21,7 +21,14 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import zipfile
 
-CORPUS = Path("flakes/organizations/legal-entity-population")
+if __package__:
+    from .corpus_paths import FNS_LEGAL
+    from . import fns_1yur_semantics as semantic
+else:
+    from corpus_paths import FNS_LEGAL
+    import fns_1yur_semantics as semantic
+
+CORPUS = Path(FNS_LEGAL)
 PAGES = {
     2026: "16601803", 2025: "15764462", 2024: "14414858",
     2023: "13134463", 2022: "11892431", 2021: "10553558",
@@ -395,10 +402,9 @@ def read_csv(data):
         check(fields is not None and fields[:2] == ["region_code", "region_name"]
               and len(fields) >= 3 and len(fields) == len(set(fields)), "CSV_HEADER_INVALID")
         if fields[2].startswith("le_"):
-            from fns_1yur_semantics import validate_canonical, SchemaError
             try:
-                return validate_canonical(data)
-            except SchemaError as exc:
+                return semantic.validate_canonical(data)
+            except semantic.SchemaError as exc:
                 raise SourceError(str(exc)) from exc
         groups = {}
         sequence = []
@@ -450,10 +456,9 @@ def read_csv(data):
 
 def compare(previous, candidate):
     if candidate.startswith(b"region_code,region_name,le_"):
-        from fns_1yur_semantics import compare as compare_canonical, SchemaError
         try:
-            return compare_canonical(previous, candidate)
-        except SchemaError as exc:
+            return semantic.compare(previous, candidate)
+        except semantic.SchemaError as exc:
             raise SourceError(str(exc)) from exc
     _, fresh = read_csv(candidate)
     if previous is None:
@@ -469,13 +474,15 @@ def compare(previous, candidate):
 
 def capture(d, url):
     """Use the shared source-faithful parser for modern and archival layouts."""
-    from capture_fns_1yur_history import capture as historic_capture
+    if __package__:
+        from .capture_fns_1yur_history import capture as historic_capture
+    else:
+        from capture_fns_1yur_history import capture as historic_capture
     page = page_url(d.year) if d.year in PAGES else None
     raw, metadata = historic_capture(d, page, url)
-    from fns_1yur_semantics import convert, SchemaError
     try:
-        data, lineage = convert(d, raw)
-    except SchemaError as exc:
+        data, lineage = semantic.convert(d, raw)
+    except semantic.SchemaError as exc:
         raise SourceError(str(exc)) from exc
     metadata["semantic_map_version"] = lineage["map_version"]
     metadata["raw_csv_sha256"] = lineage["source_csv_sha256"]
@@ -504,10 +511,12 @@ def cli(argv=None):
     d = date.fromisoformat(args.date)
     if args.xls:
         data = Path(args.xls).read_bytes()
-        from capture_fns_1yur_history import extract_observations
+        if __package__:
+            from .capture_fns_1yur_history import extract_observations
+        else:
+            from capture_fns_1yur_history import extract_observations
         raw, metadata = extract_observations(data, d)
-        from fns_1yur_semantics import convert
-        candidate, _lineage = convert(d, raw)
+        candidate, _lineage = semantic.convert(d, raw)
         print("Local source:", metadata["regions"], "regions;",
               metadata["federal_districts"], "districts;",
               metadata["legal_kinds"], "kinds")

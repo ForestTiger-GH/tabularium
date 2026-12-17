@@ -16,13 +16,16 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 import capture_fns_sme as source
+from fns_archive import checked_target, publication_paths_valid, verify_archive
 from migrated_flake_paths import current_csv_path
 from monitor import send_telegram, MonitorError
 
 EVENTS = HERE / "fns_sme_events.jsonl"
 CHANGING_CODE = ("AGENTS.md", "scripts/capture_fns_sme.py",
                  "scripts/migrated_flake_paths.py",
-                 "flakes/organizations/sme-register-population/README.md",
+                 "scripts/corpus_paths.py",
+                 "scripts/fns_archive.py",
+                 (source.CORPUS / "README.md").as_posix(),
                  "_mw/work/publication-monitor/fns_sme_pipeline.py",
                  ".github/workflows/publication-monitor.yml")
 REPO_NAME = "ForestTiger-GH/tabularium"
@@ -119,10 +122,16 @@ def safe_publish(paths, message):
     paths = sorted(set(paths))
     if not paths:
         return False
+    if not publication_paths_valid(paths, source, relative(EVENTS)):
+        raise PipelineError("INVALID_FNS_PUBLICATION_PATHS")
+    verify()
     starting = cmd("git", "rev-parse", "HEAD").stdout.strip()
     cmd("git", "add", "--", *paths)
-    if cmd("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
+    staged = cmd("git", "diff", "--cached", "--name-only", "--no-renames", "-z").stdout
+    if not staged:
         return False
+    if set(staged.rstrip("\0").split("\0")) != set(paths):
+        raise PipelineError("UNEXPECTED_FNS_STAGED_PATHS")
     cmd("git", "-c", "user.name=github-actions[bot]",
         "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
         "commit", "-m", message)
@@ -205,28 +214,22 @@ def select_dates(available, *, mode, from_date=None, to_date=None):
 
 
 def verify():
-    path = REPO / source.CORPUS
-    files = sorted(path.glob("*/*_SME-REG.csv"))
-    for file in files:
-        match = source.NAME.fullmatch(file.name)
-        if match is None:
-            raise PipelineError("CORPUS_FILENAME_INVALID")
-        d = source.iso_to_date(match[1])
-        if relative(file) != source.file_for(d).as_posix():
-            raise PipelineError("CORPUS_DATE_DIRECTORY_INVALID")
-        source.read_csv(file.read_bytes())
-    print(f"FNS_VERIFY files={len(files)}")
+    try:
+        if EVENTS.resolve() != EVENTS:
+            raise ValueError("INVALID_FNS_JOURNAL_PATH")
+        count = verify_archive(REPO, source, events_read()[0])
+    except ValueError as exc:
+        raise PipelineError(str(exc)) from exc
+    print(f"FNS_VERIFY files={count}")
     return 0
 
 
 def process(mode, *, from_date=None, to_date=None):
-    if mode == "verify":
-        return verify()
-    if mode == "validate":
-        events_read()
+    if mode in ("verify", "validate"):
         return verify()
     no_write = mode == "dry-run"
     if not no_write:
+        verify()
         flush_outbox()
     dates = source.discover_dates()
     selected = select_dates(dates, mode=mode, from_date=from_date, to_date=to_date)
@@ -237,7 +240,7 @@ def process(mode, *, from_date=None, to_date=None):
         for d in selected:
             try:
                 candidate, source_sha = source.capture(d)
-                target = REPO / source.file_for(d)
+                target = checked_target(REPO, source, d)
                 previous = target.read_bytes() if target.exists() else None
                 status, count = source.compare(previous, candidate)
                 print(f"FNS_CHECK {d.isoformat()} {status} changed_regions={count}")
@@ -256,7 +259,7 @@ def process(mode, *, from_date=None, to_date=None):
             paths = []
             journal = []
             for d, status, changed, digest, candidate, tmp in updates:
-                target = REPO / source.file_for(d)
+                target = checked_target(REPO, source, d)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(tmp.read_bytes())
                 paths.append(relative(target))
@@ -278,7 +281,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     try:
         return process(a.mode, from_date=a.from_date, to_date=a.to_date)
-    except (PipelineError, source.FnsError, OSError) as e:
+    except (PipelineError, source.FnsError, OSError, ValueError) as e:
         print("::error::FNS_PIPELINE_FAILED", e)
         return 2
 

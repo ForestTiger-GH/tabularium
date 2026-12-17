@@ -19,9 +19,14 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 
+if __package__:
+    from .corpus_paths import FNS_SME
+else:
+    from corpus_paths import FNS_SME
+
 SOURCE_PAGE = "https://rmsp.nalog.ru/statistics.html"
 SOURCE_JSON = "https://rmsp.nalog.ru/statistics-proc.json"
-CORPUS = Path("flakes/organizations/sme-register-population")
+CORPUS = Path(FNS_SME)
 COLUMNS = ("region_code", "region_name", "total", "ul_micro", "ul_small",
            "ul_medium", "ip_micro", "ip_small", "ip_medium")
 SOURCE_COLUMNS = ("ssrf", "name", "cnt_total", "cnt_ul_micro", "cnt_ul_mini",

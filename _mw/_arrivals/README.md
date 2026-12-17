@@ -9,7 +9,7 @@ Files here may arrive with arbitrary or incomplete names. Their presence in this
 When processing arrivals:
 
 1. inspect the source itself and establish its provenance and publication identity;
-2. determine the applicable existing route under `scrolls/`;
+2. determine the applicable existing route in the source layers of `data/`;
 3. read the repository root rules and the target route's README/AGENTS instructions;
 4. assign the filename required by the target route from source-supported facts only;
 5. preserve or convert the artifact according to the repository format rules;

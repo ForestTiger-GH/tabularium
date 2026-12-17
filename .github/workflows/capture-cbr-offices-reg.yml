@@ -57,16 +57,9 @@ jobs:
       - name: Offline converter and publication tests
         shell: bash
         run: python -m unittest discover -s tests -p 'test_capture_cbr_offices_reg.py' -q
-      - name: Verify archived regional CSVs (read-only)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
+      - name: Verify the monthly archive before discovery (read-only)
         shell: bash
-        run: |
-          set -euo pipefail
-          find flakes/banking/service-network/territorial-offices \
-            -name '*_OFFICES-REG.csv' -type f -print0 | \
-            while IFS= read -r -d '' file; do
-              python scripts/capture_cbr_offices_reg.py validate --file "$file"
-            done
+        run: python scripts/capture_cbr_offices_reg.py verify-archive
       - name: Find, convert and validate missing monthly reports
         id: capture_csv
         if: ${{ github.event_name == 'schedule' || inputs.mode != 'verify' }}

@@ -24,8 +24,13 @@ from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 import zipfile
 
+if __package__:
+    from .corpus_paths import CBR_NETWORK, require_layout
+else:
+    from corpus_paths import CBR_NETWORK, require_layout
+
 REPO = "ForestTiger-GH/tabularium"
-CORPUS = "flakes/banking/service-network/territorial-offices"
+CORPUS = CBR_NETWORK
 SOURCE_PAGE = "https://www.cbr.ru/statistics/bank_sector/lic/"
 FILENAME = re.compile(r"DivisionsPerRegion_(\d{2})(\d{2})(\d{2})\.xlsx\Z", re.I)
 CSV_NAME = re.compile(r"(20\d\d-\d\d-01)_OFFICES-REG\.csv\Z")
@@ -37,9 +42,10 @@ LIMIT_XLSX = 8_000_000
 LIMIT_UNPACKED = 30_000_000
 LIMIT_CELLS = 80_000
 MAX_WIDTH = 70
-POLICY = ("AGENTS.md", "scripts/capture_cbr_offices_reg.py",
+POLICY = ("AGENTS.md", "scripts/corpus_paths.py", "scripts/capture_cbr_offices_reg.py",
           ".github/workflows/capture-cbr-offices-reg.yml",
-          "tests/test_capture_cbr_offices_reg.py", CORPUS + "/README.md")
+          "tests/test_capture_cbr_offices_reg.py", CORPUS + "/README.md",
+          CORPUS + "/territorial-offices.md")
 
 
 class CaptureError(Exception):
@@ -408,30 +414,49 @@ def validate_csv(blob):
         require(1 <= int(row[0]) <= 30000 and int(row[0]) > previous, "CSV_ROW_ORDER")
         require(all(clean(value) == value for value in row), "CSV_CELL_NONCANONICAL")
         previous = int(row[0])
+    # The converter starts at the national total. A bank-level capture shares
+    # the two traceability columns but must never pass as a territorial release.
+    require("российская федерация" in rows[1][2].casefold(), "CSV_NATIONAL_TOTAL_MISSING")
     require(serialize(rows) == blob, "CSV_NON_CANONICAL")
     return len(rows)-1
 
 
+def monthly_files(root):
+    """Select the territorial series exclusively, even on shared dates."""
+    for path in root.rglob("*_OFFICES-REG.csv"):
+        match = CSV_NAME.fullmatch(path.name)
+        require(match and path.parent == root / match[1][:4], "ARCHIVE_DATE_INVALID")
+        require(path.is_file() and path.resolve() == path.absolute(), "ARCHIVE_PATH_INVALID")
+        yield date.fromisoformat(match[1]), path
+
+
+def verify_archive(root):
+    count = 0
+    for _, path in monthly_files(root):
+        validate_csv(path.read_bytes())
+        count += 1
+    require(count, "TERRITORIAL_ARCHIVE_EMPTY")
+    return count
+
+
 def collect(mode, start, end, output_dir):
     require(output_dir.is_dir() and not any(output_dir.iterdir()), "OUTPUT_NOT_EMPTY")
+    root = Path(__file__).resolve().parents[1] / CORPUS
+    if mode == "daily":
+        latest = max((d for d, _ in monthly_files(root)), default=None)
+        require(latest is not None, "TERRITORIAL_ARCHIVE_EMPTY")
     page = download(SOURCE_PAGE, LIMIT_HTML, {"text/html", "application/xhtml+xml"})
     try:
         links = discover(page.decode("utf-8-sig"))
     except UnicodeDecodeError:
         raise CaptureError("PAGE_ENCODING_INVALID") from None
     if mode == "daily":
-        existing = []
-        root = Path(CORPUS)
-        for csv_file in root.glob("20??/*_OFFICES-REG.csv"):
-            match = CSV_NAME.fullmatch(csv_file.name)
-            if match:
-                existing.append(date.fromisoformat(match[1]))
-        days = ([d for d in links if d > max(existing)] if existing else [max(links)])
+        days = [d for d in links if d > latest]
     else:
         days = [d for d in links if (start is None or start <= d) and (end is None or d <= end)]
     manifest = []
     for d in days:
-        already = Path(CORPUS) / str(d.year) / output_name(d)
+        already = root / str(d.year) / output_name(d)
         if already.exists():
             require(already.is_file() and not already.is_symlink(), "EXISTING_TARGET_INVALID")
             validate_csv(already.read_bytes())
@@ -474,6 +499,7 @@ def publish(root, input_dir, manifest_path, code_sha):
             "GIT_CHECKOUT_INVALID")
     require(not git("status", "--porcelain", "--untracked-files=all").stdout,
             "GIT_DIRTY_WORKTREE")
+    require_layout(root)
     metadata = json.loads(manifest_path.read_text(encoding="utf-8"))
     require(isinstance(metadata, list) and metadata, "MANIFEST_EMPTY")
     require(len({x["file"] for x in metadata}) == len(metadata), "MANIFEST_DUPLICATES")
@@ -500,7 +526,8 @@ def publish(root, input_dir, manifest_path, code_sha):
                         "MANIFEST_FORMULAS_INVALID")
         relative = f"{CORPUS}/{name[:4]}/{name}"
         additions[relative] = (data, item)
-    require(all(not (root / f).is_symlink() for f in additions), "TARGET_SYMLINK")
+    require(all((root / f).resolve() == root.resolve() / f for f in additions),
+            "TARGET_SYMLINK")
     for attempt in range(3):
         git("fetch", "--no-tags", "origin", "refs/heads/main")
         head = gitstr("rev-parse", "FETCH_HEAD")
@@ -522,11 +549,14 @@ def publish(root, input_dir, manifest_path, code_sha):
             p = root / f
             p.parent.mkdir(parents=True, exist_ok=True)
             require(not p.exists() and not p.is_symlink(), "TARGET_ALREADY_EXISTS")
-            p.write_bytes(data)
+            with p.open("xb") as stream:
+                stream.write(data)
         git("read-tree", head)
         git("add", "--", *missing)
-        staged = git("diff", "--cached", "--name-only", head).stdout.decode().splitlines()
-        require(set(staged) == set(missing), "UNEXPECTED_STAGED_PATHS")
+        staged = git("diff", "--cached", "--name-status", "--no-renames", head).stdout.decode().splitlines()
+        require(set(staged) == {"A\t" + path for path in missing}, "UNEXPECTED_STAGED_PATHS")
+        for path, (data, _) in missing.items():
+            require(git("show", ":" + path).stdout == data, "STAGED_BYTES_MISMATCH")
         git("config", "user.name", "github-actions[bot]")
         git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
         tree = gitstr("write-tree")
@@ -568,6 +598,7 @@ def main():
     pub.add_argument("--input-dir", type=Path, required=True)
     pub.add_argument("--manifest", type=Path, required=True)
     pub.add_argument("--code-sha", required=True)
+    cmd.add_parser("verify-archive")
     val = cmd.add_parser("validate")
     val.add_argument("--file", type=Path, required=True)
     args = p.parse_args()
@@ -578,6 +609,10 @@ def main():
             manifest = collect(args.mode, a, b, args.output_dir)
             args.manifest.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             print(f"CAPTURED {len(manifest)} CSV")
+        elif args.command == "verify-archive":
+            repo = Path(__file__).resolve().parents[1]
+            require_layout(repo)
+            print(f"VALID territorial releases={verify_archive(repo / CORPUS)}")
         elif args.command == "validate":
             print(f"VALID {validate_csv(args.file.read_bytes())} observations")
         elif args.command == "publish":

@@ -2,18 +2,17 @@
 
 Machine-readable corpus of primary public financial, corporate, statistical, and institutional publications, plus documented bridges to canonical high-volume primary datasets.
 
-## Route
+## Where to start
 
-Start from the source corpus or the source-extracted algorithm-readable layer.
+Choose a source and the [form of evidence](data/) you need.
 
-- [originals/](originals/) — selectively archived, byte-for-byte original publisher files.
-  - [Rosstat](originals/russia/authorities/rosstat/) — native statistical workbooks.
-- [scrolls/](scrolls/) — source-faithful publications and AI-readable representations.
-  - [russia/](scrolls/russia/) — Russian public-source corpus.
-  - [world/](scrolls/world/) — non-Russian and international public-source corpus.
-- [flakes/](flakes/) — source-extracted published observations routed by economic meaning.
-  - [organizations/](flakes/organizations/) — legal entities and SMEs.
-  - [banking/](flakes/banking/) — bank service networks.
+- [Corporate disclosures index](data/_registry/corporate-disclosures.md) — latest reporting and strategy links.
+- [Originals](data/originals/) — selected untouched publisher files.
+- [Readable publications](data/readables/) — [Russia](data/readables/russia/) and [world](data/readables/world/).
+- [Source records](data/records/) — observations by [public authority](data/records/russia/authorities/) and [corporate reporting family](data/records/russia/corporate-disclosures/).
+- [Wiki](data/wiki/) — selected generated outputs, separate from the source corpus.
+
+For older links, see the [address changes](data/#historical-citations).
 
 ## Corpus map
 
@@ -21,56 +20,59 @@ This map lists populated material classes and documented source routes.
 
 ### Russia
 
-- [Corporate disclosures](scrolls/russia/corporate-disclosures/)
-  - [Financial reporting](scrolls/russia/corporate-disclosures/financial-reporting/) — IFRS, Russian Accounting Standards reporting, and Bank of Russia regulatory bank-reporting bridges.
-  - [Annual reports](scrolls/russia/corporate-disclosures/annual-reports/).
-  - [Issuer reports](scrolls/russia/corporate-disclosures/issuer-reports/).
-  - [Strategies](scrolls/russia/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
-- [Authorities](scrolls/russia/authorities/)
-  - [Bank of Russia](scrolls/russia/authorities/bank-of-russia/)
-    - [Medium-Term Forecast](scrolls/russia/authorities/bank-of-russia/medium-term-forecast/).
-    - [Banking Sector Dynamics](scrolls/russia/authorities/bank-of-russia/banking-sector-dynamics/) — monthly information-analytical publications on the development of Russia’s banking sector.
-  - [Ministry of Economic Development](scrolls/russia/authorities/ministry-of-economic-development/)
-    - [Socio-Economic Development Forecast](scrolls/russia/authorities/ministry-of-economic-development/socio-economic-development-forecast/).
-  - [Rosstat](scrolls/russia/authorities/rosstat/)
-    - [Social and Economic Situation of Russia](scrolls/russia/authorities/rosstat/social-economic-position-russia/).
-- [Surveys](scrolls/russia/surveys/)
-  - [DOM.RF Analytics](scrolls/russia/surveys/dom-rf-analytics/)
-    - [Largest Mortgage Banks Results](scrolls/russia/surveys/dom-rf-analytics/largest-mortgage-banks-results/).
-  - [Moscow Exchange](scrolls/russia/surveys/moex-exchange/) — index reviews, cumulative trading-volume data, bond-market secondary trading, market-wide trading results, and retail investor activity.
-  - [SPB Exchange](scrolls/russia/surveys/spb-exchange/) — trading results.
+- [Corporate disclosures](data/readables/russia/corporate-disclosures/)
+  - [Financial reporting](data/readables/russia/corporate-disclosures/financial-reporting/) — IFRS, Russian Accounting Standards reporting, and Bank of Russia regulatory bank-reporting bridges.
+  - [Annual reports](data/readables/russia/corporate-disclosures/annual-reports/).
+  - [Operating disclosures](data/readables/russia/corporate-disclosures/operational/).
+  - [Issuer reports](data/readables/russia/corporate-disclosures/issuer-reports/).
+  - [Strategies](data/readables/russia/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
+- [Authorities](data/readables/russia/authorities/)
+  - [Bank of Russia](data/readables/russia/authorities/cbr/)
+    - [Medium-Term Forecast](data/readables/russia/authorities/cbr/medium-term-forecast/).
+    - [Banking Sector Dynamics](data/readables/russia/authorities/cbr/banking-sector-dynamics/) — monthly information-analytical publications on the development of Russia’s banking sector.
+  - [Ministry of Economic Development](data/readables/russia/authorities/ministry-of-economic-development/)
+    - [Socio-Economic Development Forecast](data/readables/russia/authorities/ministry-of-economic-development/socio-economic-development-forecast/).
+  - [Rosstat](data/readables/russia/authorities/rosstat/)
+    - [Social and Economic Situation of Russia](data/readables/russia/authorities/rosstat/socioeconomic-russia/).
+- [Surveys](data/readables/russia/surveys/)
+  - [DOM.RF Analytics](data/readables/russia/surveys/dom-rf-analytics/)
+    - [Largest Mortgage Banks Results](data/readables/russia/surveys/dom-rf-analytics/largest-mortgage-banks-results/).
+  - [Moscow Exchange](data/readables/russia/surveys/moex-exchange/) — index reviews, cumulative trading-volume data, bond-market secondary trading, market-wide trading results, and retail investor activity.
+  - [SPB Exchange](data/readables/russia/surveys/spb-exchange/) — trading results.
 
 ### World
 
-- [Corporate disclosures](scrolls/world/corporate-disclosures/)
-  - [Financial reporting](scrolls/world/corporate-disclosures/financial-reporting/) — non-Russian corporate financial statements and admitted financial-reporting filings, including SEC representations where applicable.
-  - [Annual reports](scrolls/world/corporate-disclosures/annual-reports/) — broad annual and integrated corporate reports.
-  - [Strategies](scrolls/world/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
-- [Authorities](scrolls/world/authorities/) — publications from non-Russian and international public authorities, central banks, statistical agencies, regulators, and similar public bodies.
-- [Surveys](scrolls/world/surveys/)
-  - [Stanford](scrolls/world/surveys/usa-stanford/) — admitted public-source publications from Stanford University and its units.
-  - [McKinsey](scrolls/world/surveys/usa-mckinsey/) — admitted public publications from McKinsey & Company preserved as source objects of that publisher.
-  - [ICCO](scrolls/world/surveys/icco/) — primary public publications of the International Cocoa Organization.
+- [Corporate disclosures](data/readables/world/corporate-disclosures/)
+  - [Financial reporting](data/readables/world/corporate-disclosures/financial-reporting/) — non-Russian corporate financial statements and admitted financial-reporting filings, including SEC representations where applicable.
+  - [Annual reports](data/readables/world/corporate-disclosures/annual-reports/) — broad annual and integrated corporate reports.
+  - [Strategies](data/readables/world/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
+- [Authorities](data/readables/world/authorities/) — publications from non-Russian and international public authorities, central banks, statistical agencies, regulators, and similar public bodies.
+- [Surveys](data/readables/world/surveys/)
+  - [Anthropic](data/readables/world/surveys/usa-anthropic/).
+  - [Stanford](data/readables/world/surveys/usa-stanford/) — admitted public-source publications from Stanford University and its units.
+  - [McKinsey](data/readables/world/surveys/usa-mckinsey/) — admitted public publications from McKinsey & Company preserved as source objects of that publisher.
+  - [ICCO](data/readables/world/surveys/icco/) — primary public publications of the International Cocoa Organization.
 
 ## Native Rosstat source archives
 
-- [Short-Term Economic Indicators](originals/russia/authorities/rosstat/short-term-economic-indicators/) — source XLSX workbooks.
-- [Population of the Russian Federation by Municipalities](originals/russia/authorities/rosstat/population-by-municipality/) — native annual Rosstat population workbooks; prepared for direct uploads.
-- [Social and Economic Situation of Russia's Regions](originals/russia/authorities/rosstat/social-economic-position-regions/) — original Rosstat regional statistical bulletin archives.
+- [Short-Term Economic Indicators](data/originals/russia/authorities/rosstat/short-term-indicators/) — source XLSX workbooks.
+- [Population of the Russian Federation by Municipalities](data/originals/russia/authorities/rosstat/population-municipalities/) — native annual Rosstat population workbooks; prepared for direct uploads.
+- [Social and Economic Situation of Russia's Regions](data/originals/russia/authorities/rosstat/socioeconomic-regions/) — original Rosstat regional statistical bulletin archives.
 
-## Economic observation routes
+## Source observations
 
-- [Bank-by-region offices](flakes/banking/service-network/bank-regional-offices/) and [monthly territorial offices](flakes/banking/service-network/territorial-offices/) — distinct Bank of Russia source-extracted series.
-- [Legal-entity population](flakes/organizations/legal-entity-population/) — FNS Form 1-YUR registered legal entities.
-- [SME register population](flakes/organizations/sme-register-population/) — FNS legal-entity and entrepreneur regional counts.
+- [Bank-by-region offices](data/records/russia/authorities/cbr/service-network/bank-offices.md) and [monthly territorial offices](data/records/russia/authorities/cbr/service-network/territorial-offices.md) — distinct Bank of Russia source-extracted series.
+- [Legal-entity population](data/records/russia/authorities/fns/1yur/) — FNS Form 1-YUR registered legal entities.
+- [SME register population](data/records/russia/authorities/fns/sme/) — FNS legal-entity and entrepreneur regional counts.
+- [IFRS extracts](data/records/russia/corporate-disclosures/financial-reporting/ifrs/) — paired main and additional observations by reporting period and entity.
 
 ## Scope
 
-This repository selectively archives untouched publisher artifacts under `originals/`, preserves source-faithful AI-readable publications under `scrolls/`, and stores algorithm-readable, source-traceable, series-specific records under `flakes/`, along with minimal routing metadata and documented remote-source bridges for official high-volume datasets. The stages are optional rather than a mandatory chain. An integrated cross-series database and downstream marts or visualizations can operate outside Tabularium.
+Retain the publisher's words, numbers, definitions and qualifications. Each series has its own contract. A native file may already be readable, and a direct capture may have no local source copy. A shared column name does not establish comparability across series.
 
-A bridge is a retrieval contract, not a local copy of the dataset. It must preserve primary-source identity and clearly distinguish reported values, disclosure suppression, source unavailability, and retrieval failure.
+A remote bridge defines how to retrieve a high-volume primary dataset. It preserves the identity of the source and distinguishes reported values, suppression, source unavailability and retrieval failures.
 
-`flakes/` preserves programmatically usable series with source values and semantics; structures may differ markedly between series, and common names do not guarantee harmonized observations. A source does not require an archived `originals/` or `scrolls/` copy before being captured into `flakes/`. Operational monitoring and source-local analytical alerts may use flakes directly; derived results must remain distinguishable from source evidence. General cross-series analytics, integrated marts, and visualizations belong to downstream systems.
+Operational monitoring may read the series directly. Keep calculations, interpretation and cross-series harmonization outside the evidence layers. Downstream systems own integrated databases and analytical marts. Selected public outputs may be published separately with their inputs and methods.
 
 When an original primary publication is no longer publicly accessible, an explicitly documented third-party preservation proxy may be retained to preserve the historical record. Such a proxy must retain its actual provenance and must not be represented as the unavailable primary-source original.
 

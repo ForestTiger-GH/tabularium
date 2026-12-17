@@ -12,7 +12,10 @@ concurrency:
 
 jobs:
   update-registry:
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
+    env:
+      REGISTRY_PATH: data/_registry/corporate-disclosures.md
 
     steps:
       - name: Check out default branch
@@ -22,18 +25,20 @@ jobs:
           fetch-depth: 0
 
       - name: Generate registry
-        run: python3 scripts/generate_corporate_disclosures_registry.py
+        run: |
+          python3 scripts/generate_corporate_disclosures_registry.py
+          python3 scripts/generate_corporate_disclosures_registry.py --check
 
       - name: Commit registry if changed
         shell: bash
         run: |
-          if git diff --quiet -- registry/corporate-disclosures.md; then
+          git add -- "$REGISTRY_PATH"
+          if git diff --cached --quiet -- "$REGISTRY_PATH"; then
             echo "Corporate disclosures registry is already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add registry/corporate-disclosures.md
           git commit -m "chore: update corporate disclosures registry"
           git push origin "HEAD:${{ github.event.repository.default_branch }}"

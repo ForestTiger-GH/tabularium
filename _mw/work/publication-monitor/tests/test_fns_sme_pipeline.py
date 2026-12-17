@@ -76,10 +76,19 @@ class Journal(unittest.TestCase):
 
 
 class MigratedLinks(unittest.TestCase):
-    def test_pending_old_event_uses_current_flake_url(self):
-        message = p.format_alert(sample_event())
-        self.assertIn("flakes/organizations/sme-register-population/2026/2026-11-10_SME-REG.csv", message)
-        self.assertNotIn("scrolls/russia/authorities/federal-tax-service/sme-registry-statistics/", message)
+    def test_alert_resolves_historical_and_current_paths_without_mutation(self):
+        target = "data/records/russia/authorities/fns/sme"
+        suffix = "/2026/2026-11-10_SME-REG.csv"
+        for directory in ("scrolls/russia/authorities/federal-tax-service/sme-registry-statistics",
+                          "flakes/organizations/sme-register-population", target):
+            with self.subTest(directory=directory):
+                item = sample_event()
+                item["csv_path"] = directory + suffix
+                message = p.format_alert(item)
+                self.assertIn(target + suffix, message)
+                self.assertNotIn("scrolls/", message)
+                self.assertNotIn("flakes/", message)
+                self.assertEqual(item["csv_path"], directory + suffix)
 
 
 class Selection(unittest.TestCase):
@@ -105,6 +114,32 @@ class Selection(unittest.TestCase):
 
 
 class Lifecycle(unittest.TestCase):
+    def test_publish_refuses_foreign_paths_before_commit(self):
+        journal = p.relative(p.EVENTS)
+        with patch.object(p, "verify", return_value=0), patch.object(p, "cmd") as git:
+            with self.assertRaisesRegex(p.PipelineError, "INVALID_FNS_PUBLICATION_PATHS"):
+                p.safe_publish([journal, "data/wiki/notes.csv"], "test")
+            git.assert_not_called()
+            git.return_value.stdout = journal + "\0extra.txt\0"
+            with self.assertRaisesRegex(p.PipelineError, "UNEXPECTED_FNS_STAGED_PATHS"):
+                p.safe_publish([journal], "test")
+            self.assertFalse(any("commit" in call.args for call in git.call_args_list))
+
+    def test_incomplete_checkout_blocks_jobs_before_network_or_publication(self):
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.object(p, "REPO", Path(temp)), \
+             patch.object(p, "EVENTS", Path(temp) / "events.jsonl"), \
+             patch.object(p.source, "discover_dates") as discover, \
+             patch.object(p, "safe_publish") as publisher, \
+             patch.object(p, "flush_outbox") as notify:
+            for mode in ("verify", "validate", "check", "backfill"):
+                with self.subTest(mode=mode), self.assertRaises(p.PipelineError):
+                    p.process(mode)
+            discover.assert_not_called()
+            publisher.assert_not_called()
+            notify.assert_not_called()
+            self.assertEqual(list(Path(temp).iterdir()), [])
+
     def test_dry_run_never_publishes_or_notifies(self):
         with tempfile.TemporaryDirectory() as temp:
             with patch.object(p, "REPO", Path(temp)), \
@@ -128,6 +163,7 @@ class Lifecycle(unittest.TestCase):
             base = Path(temp)
             journal = base / "events.jsonl"
             with patch.object(p, "REPO", base), patch.object(p, "EVENTS", journal), \
+                 patch.object(p, "verify", return_value=0) as verify, \
                  patch.object(p, "relative", side_effect=lambda x: str(x)), \
                  patch.object(p.source, "discover_dates", return_value=[date(2026, 10, 10), date(2026, 11, 10)]), \
                  patch.object(p.source, "capture", return_value=(self.csv_bytes(), "a"*64)), \
@@ -135,6 +171,7 @@ class Lifecycle(unittest.TestCase):
                  patch.object(p, "flush_outbox", side_effect=lambda *a, **kw: order.append("notify") or 0), \
                  patch.object(p, "cmd", return_value=Mock(stdout="f" * 40)):
                 self.assertEqual(p.process("check"), 0)
+                verify.assert_called_once()
                 self.assertEqual(order, ["notify", "push", "notify"])
                 self.assertEqual(len(p.events_read(journal)[1]), 2)
                 self.assertEqual(len(list((base / fns.CORPUS).glob("*/*.csv"))), 2)

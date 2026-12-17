@@ -54,12 +54,19 @@ class Outbox(unittest.TestCase):
 
 
 class MigratedLinks(unittest.TestCase):
-    def test_pending_old_event_uses_current_flake_url(self):
-        old_event = event()
-        old_event["csv_path"] = "scrolls/russia/authorities/federal-tax-service/legal-entity-registration/2026/2026-11-01_1-YUR.csv"
-        message = p.alert(old_event)
-        self.assertIn("flakes/organizations/legal-entity-population/2026/2026-11-01_1-YUR.csv", message)
-        self.assertNotIn("scrolls/russia/authorities/federal-tax-service/legal-entity-registration/", message)
+    def test_alert_resolves_historical_and_current_paths_without_mutation(self):
+        target = "data/records/russia/authorities/fns/1yur"
+        suffix = "/2026/2026-11-01_1-YUR.csv"
+        for directory in ("scrolls/russia/authorities/federal-tax-service/legal-entity-registration",
+                          "flakes/organizations/legal-entity-population", target):
+            with self.subTest(directory=directory):
+                item = event()
+                item["csv_path"] = directory + suffix
+                message = p.alert(item)
+                self.assertIn(target + suffix, message)
+                self.assertNotIn("scrolls/", message)
+                self.assertNotIn("flakes/", message)
+                self.assertEqual(item["csv_path"], directory + suffix)
 
 
 class Scheduling(unittest.TestCase):
@@ -99,6 +106,32 @@ class Scheduling(unittest.TestCase):
 
 
 class Lifecycle(unittest.TestCase):
+    def test_publish_refuses_foreign_paths_before_commit(self):
+        journal = p.relative(p.EVENTS)
+        with patch.object(p, "verify", return_value=0), patch.object(p, "git") as git:
+            with self.assertRaisesRegex(p.PipelineError, "INVALID_FNS_PUBLICATION_PATHS"):
+                p.safe_publish([journal, "data/wiki/notes.csv"], "test")
+            git.assert_not_called()
+            git.return_value.stdout = journal + "\0extra.txt\0"
+            with self.assertRaisesRegex(p.PipelineError, "UNEXPECTED_FNS_STAGED_PATHS"):
+                p.safe_publish([journal], "test")
+            self.assertFalse(any("commit" in call.args for call in git.call_args_list))
+
+    def test_incomplete_checkout_blocks_jobs_before_network_or_publication(self):
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.object(p, "REPO", Path(temp)), \
+             patch.object(p, "EVENTS", Path(temp) / "events.jsonl"), \
+             patch.object(p.source, "discover") as discover, \
+             patch.object(p, "safe_publish") as publisher, \
+             patch.object(p, "flush_outbox") as notify:
+            for mode in ("verify", "validate", "check", "backfill"):
+                with self.subTest(mode=mode), self.assertRaises(p.PipelineError):
+                    p.process(mode)
+            discover.assert_not_called()
+            publisher.assert_not_called()
+            notify.assert_not_called()
+            self.assertEqual(list(Path(temp).iterdir()), [])
+
     def test_dry_run_never_commits_or_sends(self):
         day = date(2026, 11, 1)
         with tempfile.TemporaryDirectory() as temp:
@@ -140,6 +173,7 @@ class Lifecycle(unittest.TestCase):
                 order.append("push")
                 return True
             with patch.object(p, "REPO", base), \
+                 patch.object(p, "verify", return_value=0) as verify, \
                  patch.object(source, "discover", return_value={
                      day: ("https://www.nalog.gov.ru/page", "https://www.nalog.gov.ru/test.zip")}), \
                  patch.object(source, "capture", return_value=(fake, meta)), \
@@ -150,6 +184,7 @@ class Lifecycle(unittest.TestCase):
                  patch.object(p, "flush_outbox", side_effect=lambda: order.append("notify")), \
                  patch.object(p, "git", return_value=Mock(stdout="cafe")):
                 self.assertEqual(p.process("check"), 0)
+                verify.assert_called_once()
                 self.assertEqual(order, ["notify", "push", "notify"])
                 log.assert_called_once()
 

@@ -21,9 +21,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import fns_1yur_semantics as semantic
+from corpus_paths import FNS_LEGAL, require_layout
 from migrated_flake_paths import current_csv_path
 
-CORPUS = ROOT / "flakes/organizations/legal-entity-population"
+CORPUS = ROOT / FNS_LEGAL
 EVENTS = ROOT / "_mw/work/publication-monitor/fns_1yur_events.jsonl"
 MANIFEST = CORPUS / "field-provenance.json"
 MANIFEST_VERSION = "fns-1yur-canonical-migration-1"
@@ -67,13 +68,15 @@ def latest_event_hashes():
 
 
 def files_for_migration():
+    require_layout(ROOT)
     paths = sorted(CORPUS.glob("*/*_1-YUR.csv"))
     if len(paths) != EXPECTED_TOTAL:
         raise MigrationError("UNEXPECTED_SOURCE_FILE_COUNT:" + str(len(paths)))
     dates = []
     for path in paths:
         day = date.fromisoformat(path.name[:10])
-        if path.name != day.isoformat() + "_1-YUR.csv" or path.parent.name != str(day.year):
+        if (path.name != day.isoformat() + "_1-YUR.csv" or path.parent.name != str(day.year)
+                or path.resolve() != path):
             raise MigrationError("INVALID_SOURCE_DATE_PATH:" + str(path))
         dates.append(day)
     if len(set(dates)) != EXPECTED_TOTAL or SOURCE_MISSING_2015 in dates:
@@ -232,29 +235,59 @@ def migrate():
     print("FNS_CANONICAL_MIGRATION_READY_TO_COMMIT",len(converted),flush=True)
 
 
-def verify():
-    """Check the immutable 178-release mapping without rejecting later revisions.
-
-    The original canonical SHA belongs to a historical snapshot. A different
-    current CSV must match a later publication event under the new flake path.
-    """
-    if not MANIFEST.is_file():
+def snapshot_entries():
+    """Resolve the 178 dated entries of the immutable 2012-01 to 2026-11 snapshot."""
+    require_layout(ROOT)
+    if not MANIFEST.is_file() or MANIFEST.resolve() != MANIFEST:
         raise MigrationError("CANONICAL_MANIFEST_NOT_FOUND")
-    doc = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    body = MANIFEST.read_bytes()
+    doc = json.loads(body)
     if doc.get("version") != MANIFEST_VERSION:
         raise MigrationError("UNKNOWN_CANONICAL_MANIFEST")
     if len(doc["mapping"]) != EXPECTED_TOTAL:
         raise MigrationError("CANONICAL_MANIFEST_FILE_COUNT_BAD")
-    latest, events_by_date = latest_event_hashes()
+    manifest_hash = digest(body)
+    _, events_by_date = latest_event_hashes()
+    seen = set()
+    for item in doc["mapping"]:
+        day = date.fromisoformat(item["reference_date"])
+        name = day.isoformat()
+        # The original scrolls path is historical evidence. Resolve it only on read.
+        path = ROOT / current_csv_path(item["path"])
+        if (name in seen or path != CORPUS / str(day.year) / (name + "_1-YUR.csv")
+                or path.resolve() != path):
+            raise MigrationError("CANONICAL_MANIFEST_PATH_INVALID:" + name)
+        seen.add(name)
+        events = events_by_date.get(name, [])
+        if not any(event["type"] == "SCHEMA_MIGRATED"
+                   and event.get("manifest_sha256") == manifest_hash
+                   and event["csv_sha256"] == item["canonical_csv_sha256"]
+                   and current_csv_path(event["csv_path"]) == path.relative_to(ROOT).as_posix()
+                   for event in events):
+            raise MigrationError("CANONICAL_MANIFEST_EVENT_MISMATCH:" + name)
+        yield item, path, events[-1]
+
+
+def snapshot_files():
+    """Historical QA must neither include later releases nor substitute a revision."""
+    files = {}
+    for item, path, _ in snapshot_entries():
+        if digest(path.read_bytes()) != item["canonical_csv_sha256"]:
+            raise MigrationError("HISTORICAL_SNAPSHOT_REQUIRED:" + item["reference_date"])
+        files[item["reference_date"]] = path
+    return files
+
+
+def verify():
+    """Check the immutable mapping and any subsequent, event-backed revisions."""
     unchanged_checks = 0
     revised = 0
-    for item in doc["mapping"]:
+    for item, path, event in snapshot_entries():
         d = date.fromisoformat(item["reference_date"])
-        # The manifest's original scrolls path is a historical fact.
-        path = ROOT / current_csv_path(item["path"])
         content = path.read_bytes()
         current_hash = digest(content)
-        if latest.get(d.isoformat()) != current_hash:
+        if (event["csv_sha256"] != current_hash
+                or current_csv_path(event["csv_path"]) != path.relative_to(ROOT).as_posix()):
             raise MigrationError("CANONICAL_EVENT_HASH_MISMATCH:" + d.isoformat())
         fields, rows = semantic.validate_canonical(content)
         checks = check_identity_sums(content)
@@ -267,10 +300,7 @@ def verify():
         else:
             # Only a new, explicit, already published revision permits a
             # deviation from the historical canonical snapshot.
-            if not any(e.get("type") in ("PUBLISHED_NEW", "PUBLISHED_UPDATED")
-                       and e.get("csv_sha256") == current_hash
-                       and e.get("csv_path") == current_csv_path(item["path"])
-                       for e in events_by_date.get(d.isoformat(), [])):
+            if event["type"] not in ("PUBLISHED_NEW", "PUBLISHED_UPDATED"):
                 raise MigrationError("UNTRACEABLE_CURRENT_REVISION:" + d.isoformat())
             revised += 1
     if revised == 0 and unchanged_checks != 40506:

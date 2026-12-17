@@ -16,13 +16,17 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 import capture_fns_1yur as source
+from fns_archive import checked_target, publication_paths_valid, verify_archive
 from migrated_flake_paths import current_csv_path
 from monitor import MonitorError, send_telegram
 
 EVENTS = HERE / "fns_1yur_events.jsonl"
 WATCHED_CODE = ("AGENTS.md", "scripts/capture_fns_1yur.py",
                 "scripts/migrated_flake_paths.py",
-                "flakes/organizations/legal-entity-population/README.md",
+                "scripts/corpus_paths.py",
+                "scripts/fns_archive.py",
+                (source.CORPUS / "README.md").as_posix(),
+                (source.CORPUS / "field-provenance.json").as_posix(),
                 "scripts/fns_1yur_semantics.py",
                 "scripts/capture_fns_1yur_history.py",
                 "scripts/backfill_fns_1yur_history.py",
@@ -51,7 +55,8 @@ def git(*args, check=True):
     return proc
 
 
-def events_read(path=EVENTS):
+def events_read(path=None):
+    path = EVENTS if path is None else Path(path)
     items, published, acked, baselined, corrected, migrated = [], {}, set(), set(), set(), set()
     if not Path(path).exists():
         return items, published, acked
@@ -93,7 +98,8 @@ def events_read(path=EVENTS):
     return items, published, acked
 
 
-def append_events(records, path=EVENTS):
+def append_events(records, path=None):
+    path = EVENTS if path is None else Path(path)
     if not records:
         return
     Path(path).parent.mkdir(parents=True, exist_ok=True)
@@ -107,6 +113,9 @@ def safe_publish(paths, message):
     paths = sorted(set(paths))
     if not paths:
         return False
+    if not publication_paths_valid(paths, source, relative(EVENTS)):
+        raise PipelineError("INVALID_FNS_PUBLICATION_PATHS")
+    verify()
     base = git("rev-parse", "HEAD").stdout.strip()
     # Rebase replays the commit, so identity must also be configured for that
     # operation; -c only on git commit is insufficient.
@@ -114,8 +123,11 @@ def safe_publish(paths, message):
     git("config", "user.email",
         "41898282+github-actions[bot]@users.noreply.github.com")
     git("add", "--", *paths)
-    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+    staged = git("diff", "--cached", "--name-only", "--no-renames", "-z").stdout
+    if not staged:
         return False
+    if set(staged.rstrip("\0").split("\0")) != set(paths):
+        raise PipelineError("UNEXPECTED_FNS_STAGED_PATHS")
     git("-c", "user.name=github-actions[bot]",
         "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
         "commit", "-m", message)
@@ -235,17 +247,13 @@ def choose_dates(available, mode, first=None, last=None):
 
 
 def verify():
-    files = sorted((REPO / source.CORPUS).glob("*/*_1-YUR.csv"))
-    for file in files:
-        try:
-            d = date.fromisoformat(file.name[:10])
-        except ValueError:
-            raise PipelineError("INVALID_CORPUS_DATE") from None
-        if relative(file) != source.file_for(d).as_posix():
-            raise PipelineError("INVALID_CORPUS_PATH")
-        source.read_csv(file.read_bytes())
-    events_read()
-    print("FNS_1YUR_VERIFY files=", len(files))
+    try:
+        if EVENTS.resolve() != EVENTS:
+            raise ValueError("INVALID_FNS_JOURNAL_PATH")
+        count = verify_archive(REPO, source, events_read()[0])
+    except ValueError as exc:
+        raise PipelineError(str(exc)) from exc
+    print(f"FNS_1YUR_VERIFY files={count}")
     return 0
 
 
@@ -264,6 +272,7 @@ def process(mode, first=None, last=None):
         return verify()
     dry = mode == "dry-run"
     if not dry:
+        verify()
         flush_outbox()
     releases = source.discover(release_years(mode, first, last))
     selected = choose_dates(releases, mode, first, last)
@@ -274,7 +283,7 @@ def process(mode, first=None, last=None):
                 source_page, archive_url = releases[day]
                 data, meta = source.capture(day, archive_url)
                 meta["source_page"] = source_page
-                target = REPO / source.file_for(day)
+                target = checked_target(REPO, source, day)
                 old = target.read_bytes() if target.exists() else None
                 status, n = source.compare(old, data)
                 print("FNS_1YUR_CHECK", day, status, "changed_regions=", n)
@@ -291,7 +300,7 @@ def process(mode, first=None, last=None):
         if changed:
             paths, records = [], []
             for day, status, n, meta, stage in changed:
-                target = REPO / source.file_for(day)
+                target = checked_target(REPO, source, day)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 content = stage.read_bytes()
                 target.write_bytes(content)

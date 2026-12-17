@@ -3,21 +3,17 @@ import csv
 from datetime import date
 import hashlib
 import io
-import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 import zipfile
 
-SCRIPT = Path(__file__).resolve().parents[1] / 'scripts' / 'capture_cbr_offices_reg.py'
-if not SCRIPT.exists():
-    SCRIPT = Path(__file__).parent / 'capture_cbr_offices_reg.py'
-spec = importlib.util.spec_from_file_location('cbr_reg', SCRIPT)
-m = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(m)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import capture_cbr_offices_reg as m
 
 
 def sample_xlsx(formula=False, extra_sheet=False, two_level=True):
@@ -113,6 +109,34 @@ class Parsing(unittest.TestCase):
         with self.assertRaisesRegex(m.CaptureError, 'XLSX_DATA_AFTER_FOOTER'):
             m.convert_xlsx(out.getvalue())
 
+    def test_archive_verification_requires_territorial_files_in_correct_year(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t).resolve()
+            year = root / '2026'
+            year.mkdir()
+            (year / '2026-09-01_OFFICES.csv').write_bytes(b'daily')
+            with self.assertRaisesRegex(m.CaptureError, 'TERRITORIAL_ARCHIVE_EMPTY'):
+                m.verify_archive(root)
+            release = year / '2026-09-01_OFFICES-REG.csv'
+            release.write_bytes(m.convert_xlsx(sample_xlsx()))
+            self.assertEqual(m.verify_archive(root), 1)
+            release.rename(year / '2025-09-01_OFFICES-REG.csv')
+            with self.assertRaisesRegex(m.CaptureError, 'ARCHIVE_DATE_INVALID'):
+                m.verify_archive(root)
+
+    def test_daily_csv_cannot_be_substituted_for_same_date_territorial_release(self):
+        day = Path(__file__).resolve().parents[1] / m.CORPUS / '2026' / '2026-12-01_OFFICES.csv'
+        with self.assertRaisesRegex(m.CaptureError, 'CSV_NATIONAL_TOTAL_MISSING'):
+            m.validate_csv(day.read_bytes())
+
+    def test_monthly_policy_and_workflow_match_shared_collection(self):
+        self.assertEqual(m.CORPUS, 'data/records/russia/authorities/cbr/service-network')
+        self.assertIn('scripts/corpus_paths.py', m.POLICY)
+        self.assertIn(m.CORPUS + '/territorial-offices.md', m.POLICY)
+        workflow = (Path(__file__).resolve().parents[1] /
+                    '.github/workflows/capture-cbr-offices-reg.yml').read_text(encoding='utf-8')
+        self.assertIn('capture_cbr_offices_reg.py verify-archive', workflow)
+
     def test_daily_catches_up_missed_months(self):
         sample = sample_page().replace('</body>',
             '<a href="/vfs/statistics/bank_system/DivisionsPerRegion_010926.xlsx">2026 г.: на 01.09</a></body>')
@@ -121,6 +145,7 @@ class Parsing(unittest.TestCase):
             published = root / 'published' / '2026'
             published.mkdir(parents=True)
             (published / '2026-08-01_OFFICES-REG.csv').write_bytes(m.convert_xlsx(sample_xlsx()))
+            (published / '2026-10-12_OFFICES.csv').write_bytes(b'daily')
             output = root / 'output'
             output.mkdir()
             with patch.object(m, 'CORPUS', str(root / 'published')), patch.object(
@@ -264,11 +289,25 @@ class Parsing(unittest.TestCase):
                                      for col in header[2:]))
                 self.assertEqual(header[:2], ['source_row', 'section_label'])
 
-    def test_daily_only_latest_and_backfill_skips_present(self):
+    def test_daily_requires_an_existing_monthly_archive(self):
+        with tempfile.TemporaryDirectory() as t:
+            directory = Path(t)
+            with patch.object(m, 'CORPUS', str(directory / 'absent')), patch.object(m, 'download') as download:
+                with self.assertRaisesRegex(m.CaptureError, 'TERRITORIAL_ARCHIVE_EMPTY'):
+                    m.collect('daily', None, None, directory)
+                download.assert_not_called()
+
+    def test_daily_only_collects_newer_months(self):
         xlsx = sample_xlsx()
         with tempfile.TemporaryDirectory() as t:
             directory = Path(t)
-            with patch.object(m, 'CORPUS', str(directory / 'empty-archive')), patch.object(m, 'download', side_effect=lambda url, *_: sample_page().encode() if url == m.SOURCE_PAGE else xlsx):
+            archive = directory / 'archive'
+            (archive / '2026').mkdir(parents=True)
+            (archive / '2026' / '2026-09-01_OFFICES-REG.csv').write_bytes(xlsx)
+            directory = directory / 'stage'
+            directory.mkdir()
+            with patch.object(m, 'CORPUS', str(archive)), patch.object(
+                    m, 'download', side_effect=lambda url, *_: sample_page().encode() if url == m.SOURCE_PAGE else xlsx):
                 manifest = m.collect('daily', None, None, directory)
             self.assertEqual(len(manifest), 1)
             self.assertEqual(manifest[0]['file'], '2026-10-01_OFFICES-REG.csv')

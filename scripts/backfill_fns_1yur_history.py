@@ -19,6 +19,7 @@ import capture_fns_1yur_history as history
 import capture_fns_1yur as modern
 from fns_1yur_semantics import convert as canonicalize, SchemaError
 import fns_1yur_pipeline as service
+from fns_archive import checked_target
 
 
 def operate(start, end, *, max_releases=0, dry_run=False):
@@ -26,14 +27,14 @@ def operate(start, end, *, max_releases=0, dry_run=False):
         raise history.HistoryError("HISTORY_PERIOD_INVALID")
     if max_releases < 0:
         raise history.HistoryError("HISTORY_MAX_NEGATIVE")
-    _, published, acked = service.events_read()
+    service.verify()
     releases, failed_pages = history.discover(start, end)
     selected = sorted(releases)
     if max_releases:
         selected = selected[:max_releases]
     staged, errors, existing, done = [], [], [], []
     for day in selected:
-        target = service.REPO / modern.file_for(day)
+        target = checked_target(service.REPO, modern, day)
         if target.exists():
             existing.append(day.isoformat())
             continue

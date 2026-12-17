@@ -18,16 +18,21 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+if __package__:
+    from .corpus_paths import CBR_NETWORK, require_layout
+else:
+    from corpus_paths import CBR_NETWORK, require_layout
+
 SOURCE_URL = "https://www.cbr.ru/banking_sector/credit/cstat/"
 REPO = "ForestTiger-GH/tabularium"
 BRANCH = "main"
-CORPUS_ROOT = "flakes/banking/service-network/bank-regional-offices"
+CORPUS_ROOT = CBR_NETWORK
 # Executable policy inputs; never publish an old run across changes here.
 # Other files, including historical CSVs from different dates, may advance main.
-POLICY_PATHS = ("AGENTS.md", "scripts/capture_cbr_offices.py",
+POLICY_PATHS = ("AGENTS.md", "scripts/corpus_paths.py", "scripts/capture_cbr_offices.py",
                 ".github/workflows/capture-cbr-offices.yml",
                 "tests/test_capture_cbr_offices.py", "tests/fixtures/cbr-offices",
-                CORPUS_ROOT + "/README.md")
+                CORPUS_ROOT + "/README.md", CORPUS_ROOT + "/bank-offices.md")
 PUSH_ATTEMPTS = 3
 TZ = timezone(timedelta(hours=3))
 CSV_PREFIX = ("source_row", "section_label")
@@ -498,6 +503,10 @@ def assert_git_context(repo_root: Path, code_commit: str, strict_remote: bool = 
     if git("status", "--porcelain", "--untracked-files=all").stdout:
         fail("PUBLISH_WORKTREE_DIRTY")
     if strict_remote:
+        try:
+            require_layout(repo_root)
+        except ValueError:
+            fail("PUBLISH_LAYOUT_INVALID")
         remote = git_text("remote", "get-url", "origin")
         if remote not in (f"https://github.com/{REPO}", f"https://github.com/{REPO}.git"):
             fail("PUBLISH_REMOTE_INVALID")

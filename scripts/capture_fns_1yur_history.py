@@ -22,7 +22,10 @@ from urllib.request import Request, HTTPRedirectHandler, build_opener
 from urllib.error import HTTPError, URLError
 import time
 
-import capture_fns_1yur as modern
+if __package__:
+    from . import capture_fns_1yur as modern
+else:
+    import capture_fns_1yur as modern
 
 MIN_DATE = date(2012, 1, 1)
 YEAR_PAGES = {

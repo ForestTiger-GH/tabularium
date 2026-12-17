@@ -11,8 +11,14 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-RUSSIA_CORPORATE_ROOT = Path("scrolls/russia/corporate-disclosures")
-WORLD_CORPORATE_ROOT = Path("scrolls/world/corporate-disclosures")
+if __package__:
+    from .corpus_paths import READABLES, REGISTRY
+else:
+    from corpus_paths import READABLES, REGISTRY
+
+REPO = Path(__file__).resolve().parents[1]
+RUSSIA_CORPORATE_ROOT = REPO / READABLES / "russia/corporate-disclosures"
+WORLD_CORPORATE_ROOT = REPO / READABLES / "world/corporate-disclosures"
 
 RUSSIA_REPORT_ROOTS = (
     RUSSIA_CORPORATE_ROOT / "financial-reporting",
@@ -30,7 +36,7 @@ WORLD_REPORT_ROOTS = (
 RUSSIA_STRATEGY_ROOT = RUSSIA_CORPORATE_ROOT / "strategies"
 WORLD_STRATEGY_ROOT = WORLD_CORPORATE_ROOT / "strategies"
 
-OUTPUT_PATH = Path("registry/corporate-disclosures.md")
+OUTPUT_PATH = REPO / REGISTRY / "corporate-disclosures.md"
 SUPPORTED_EXTENSIONS = {".md", ".html"}
 CONTROL_FILENAMES = {"README.md", "AGENTS.md"}
 
@@ -97,16 +103,24 @@ def is_within(path: Path, parent: Path) -> bool:
 
 
 def iter_publication_files(root: Path):
-    if not root.is_dir():
-        return
-    for path in sorted(root.rglob("*"), key=lambda item: item.as_posix()):
-        if not path.is_file():
-            continue
-        if path.name in CONTROL_FILENAMES:
-            continue
-        if path.suffix.lower() not in SUPPORTED_EXTENSIONS:
-            continue
-        yield path
+    if not root.is_dir() or root.resolve() != root:
+        raise RuntimeError(f"Missing or redirected corporate disclosure directory: {root}")
+
+    def fail(error: OSError) -> None:
+        raise error
+
+    for directory, folders, names in os.walk(root, onerror=fail):
+        folders.sort()
+        for name in folders:
+            if (Path(directory) / name).is_symlink():
+                raise RuntimeError(f"Unexpected directory link in {directory}: {name}")
+        for name in sorted(names):
+            path = Path(directory) / name
+            if name in CONTROL_FILENAMES or path.suffix.lower() not in SUPPORTED_EXTENSIONS:
+                continue
+            if path.is_symlink() or not path.is_file():
+                raise RuntimeError(f"Invalid publication path: {path}")
+            yield path
 
 
 def discover_russia_reports() -> list[ReportArtifact]:
@@ -114,8 +128,6 @@ def discover_russia_reports() -> list[ReportArtifact]:
     malformed: list[Path] = []
 
     for root in RUSSIA_REPORT_ROOTS:
-        if not root.is_dir():
-            continue
         for path in iter_publication_files(root):
             if any(is_within(path, excluded) for excluded in RUSSIA_REPORT_EXCLUDED_ROOTS):
                 continue
@@ -150,8 +162,6 @@ def discover_world_reports() -> list[ReportArtifact]:
     malformed: list[Path] = []
 
     for root in WORLD_REPORT_ROOTS:
-        if not root.is_dir():
-            continue
         for path in iter_publication_files(root):
             match = WORLD_REPORT_FILENAME_RE.fullmatch(path.name)
             if match is None:
@@ -208,9 +218,6 @@ def discover_strategies(
 ) -> list[StrategyArtifact]:
     artifacts: list[StrategyArtifact] = []
     malformed: list[Path] = []
-
-    if not root.is_dir():
-        return artifacts
 
     for path in iter_publication_files(root):
         try:
@@ -392,6 +399,18 @@ def generate() -> str:
         world=True,
     )
 
+    # World annual reports and both strategy routes may contain only navigation.
+    # Losing a populated reporting family must never yield a successful refresh.
+    for family in (
+        RUSSIA_CORPORATE_ROOT / "financial-reporting/ifrs",
+        RUSSIA_CORPORATE_ROOT / "financial-reporting/ras",
+        RUSSIA_CORPORATE_ROOT / "annual-reports",
+        RUSSIA_CORPORATE_ROOT / "issuer-reports",
+        WORLD_CORPORATE_ROOT / "financial-reporting",
+    ):
+        if not any(is_within(item.path, family) for item in russia_reports + world_reports):
+            raise RuntimeError(f"Empty or missing corporate disclosure family: {family}")
+
     validate_report_collisions(russia_reports, "Russian")
     validate_report_collisions(world_reports, "world")
     validate_strategy_collisions(russia_strategies, "Russian")
@@ -401,7 +420,7 @@ def generate() -> str:
         "# Corporate disclosures registry",
         "",
         "This file is generated automatically from the corporate-disclosure source "
-        "routes under `scrolls/russia/` and `scrolls/world/`.",
+        f"routes under `{READABLES}/russia/` and `{READABLES}/world/`.",
         "",
         "The registry has four independent sections. Report tables are latest-period "
         "navigational projections; strategy blocks are publication inventories and are "
@@ -477,8 +496,10 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
+        if OUTPUT_PATH.resolve() != OUTPUT_PATH:
+            raise RuntimeError(f"Redirected registry path: {OUTPUT_PATH}")
         content = generate()
-    except RuntimeError as exc:
+    except (RuntimeError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
 

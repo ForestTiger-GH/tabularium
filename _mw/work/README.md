@@ -2,7 +2,7 @@
 
 Temporary, non-authoritative engineering work for Tabularium.
 
-This directory may contain hands-on pilots, candidate records, queues, checkpoints, scratch mappings, and other development artifacts. Nothing here is part of the authoritative source corpus under `scrolls/`, and nothing here becomes an accepted Tabularium schema, observation, binding, method, or product contract merely by existing here.
+This directory may contain hands-on pilots, candidate records, queues, checkpoints, scratch mappings, and other development artifacts. Nothing here is part of the authoritative source corpus in the source layers of `data/`, and nothing here becomes an accepted Tabularium schema, observation, binding, method, or product contract merely by existing here.
 
 Rules:
 

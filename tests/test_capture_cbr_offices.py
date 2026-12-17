@@ -316,6 +316,13 @@ class WorkflowContractTests(unittest.TestCase):
             encoding="utf-8")
         ci = (repo / ".github/workflows/validate-cbr-offices.yml").read_text(
             encoding="utf-8")
+        self.assertEqual(m.CORPUS_ROOT, "data/records/russia/authorities/cbr/service-network")
+        self.assertIn("scripts/corpus_paths.py", m.POLICY_PATHS)
+        self.assertIn(m.CORPUS_ROOT + "/bank-offices.md", m.POLICY_PATHS)
+        self.assertIn("--corpus-root " + m.CORPUS_ROOT, capture)
+        self.assertIn(m.CORPUS_ROOT + "/${year}/${expected}_OFFICES.csv", monitor)
+        self.assertEqual(ci.count("scripts/corpus_paths.py"), 2)
+        self.assertEqual(ci.count(m.CORPUS_ROOT + "/*.md"), 2)
         self.assertIn("????-??-??_OFFICES.csv", capture)
         self.assertIn("????-??-??_OFFICES.csv", ci)
         self.assertIn("${expected}_OFFICES.csv", monitor)
