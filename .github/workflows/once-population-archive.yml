@@ -12,7 +12,7 @@ jobs:
     if: >-
       github.repository == 'ForestTiger-GH/tabularium' &&
       github.event.repository.private == false &&
-      github.event.before == 'f57467e997c7de49b94e5c9944e58570f9d223b9' &&
+      github.event.before == '048a6618012318e7bd3eeb1302504271295bec39' &&
       github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: ForestTiger-GH/stratbox
-          ref: 3554a269555a4873ec6c7a8cd07ec5a03e8846bd
+          ref: 4a1e90da785d0d880ef06c3e131348d22229f44a
           persist-credentials: false
           path: .population-sdk
           sparse-checkout: src

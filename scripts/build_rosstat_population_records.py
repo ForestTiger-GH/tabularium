@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build local Rosstat population records from the reviewed Tabularium originals.
 
-Run from the checkout with Python 3.10+ and Stratbox 26.1218.2103
+Run from the checkout with Python 3.10+ and Stratbox 26.1219.0010
 (excel and excel-legacy extras). No download, persistent SDK profile or Git write.
 
     python -B scripts/build_rosstat_population_records.py --dry-run
@@ -98,6 +98,9 @@ def extract(box, path, target, issue, kind, data):
     })
     with box.invoke(ACTION, target=target, inputs={"material": material},
                     parameters={"format": path.suffix[1:], "issue_id": issue}) as result:
+        if result.outcome != "succeeded":
+            for item in result.diagnostics:
+                print("  Diagnostic:", getattr(item, "code", "unknown"), file=sys.stderr)
         result.require()
         metadata = result.output("metadata")
         if (metadata["source_sha256"] != digest or metadata["coverage"] != "complete"
@@ -119,7 +122,7 @@ def extract(box, path, target, issue, kind, data):
             print(f"  {role}: {info['row_count']} rows, {len(payload)} bytes", flush=True)
         if edition.regional:
             deltas = metadata["national_deltas"]
-            if len(deltas) != 6 or any(delta != 0 for delta in deltas.values()):
+            if len(deltas) != (6 if edition.annual else 3) or any(delta != 0 for delta in deltas.values()):
                 raise ValueError("Bulletin regional controls failed")
         return files, tuple(metadata["findings"])
 
@@ -143,9 +146,12 @@ def navigation():
             "POPULATION holds regional perimeters and POPULATION-MUN the municipal "
             "hierarchy. A final -OP identifies the operational publication. "
             "The other series is the annual bulletin.\n\n"
-            "Counts are in persons. The 2012-2017 bulletins and the operational series "
-            "use the subject rows of the municipal sheet. From 2018 the bulletin uses "
-            "the dedicated regional sheet with prior-year means. Overlapping perimeters, "
+            "Counts are in persons. The 2012 bulletin and the operational series use "
+            "subject rows on the municipal sheet. For 2013-2017 use the published "
+            "closing stocks from column G of the three sheets in table 4. Cell evidence "
+            "identifies each sheet. From 2018 bulletins include prior-year means. "
+            "The 2023 municipal sheets repeat the Nenets block. Both copies remain. "
+            "Identical regional totals appear once in the regional table. Overlapping perimeters, "
             "parent rows, missing cells and quality flags must be retained. "
             "Read source codes as text.\n"
         ),

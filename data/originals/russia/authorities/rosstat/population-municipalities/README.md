@@ -17,6 +17,6 @@ These originals need no duplicate in `readables/`. For extraction into `records/
 
 Run `python -B scripts/build_rosstat_population_records.py` from the repository root.
 Use `--dry-run` to validate all selected publications without writing, `--year YYYY` to select a reference year or `--channel bulletin|operational` to select a channel.
-Use Python 3.10+ and Stratbox with the Excel and legacy Excel dependencies. The reviewed implementation is [Stratbox 3554a26](https://github.com/ForestTiger-GH/stratbox/tree/3554a269555a4873ec6c7a8cd07ec5a03e8846bd).
+Use Python 3.10+ and Stratbox with the Excel and legacy Excel dependencies. The reviewed implementation is [Stratbox 4a1e90d](https://github.com/ForestTiger-GH/stratbox/tree/4a1e90da785d0d880ef06c3e131348d22229f44a).
 
 The local builder checks the original files by SHA-256 and writes flat, date-prefixed CSV pairs under the matching records route. POPULATION is the regional table, POPULATION-MUN the municipal hierarchy. A final -OP distinguishes the operational release. Preserve incomplete or differing previous outputs for review.
