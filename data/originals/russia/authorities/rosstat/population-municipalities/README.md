@@ -12,3 +12,11 @@ Use ASCII filenames. The `Chisl_MO_` prefix starts with Latin capital C (`U+0043
 The 2019–2021 ZIP files were repacked from Rosstat RAR archives. The contributor reports that the enclosed files were unchanged. Preserve existing archives as stored and retain future releases in their original format. Standardize only the outer filename. Keep revised editions distinguishable.
 
 These originals need no duplicate in `readables/`. For extraction into `records/`, identify the series and edition. Check the table headings and notes for territorial boundaries, codes and census basis. Table numbers and layouts vary by year.
+
+## Manual extraction
+
+Run `python -B scripts/build_rosstat_population_records.py` from the repository root.
+Use `--dry-run` to validate all selected publications without writing, `--year YYYY` to select a reference year or `--channel bulletin|operational` to select a channel.
+Use Python 3.10+ and Stratbox with the Excel and legacy Excel dependencies. The reviewed implementation is [Stratbox 3554a26](https://github.com/ForestTiger-GH/stratbox/tree/3554a269555a4873ec6c7a8cd07ec5a03e8846bd).
+
+The local builder checks the original files by SHA-256 and writes flat, date-prefixed CSV pairs under the matching records route. POPULATION is the regional table, POPULATION-MUN the municipal hierarchy. A final -OP distinguishes the operational release. Preserve incomplete or differing previous outputs for review.
