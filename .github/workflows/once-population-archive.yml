@@ -1,0 +1,68 @@
+name: Materialize reviewed Rosstat population records once
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/once-population-archive.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  records:
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.event.repository.private == false &&
+      github.event.before == 'f57467e997c7de49b94e5c9944e58570f9d223b9' &&
+      github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /data/README.md
+            /data/records/README.md
+            /data/originals/russia/authorities/rosstat/population-municipalities
+            /data/records/russia/authorities/rosstat
+            /data/readables/README.md
+            /data/wiki
+            /data/_registry
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: ForestTiger-GH/stratbox
+          ref: 3554a269555a4873ec6c7a8cd07ec5a03e8846bd
+          persist-credentials: false
+          path: .population-sdk
+          sparse-checkout: src
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Prepare Excel readers
+        run: python -m pip install --disable-pip-version-check xlrd==2.0.2 openpyxl==3.1.5
+      - name: Extract local population tables
+        run: |
+          set -eu
+          export PYTHONPATH="$PWD/.population-sdk/src"
+          python -B -u scripts/build_rosstat_population_records.py
+      - name: Publish only the complete new collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          folder=data/records/russia/authorities/rosstat
+          series="$folder/population-municipalities"
+          test "$(find "$series" -maxdepth 1 -name '*.csv' -type f | wc -l)" -eq 38
+          test "$(find "$series" -mindepth 1 -type d | wc -l)" -eq 0
+          sha256sum "$series"/*.csv
+          git add --sparse -- "$folder/README.md" "$series/README.md" "$series/.gitattributes" "$series"/*.csv
+          test "$(git diff --cached --name-only --diff-filter=A | wc -l)" -eq 41
+          test -z "$(git diff --cached --name-only --diff-filter=a)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Rosstat population by region and municipality for 2012-2025"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:main
