@@ -56,7 +56,7 @@ This map lists populated material classes and documented source routes.
 ## Native Rosstat source archives
 
 - [Short-Term Economic Indicators](data/originals/russia/authorities/rosstat/short-term-indicators/) — source XLSX workbooks.
-- [Population of the Russian Federation by Municipalities](data/originals/russia/authorities/rosstat/population-municipalities/) — native annual Rosstat population workbooks; prepared for direct uploads.
+- [Population of the Russian Federation by Municipalities](data/originals/russia/authorities/rosstat/population-municipalities/) — annual Rosstat statistical bulletins and standalone municipal population tables.
 - [Social and Economic Situation of Russia's Regions](data/originals/russia/authorities/rosstat/socioeconomic-regions/) — original Rosstat regional statistical bulletin archives.
 
 ## Source observations
