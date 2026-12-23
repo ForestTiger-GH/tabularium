@@ -21,6 +21,8 @@ The default range starts in December 2019. The issue calendar includes the month
 the opening annual flow and the actual exceptional escrow dates. The end defaults to the last
 closed month in Moscow. Split large requests by family or dates when the 768 MiB batch limit is reached.
 An unavailable issue stays visible in the run summary. A selection with no usable issues fails.
+The run summary lists unavailable issues separately. Expand **Originals by destination** for the selected
+paths, sizes and SHA-256 values. A preview marks the previously saved hash as `prior` when available.
 If another publication moves main, repeat the dispatch on the current revision.
 
 The [collector](scripts/collect_economic_originals.py) loads pinned Stratbox sources outside the checkout.

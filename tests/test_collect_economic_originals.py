@@ -88,6 +88,23 @@ class Originals(unittest.TestCase):
         self.assertFalse(self.path.exists())
         self.assertEqual(list((self.root / app.ORIGINALS).iterdir()), [])
 
+    def test_report_distinguishes_plans_and_retained_bytes(self):
+        from types import SimpleNamespace
+        def row(status, path=self.name, **changes):
+            fields = dict(target='cbr.corporate_lending.debt_0105a', issue='2026-01-01', status=status,
+                          path=path, before='', sha256='', size=0, reason='')
+            return SimpleNamespace(**{**fields, **changes})
+        old = '1' * 64
+        current = sha256(self.body).hexdigest()
+        failed = row('not_listed', path='', reason='no match')
+        lines, failures = app._report([row('planned', before=old), failed,
+                                       row('retained', sha256=current, size=len(self.body))])
+        report = '\n'.join(lines)
+        self.assertIn('prior `' + old + '`', report)
+        self.assertIn(current, report)
+        self.assertIn(app.ORIGINALS + '/' + self.name, report)
+        self.assertEqual(failures, [failed])
+
     def test_workflow_only_has_manual_dispatch(self):
         text = (app.ROOT / '.github/workflows/collect-economic-originals.yml').read_text(encoding='utf-8')
         self.assertIn('on:\n  workflow_dispatch:', text)

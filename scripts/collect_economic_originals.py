@@ -22,7 +22,7 @@ else:
     from corpus_paths import ORIGINALS, require_layout
 
 ROOT = Path(__file__).resolve().parents[1]
-STRATBOX_REVISION = 'aab50f6bc9eedaf1943b5034b062a71dc003376a'
+STRATBOX_REVISION = '16df4648d0ee54a7a963d034e625823fcd204702'
 FAMILIES = ('bank', 'industries', 'escrow', 'population', 'national', 'regions', 'budget')
 BASE = 'russia/authorities/'
 FOLDERS = {
@@ -185,6 +185,32 @@ def _publish(root, bundle, head, manifest_hash):
     return sorted(dest.relative_to(root).as_posix() for dest in writes)
 
 
+def _report(results):
+    counts = Counter(item.status for item in results)
+    lines = ['## Economic originals', '', f'Stratbox `{STRATBOX_REVISION}`', '',
+             '| Decision | Issues |', '|---|---:|', *[f'| {key} | {count} |' for key, count in sorted(counts.items())]]
+    failures = [r for r in results if r.status not in ('new', 'revised', 'planned', 'retained')]
+    if failures:
+        lines.extend(['', '### Unavailable or deferred issues', ''])
+        for item in failures:
+            reason = re.sub(r'[^A-Za-z0-9_ .:-]', ' ', item.reason)[:150]
+            lines.append(f'- {item.target} {item.issue} — {item.status} {reason}')
+    lines.extend(['', '<details><summary>Originals by destination</summary>', '',
+                  '| Source | Issue | Decision | Location | Bytes | SHA-256 |',
+                  '|---|---|---|---|---:|---|'])
+    for item in results:
+        if not item.path:
+            continue
+        digest = item.sha256 or item.before
+        checksum = f'`{digest}`' if digest else '—'
+        if digest and not item.sha256:
+            checksum = 'prior ' + checksum
+        lines.append(f'| `{item.target}` | {item.issue or "current"} | {item.status} | '
+                     f'`{ORIGINALS}/{item.path}` | {item.size or "—"} | {checksum} |')
+    lines.extend(['', '</details>'])
+    return lines, failures
+
+
 def _fetch(args, bundle, head):
     from stratbox.sdk.economic_originals import DEFAULT_FAMILIES, collect_originals
 
@@ -198,15 +224,7 @@ def _fetch(args, bundle, head):
         refresh=args.refresh, preview=not args.write, budget=BUDGET, progress=progress)
     if _clean() != head:
         raise ValueError('Checkout changed during collection.')
-    counts = Counter(item.status for item in results)
-    lines = ['## Economic originals', '', f'Stratbox `{STRATBOX_REVISION}`', '',
-             '| Decision | Issues |', '|---|---:|', *[f'| {key} | {count} |' for key, count in sorted(counts.items())]]
-    failures = [r for r in results if r.status not in ('new', 'revised', 'planned', 'retained')]
-    if failures:
-        lines.extend(['', '### Unavailable or deferred issues', ''])
-        for item in failures:
-            reason = re.sub(r'[^A-Za-z0-9_ .:-]', ' ', item.reason)[:150]
-            lines.append(f'- {item.target} {item.issue} — {item.status} {reason}')
+    lines, failures = _report(results)
     print('\n'.join(lines))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with _outside(os.environ['GITHUB_STEP_SUMMARY']).open('a', encoding='utf-8') as out:
