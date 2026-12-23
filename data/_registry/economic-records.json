@@ -5788,7 +5788,7 @@
       "observations": 1020,
       "source": "minfin/annex3-annual.xlsx",
       "source_sha256": "45c4e9e7941649cb2cb45f983de9e4496cb79b8e8f2a302db8521800d72ea6f7",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 19341,
@@ -5801,6 +5801,28 @@
       ],
       "target": "minfin.fedbud.annex3.annual"
     },
+    "minfin/annex3-monthly.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "budget",
+      "findings": [],
+      "issue": "rolling",
+      "observations": 8977,
+      "source": "minfin/annex3-monthly.xlsx",
+      "source_sha256": "1ad0807233c68c96107b8bcebcbd1d1834fb821e66892c203f64522dcefa6425",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 151167,
+          "path": "russia/authorities/minfin/fedbud/2026-12-23_ANNEX3-M.csv",
+          "role": "budget",
+          "rows": 47,
+          "schema": "minfin.budget",
+          "sha256": "13d761bf3af3bb8a6a867e0efda07d0ca80dd9958a7f7e030e49208a65118825"
+        }
+      ],
+      "target": "minfin.fedbud.annex3.monthly"
+    },
     "minfin/annex3-quarterly.xlsx": {
       "available_on": "2026-12-23",
       "coverage": "complete",
@@ -5810,7 +5832,7 @@
       "observations": 2961,
       "source": "minfin/annex3-quarterly.xlsx",
       "source_sha256": "1f8daa7e9f17a56c2a0bbcf6353542b111c5ac713fbc2981781a678bb1f87638",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 52281,
@@ -5832,7 +5854,7 @@
       "observations": 740,
       "source": "minfin/annex6-annual.xlsx",
       "source_sha256": "2bf1bf277720fd1f4c0073f953073db3416266562133611ac2fec8bd04101949",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 13848,
@@ -5854,7 +5876,7 @@
       "observations": 6303,
       "source": "minfin/annex6-monthly.xlsx",
       "source_sha256": "d797164aed210f2529e3321bfa56ffeed4b4824380edb834f6e3ed96c95cf402",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 105254,
@@ -5876,7 +5898,7 @@
       "observations": 2079,
       "source": "minfin/annex6-quarterly.xlsx",
       "source_sha256": "8de78e44676c8a90bc77d1d06f23efca2e8f8bd91e568e6ebfbcd6b8c606853a",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 36611,
@@ -5900,7 +5922,7 @@
       "observations": 620,
       "source": "minfin/annex8-annual.xlsx",
       "source_sha256": "24d4f283e2b8fa0d6289ad9b7bfd2244543a334ff768ada23b1617f34176ced2",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 10786,
@@ -5922,7 +5944,7 @@
       "observations": 5320,
       "source": "minfin/annex8-monthly.xlsx",
       "source_sha256": "6993d7213f42a62965786d02b3621a5da23bd76a421149512de8bb4295132c7e",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 83356,
@@ -5944,7 +5966,7 @@
       "observations": 1764,
       "source": "minfin/annex8-quarterly.xlsx",
       "source_sha256": "dde3b4277635f041bde2cf8f6a88977ea45da1f073e9712e59ebc0ca2aa8c090",
-      "stratbox": "16df4648d0ee54a7a963d034e625823fcd204702",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
       "tables": [
         {
           "bytes": 28823,
@@ -5956,6 +5978,2614 @@
         }
       ],
       "target": "minfin.conbud.quarterly"
+    },
+    "rosstat/population-municipalities/BUL_MO_2012.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role",
+        "localities.component_mismatch"
+      ],
+      "hierarchy": {
+        "controls": 67,
+        "duplicates": 0,
+        "input_rows": 25962,
+        "localities": 2254,
+        "municipalities": 23557,
+        "nonempty_totals": 25896,
+        "subject_rows": 84,
+        "unresolved": 428
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 8,
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 25896,
+      "issue": "2012",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2012.zip",
+      "source_sha256": "83d9a6a0026235542e03a570927891af3e0bb0e54df0433d5b30d4b001521ecd",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5275,
+          "path": "russia/authorities/rosstat/population-municipalities/2012-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 84,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "de1c681a725accf580d05c5b832c82d11ce6178572236ae351ab5082b3023d1f"
+        },
+        {
+          "bytes": 4068222,
+          "path": "russia/authorities/rosstat/population-municipalities/2012-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 23557,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "da6fa5a7783bd46362e5686ce6b4aa4b11494862880357f2403e16dec5fc30d3"
+        },
+        {
+          "bytes": 423825,
+          "path": "russia/authorities/rosstat/population-municipalities/2012-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2254,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "60d7f2f5991187c8588c09abefdca2ad416abbcde4c53dac9ce111cbcdc40540"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 36,
+          "dash": 3,
+          "reported": 6723
+        },
+        "municipalities": {
+          "blank": 41,
+          "dash": 9,
+          "reported": 70620,
+          "unparsed": 1
+        },
+        "regions": {
+          "reported": 252
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2013.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 68,
+        "duplicates": 0,
+        "input_rows": 25832,
+        "localities": 2344,
+        "municipalities": 23336,
+        "nonempty_totals": 25764,
+        "subject_rows": 84,
+        "unresolved": 356
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 25764,
+      "issue": "2013",
+      "national_deltas": {
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [
+        {
+          "code": "",
+          "label": "Хакуринохабльское сельское поселение",
+          "region": "sb-ru:adygea@subject",
+          "row": 73
+        },
+        {
+          "code": "",
+          "label": "Хакуринохабльское сельское поселение",
+          "region": "sb-ru:adygea@subject",
+          "row": 74
+        }
+      ],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2013.zip",
+      "source_sha256": "37791d3230211395628d7e8cb92b42ecc84e847f6b8d0794646062827b587218",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5404,
+          "path": "russia/authorities/rosstat/population-municipalities/2013-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 85,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "4f34b0a182ff3c65d261fdd465096f9805a9d50d88bc1b831f073a52513bfc6b"
+        },
+        {
+          "bytes": 4032215,
+          "path": "russia/authorities/rosstat/population-municipalities/2013-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 23336,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "54aa60f9e08230cb78b121fd2588dd60489aa69b1d578ead6e8d6a79d2cd1e93"
+        },
+        {
+          "bytes": 437918,
+          "path": "russia/authorities/rosstat/population-municipalities/2013-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2344,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "57ca23f1ef84526a852868f9796a54792d03f4d62746226176e701628467ef1a"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 34,
+          "reported": 6998
+        },
+        "municipalities": {
+          "blank": 15,
+          "reported": 69992,
+          "unparsed": 1
+        },
+        "regions": {
+          "reported": 255
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2014.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 68,
+        "duplicates": 0,
+        "input_rows": 25590,
+        "localities": 2311,
+        "municipalities": 23127,
+        "nonempty_totals": 25521,
+        "subject_rows": 84,
+        "unresolved": 371
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 4
+      },
+      "hierarchy_totals": 25521,
+      "issue": "2014",
+      "national_deltas": {
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "total",
+            "rural"
+          ],
+          "municipalities": 16952,
+          "region": "sb-ru:moscow-oblast@subject",
+          "regions": 20
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2014.zip",
+      "source_sha256": "37ab79dfc4e880d1d5c132cba5bd51f419d6d0918f469da90dcb71042bdd2cba",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5404,
+          "path": "russia/authorities/rosstat/population-municipalities/2014-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 85,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "36dbadcbd6d1d95286dbcb11725153a51e53a2bb2cd1c97e988508b11669bb9d"
+        },
+        {
+          "bytes": 3994216,
+          "path": "russia/authorities/rosstat/population-municipalities/2014-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 23127,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "ab3e80848e2dd9f06aabfa324d9c1e771a8801cbb1b964ce8b5633a2014418be"
+        },
+        {
+          "bytes": 430722,
+          "path": "russia/authorities/rosstat/population-municipalities/2014-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2311,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "d3fefdf0ac4e1368c6312df861abfeb197785acc8a2e1e18275cdf13941d0b8b"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 7,
+          "reported": 6926
+        },
+        "municipalities": {
+          "blank": 15,
+          "reported": 69360,
+          "unparsed": 6
+        },
+        "regions": {
+          "reported": 255
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2015.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 68,
+        "duplicates": 0,
+        "input_rows": 25737,
+        "localities": 2326,
+        "municipalities": 23257,
+        "nonempty_totals": 25670,
+        "subject_rows": 86,
+        "unresolved": 378
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 25670,
+      "issue": "2015",
+      "national_deltas": {
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "total",
+            "urban",
+            "rural"
+          ],
+          "municipalities": 25629,
+          "region": "sb-ru:sevastopol@subject",
+          "regions": 108
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2015.zip",
+      "source_sha256": "ba73d81709f45613d36b6e4a24754b0c0482abd3e79f57d2e0e00f4825ab6531",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2015-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "d5d72adcdbcc9d156914399ea35eabc76f411d315266d52af934305d86e36b51"
+        },
+        {
+          "bytes": 4018877,
+          "path": "russia/authorities/rosstat/population-municipalities/2015-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 23257,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "c7bab5efe8e5ca1e42a934b73bbfec00220d0b2dc710a6a8cd685912646bdfb3"
+        },
+        {
+          "bytes": 432642,
+          "path": "russia/authorities/rosstat/population-municipalities/2015-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2326,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "39494dd85b884b8ee8741ccdadcf07fae27a23869090a0238e6de6942c44dd1c"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 4,
+          "reported": 6974
+        },
+        "municipalities": {
+          "blank": 19,
+          "reported": 69751,
+          "unparsed": 1
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2016.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.unqualified_municipal_role",
+        "localities.component_mismatch"
+      ],
+      "hierarchy": {
+        "controls": 68,
+        "duplicates": 0,
+        "input_rows": 25213,
+        "localities": 2329,
+        "municipalities": 22730,
+        "nonempty_totals": 25148,
+        "subject_rows": 86,
+        "unresolved": 384
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 2
+      },
+      "hierarchy_totals": 25148,
+      "issue": "2016",
+      "national_deltas": {
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2016.zip",
+      "source_sha256": "80f0c44b09ba4ab244d5cf2e75a1f602dd2bbcc6819a0cc789f0406a54f51d3b",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2016-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "e4d6fe7fa794d646eb247be109057f0c9605d28e16c85d3f1a03ed76291cbd73"
+        },
+        {
+          "bytes": 3923236,
+          "path": "russia/authorities/rosstat/population-municipalities/2016-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 22730,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "ea452e81451a8741a751553357102e5281d05739838a23b66ba72e701a822b63"
+        },
+        {
+          "bytes": 430146,
+          "path": "russia/authorities/rosstat/population-municipalities/2016-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2329,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "a9a3e208ff68fa6ca73e730d3d4cbf4f93556b8fd0b74cf0c95eaeea41c437d2"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 11,
+          "reported": 6976
+        },
+        "municipalities": {
+          "blank": 16,
+          "reported": 68174
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2017.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 85,
+        "duplicates": 0,
+        "input_rows": 25119,
+        "localities": 2331,
+        "municipalities": 22616,
+        "nonempty_totals": 25034,
+        "subject_rows": 87,
+        "unresolved": 364
+      },
+      "hierarchy_findings": {},
+      "hierarchy_totals": 25034,
+      "issue": "2017",
+      "national_deltas": {
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2017.zip",
+      "source_sha256": "53405c960a0875b4ef8057543bab1a2b6f060d13d54fd32c99354c3ac92b7909",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2017-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "bf35cc31683d5a0542d1e31229638caffa57067af925359c5341b49e205f9774"
+        },
+        {
+          "bytes": 3908619,
+          "path": "russia/authorities/rosstat/population-municipalities/2017-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 22616,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "dea41946129a6549fbf25bf132e6f9b7377674a440461b505462b35d3752cde2"
+        },
+        {
+          "bytes": 429998,
+          "path": "russia/authorities/rosstat/population-municipalities/2017-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2331,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "2ba4cd5f2caecc3f90c0283bbfb7cb334d258a435dc125029450ea3361c09c31"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "localities": {
+          "blank": 17,
+          "dash": 1,
+          "reported": 6975
+        },
+        "municipalities": {
+          "blank": 17,
+          "reported": 67831
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2018.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 85,
+        "duplicates": 0,
+        "input_rows": 24740,
+        "localities": 2339,
+        "municipalities": 22229,
+        "nonempty_totals": 24655,
+        "subject_rows": 87,
+        "unresolved": 360
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 24655,
+      "issue": "2018",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2018.zip",
+      "source_sha256": "18d7be8b1de957a8d5ab46e1dde7245221ede8e54b4521e6388d4dd5ffcb501e",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2018-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "31f900c2d199dfffdd99dd1b64dea2895ddea38c3c95383b8cb7f475c7264f97"
+        },
+        {
+          "bytes": 3836591,
+          "path": "russia/authorities/rosstat/population-municipalities/2018-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 22229,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "65d8b9aa7851bce00c766b797792a90a16fe2f3b25ef58bfb35f337a1fc9115d"
+        },
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2017_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "9f29e89ffd401b4ca5554f7f3b229ad657781ef0608488dde3624b7b921560af"
+        },
+        {
+          "bytes": 428092,
+          "path": "russia/authorities/rosstat/population-municipalities/2018-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2339,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "6b588f9811cafc876f4f886855965feed2a74eb5a6bd64897b45278e38712cc9"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 19,
+          "reported": 6998
+        },
+        "municipalities": {
+          "blank": 42,
+          "reported": 66643,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2019.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 84,
+        "duplicates": 0,
+        "input_rows": 24378,
+        "localities": 2340,
+        "municipalities": 21867,
+        "nonempty_totals": 24295,
+        "subject_rows": 87,
+        "unresolved": 343
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 24295,
+      "issue": "2019",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "total",
+            "urban",
+            "rural"
+          ],
+          "municipalities": 13637,
+          "region": "sb-ru:kaluga@subject",
+          "regions": 14
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2019.zip",
+      "source_sha256": "ff2c8a6a3d1185e64d998bce006d31c8c9d65fcde4d2ee9a364fb9463fe7e3c0",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5505,
+          "path": "russia/authorities/rosstat/population-municipalities/2019-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "08c931d60ac7196b3ce01d47a10acf5781c135a479ad6714fdf21ad2fd4c496f"
+        },
+        {
+          "bytes": 3772650,
+          "path": "russia/authorities/rosstat/population-municipalities/2019-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 21867,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "c55fc1d5881826a75bac945a1f05a201b8c4bc8177c711be1810a754e76827aa"
+        },
+        {
+          "bytes": 5504,
+          "path": "russia/authorities/rosstat/population-municipalities/2018_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "8e7153ae3e5edf7b101617a8e576b38b4d90cec057472a547fe642945e3d3913"
+        },
+        {
+          "bytes": 426968,
+          "path": "russia/authorities/rosstat/population-municipalities/2019-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2340,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "713a1c7ab604b760d1ecf308113c9fc7d5979cb1f8947c098e890e5bf87c7ce8"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 17,
+          "reported": 7003
+        },
+        "municipalities": {
+          "blank": 40,
+          "reported": 65559,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2020.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 84,
+        "duplicates": 0,
+        "input_rows": 23638,
+        "localities": 2322,
+        "municipalities": 21145,
+        "nonempty_totals": 23558,
+        "subject_rows": 87,
+        "unresolved": 356
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 23558,
+      "issue": "2020",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "urban",
+            "rural"
+          ],
+          "municipalities": 13283,
+          "region": "sb-ru:kaliningrad@subject",
+          "regions": 34
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2020.zip",
+      "source_sha256": "0d918cec7df2e4cda38b17750d3c4fe37aa83a216df8af01e833c1e5b20b3fb5",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "46de215bfe2fff992cb2c9023c9461a41fbb0bbdc0206106064d21ab0d13b62f"
+        },
+        {
+          "bytes": 3645187,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 21145,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "730e5f9065f4cd1c978b71911d7635c30fef47b9e3b3ebbd37662fada1d461b0"
+        },
+        {
+          "bytes": 5505,
+          "path": "russia/authorities/rosstat/population-municipalities/2019_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "fbeb30e9bb0c123fa63bd61c5704f532d1ac6dd698d55c18d4106df96bace771"
+        },
+        {
+          "bytes": 413919,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2322,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "a776254827b38d6c3538fdfaa691fa3cc4c5a1881b4bf5543510e943921fb57f"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 26,
+          "reported": 6940
+        },
+        "municipalities": {
+          "blank": 30,
+          "reported": 63403,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2021.zip": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 86,
+        "duplicates": 0,
+        "input_rows": 22987,
+        "localities": 2331,
+        "municipalities": 20483,
+        "nonempty_totals": 22904,
+        "subject_rows": 87,
+        "unresolved": 343
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 22904,
+      "issue": "2021",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [
+        {
+          "code": "6736500000",
+          "label": "Внутригородское муниципальное образование города Севастополя город Инкерман",
+          "region": "sb-ru:sevastopol@subject",
+          "row": 22900
+        },
+        {
+          "code": "673650000011000",
+          "label": "Внутригородское муниципальное образование города Севастополя город Инкерман",
+          "region": "sb-ru:sevastopol@subject",
+          "row": 22901
+        }
+      ],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2021.zip",
+      "source_sha256": "2775a2bd56ac2ebf61a1b389874a7f2c965dd52c9a71df66ea991b8b3b4321a2",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5501,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "b062d30f5f009b0137db8ff65b726883c13eccb894fa017d725c023d1169e9b6"
+        },
+        {
+          "bytes": 3524017,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 20483,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "704b95329730586b249c96dffec3828ececab6b2faed8832d66fbccdecf473c4"
+        },
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2020_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "5f6ab77494dd06841045c1ccf084886e067847d70a5e4efe37d71f340ef2c1e2"
+        },
+        {
+          "bytes": 412273,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2331,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "0a913bc91bf3573a129ce3acf4e824d9cce5e0466ffb3de19832280f451483d9"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 13,
+          "reported": 6980
+        },
+        "municipalities": {
+          "blank": 22,
+          "reported": 61425,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2022.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.unqualified_municipal_role",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 82,
+        "duplicates": 0,
+        "input_rows": 22334,
+        "localities": 2289,
+        "municipalities": 19876,
+        "nonempty_totals": 22250,
+        "subject_rows": 87,
+        "unresolved": 389
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 2
+      },
+      "hierarchy_totals": 22250,
+      "issue": "2022",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "rural"
+          ],
+          "municipalities": 22094,
+          "region": "sb-ru:saint-petersburg@subject",
+          "regions": 38
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2022.xlsx",
+      "source_sha256": "bfbf55cfb81ee7a31a4d2700878548cb0ab70a464c15c3c94ecb8636bb2bcd33",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5500,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "0ebc5553b9db08f8ed37c09a18aab6742e41ea18368850bc3cf03e8f58bb2e25"
+        },
+        {
+          "bytes": 3393697,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 19876,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "90e8cfcbc1cfe5b33c724a066800cb45514234844cd4d3f9e957142f89109f23"
+        },
+        {
+          "bytes": 5501,
+          "path": "russia/authorities/rosstat/population-municipalities/2021_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "dab80e44bcf0a90365bf359c45350c7e45f9446300528c11957c8b18daf98451"
+        },
+        {
+          "bytes": 397206,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2289,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "3b307c2f6a863f012f2655eadafb106fab1324f9d3bf6f3247c8011d1043c9af"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 14,
+          "reported": 6853
+        },
+        "municipalities": {
+          "blank": 42,
+          "reported": 59586
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2023.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.unqualified_municipal_role",
+        "localities.component_mismatch",
+        "published_subject_disagreement"
+      ],
+      "hierarchy": {
+        "controls": 78,
+        "duplicates": 23,
+        "input_rows": 21148,
+        "localities": 2290,
+        "municipalities": 18669,
+        "nonempty_totals": 21069,
+        "subject_rows": 88,
+        "unresolved": 384
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 2
+      },
+      "hierarchy_totals": 21069,
+      "issue": "2023",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [
+        {
+          "fields": [
+            "urban",
+            "rural"
+          ],
+          "municipalities": 4261,
+          "region": "sb-ru:north-ossetia@subject",
+          "regions": 53
+        }
+      ],
+      "source": "rosstat/population-municipalities/BUL_MO_2023.xlsx",
+      "source_sha256": "6759601d7a94dd16c11cb8ef1173e94c5edba10149c4e38c9f10cc4198c2c443",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "b1ce75053a86757657e775178f84580f2c77a2703d2dd8cb55ed409aff70df33"
+        },
+        {
+          "bytes": 3182393,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 18669,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "745050e1a3090a809184528de950cddc293bac10b8a0118967a492ce730ccbc2"
+        },
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2022_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "e2024b5366b23692b8dbb014a9818c6a1c3b9ed2964d235a580260c2756dc6fa"
+        },
+        {
+          "bytes": 391583,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2290,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "d5d55bcb1eca0bba425c62c416a27b64279ef179b6f001a87adc26cebc336469"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 16,
+          "dash": 2,
+          "reported": 6852
+        },
+        "municipalities": {
+          "blank": 97,
+          "dash": 1,
+          "reported": 55909
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/BUL_MO_2024.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 79,
+        "duplicates": 0,
+        "input_rows": 20485,
+        "localities": 2280,
+        "municipalities": 18039,
+        "nonempty_totals": 20407,
+        "subject_rows": 87,
+        "unresolved": 390
+      },
+      "hierarchy_findings": {},
+      "hierarchy_totals": 20407,
+      "issue": "2024",
+      "national_deltas": {
+        "average_rural": 0,
+        "average_total": 0,
+        "average_urban": 0,
+        "rural": 0,
+        "total": 0,
+        "urban": 0
+      },
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/BUL_MO_2024.xlsx",
+      "source_sha256": "25f020e9a4662d27a06ce7f87b9771004abd9c172a651da62c5be1090f70dcfe",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "350e3e3a4a397ffa246bebf8096f1031ae1514bd8a1793769d9b45ae93307bb3"
+        },
+        {
+          "bytes": 3057832,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-MUN.csv",
+          "role": "municipalities",
+          "rows": 18039,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "ff26dcf8b137b5a81ce68499b67aeee0def141d0c967cf8eb74875bfc5071fde"
+        },
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2023_POPULATION-AVG.csv",
+          "role": "averages",
+          "rows": 87,
+          "schema": "rosstat.population.averages.compact",
+          "sha256": "bdb4ce5bc41bdedc32ab6f948531c42d535427e62e062865148fb4cdfdf2a92e"
+        },
+        {
+          "bytes": 385103,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-LOC.csv",
+          "role": "localities",
+          "rows": 2280,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "de8c682134c88a2150eca50811a91b7ef51f4056771b3da2dffd5e3eab21560c"
+        }
+      ],
+      "target": "rosstat.population_municipalities",
+      "value_statuses": {
+        "averages": {
+          "reported": 261
+        },
+        "localities": {
+          "blank": 6,
+          "reported": 6834
+        },
+        "municipalities": {
+          "blank": 9,
+          "reported": 54108
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2020.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 84,
+        "duplicates": 0,
+        "input_rows": 23638,
+        "localities": 2322,
+        "municipalities": 21145,
+        "nonempty_totals": 23558,
+        "subject_rows": 87,
+        "unresolved": 356
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 23558,
+      "issue": "2020",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2020.xlsx",
+      "source_sha256": "b71c309b9467e8204137839edb62d4a804f7bedd45063fe7bb40556626d1fec3",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5503,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "b2c432e501a8ce5e26163a6ba37e85237f284da30d7879e43c0c545c4d7f6e02"
+        },
+        {
+          "bytes": 3645187,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 21145,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "730e5f9065f4cd1c978b71911d7635c30fef47b9e3b3ebbd37662fada1d461b0"
+        },
+        {
+          "bytes": 413919,
+          "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2322,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "a776254827b38d6c3538fdfaa691fa3cc4c5a1881b4bf5543510e943921fb57f"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 26,
+          "reported": 6940
+        },
+        "municipalities": {
+          "blank": 30,
+          "reported": 63403,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2021.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.non_integral_person",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 86,
+        "duplicates": 0,
+        "input_rows": 22987,
+        "localities": 2331,
+        "municipalities": 20483,
+        "nonempty_totals": 22904,
+        "subject_rows": 87,
+        "unresolved": 343
+      },
+      "hierarchy_findings": {
+        "non_integral_person": 1
+      },
+      "hierarchy_totals": 22904,
+      "issue": "2021",
+      "national_deltas": {},
+      "qualified_homonyms": [
+        {
+          "code": "6736500000",
+          "label": "Внутригородское муниципальное образование города Севастополя город Инкерман",
+          "region": "sb-ru:sevastopol@subject",
+          "row": 22900
+        },
+        {
+          "code": "673650000011000",
+          "label": "Внутригородское муниципальное образование города Севастополя город Инкерман",
+          "region": "sb-ru:sevastopol@subject",
+          "row": 22901
+        }
+      ],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2021.xlsx",
+      "source_sha256": "58fea3b14350de7e2f4f8836ac04e14983a9103eea63fa668d20b96490ac1171",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5501,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "e7310756c639c842ca22fcdb8f55a17467ca5daa1d748d37c8a17f6fe52af4db"
+        },
+        {
+          "bytes": 3524017,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 20483,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "704b95329730586b249c96dffec3828ececab6b2faed8832d66fbccdecf473c4"
+        },
+        {
+          "bytes": 412273,
+          "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2331,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "0a913bc91bf3573a129ce3acf4e824d9cce5e0466ffb3de19832280f451483d9"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 13,
+          "reported": 6980
+        },
+        "municipalities": {
+          "blank": 21,
+          "missing": 1,
+          "reported": 61425,
+          "unparsed": 2
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2022.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 81,
+        "duplicates": 0,
+        "input_rows": 22325,
+        "localities": 2294,
+        "municipalities": 19863,
+        "nonempty_totals": 22242,
+        "subject_rows": 87,
+        "unresolved": 384
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 2
+      },
+      "hierarchy_totals": 22242,
+      "issue": "2022",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2022.xlsx",
+      "source_sha256": "afbeffcd8b5822a9f415ed237dd73dbd134e329eb9e5684127f495a844f7c608",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5499,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "1a1a22321148769abc7d6f1999ed40f196ae07ac1ff3dad473cd42a210c897bc"
+        },
+        {
+          "bytes": 3393656,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 19863,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "e462bfe615e563de22c1f6ff9707f995bd61ed44a647bb98702c2e58a0b34d02"
+        },
+        {
+          "bytes": 399159,
+          "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2294,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "d872aab087edb7cfff7e87aeda181b9601e04929da45a32a3892ed24a65dfd98"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 10,
+          "reported": 6872
+        },
+        "municipalities": {
+          "blank": 42,
+          "reported": 59547
+        },
+        "regions": {
+          "blank": 1,
+          "reported": 260
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2023.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.component_mismatch",
+        "municipalities.unqualified_municipal_role",
+        "localities.component_mismatch"
+      ],
+      "hierarchy": {
+        "controls": 78,
+        "duplicates": 23,
+        "input_rows": 21149,
+        "localities": 2290,
+        "municipalities": 18670,
+        "nonempty_totals": 21069,
+        "subject_rows": 88,
+        "unresolved": 388
+      },
+      "hierarchy_findings": {
+        "component_mismatch": 2
+      },
+      "hierarchy_totals": 21069,
+      "issue": "2023",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2023.xlsx",
+      "source_sha256": "6473906f2ea7059a2a2341b6542fb45be8421996a79c42dbf87ca7acbc48f7f1",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5491,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "d6dcb6543c42965e143fe242154afa169f9cd0927c2e1ee1fa94c5745cd2a822"
+        },
+        {
+          "bytes": 3182681,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 18670,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "f8dafcc857480e0316a9aa908a53f7904de83f4b5efdbe3d73a98ac7eb78b539"
+        },
+        {
+          "bytes": 391361,
+          "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2290,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "f94bc0e431219dc335bb46956f5fd1b588d7c5d22b88818e1997ecb3c2e0b028"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 17,
+          "dash": 149,
+          "reported": 6704
+        },
+        "municipalities": {
+          "blank": 116,
+          "dash": 1,
+          "reported": 55893
+        },
+        "regions": {
+          "blank": 1,
+          "reported": 260
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2024.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 79,
+        "duplicates": 0,
+        "input_rows": 20485,
+        "localities": 2280,
+        "municipalities": 18039,
+        "nonempty_totals": 20407,
+        "subject_rows": 87,
+        "unresolved": 390
+      },
+      "hierarchy_findings": {},
+      "hierarchy_totals": 20407,
+      "issue": "2024",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2024.xlsx",
+      "source_sha256": "6af1b4c3687ec4fc855977e244c0f68e0ec5eb3bed8c24a826364937375442f2",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "965ddb854a69e47cfd9c9bf194c4e57704d7485a6948b41325780a4905b51ecd"
+        },
+        {
+          "bytes": 3057832,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 18039,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "ff26dcf8b137b5a81ce68499b67aeee0def141d0c967cf8eb74875bfc5071fde"
+        },
+        {
+          "bytes": 385103,
+          "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2280,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "de8c682134c88a2150eca50811a91b7ef51f4056771b3da2dffd5e3eab21560c"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 6,
+          "reported": 6834
+        },
+        "municipalities": {
+          "blank": 9,
+          "reported": 54108
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/population-municipalities/Chisl_MO_01-01-2025.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "population",
+      "findings": [
+        "municipalities.unqualified_municipal_role"
+      ],
+      "hierarchy": {
+        "controls": 78,
+        "duplicates": 0,
+        "input_rows": 19794,
+        "localities": 2286,
+        "municipalities": 17343,
+        "nonempty_totals": 19716,
+        "subject_rows": 87,
+        "unresolved": 236
+      },
+      "hierarchy_findings": {},
+      "hierarchy_totals": 19716,
+      "issue": "2025",
+      "national_deltas": {},
+      "qualified_homonyms": [],
+      "regional_differences": [],
+      "source": "rosstat/population-municipalities/Chisl_MO_01-01-2025.xlsx",
+      "source_sha256": "96ec196a9d03c94762f7ded05fd5126217073c4a7029a4b2a3c23038cbf3258d",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 5492,
+          "path": "russia/authorities/rosstat/population-municipalities/2025-01-01_POPULATION-OP.csv",
+          "role": "regions",
+          "rows": 87,
+          "schema": "rosstat.population.regions.compact",
+          "sha256": "9eba5e57db986ec4df4eebb8e7974345f9f5059947f5fd8b6fb1eb1b43d247df"
+        },
+        {
+          "bytes": 2941622,
+          "path": "russia/authorities/rosstat/population-municipalities/2025-01-01_POPULATION-MUN-OP.csv",
+          "role": "municipalities",
+          "rows": 17343,
+          "schema": "rosstat.population.municipalities.compact",
+          "sha256": "7b0b7f67a2b32dde9c6c2d7074c70efd96a651677f6e48b646b0e1d41f63e738"
+        },
+        {
+          "bytes": 380298,
+          "path": "russia/authorities/rosstat/population-municipalities/2025-01-01_POPULATION-LOC-OP.csv",
+          "role": "localities",
+          "rows": 2286,
+          "schema": "rosstat.population.localities.compact",
+          "sha256": "2f906f56e77867a3161243d68e9704ebb41dc2b7b9bdd8ce5d846c44a2926970"
+        }
+      ],
+      "target": "rosstat.population_operational",
+      "value_statuses": {
+        "localities": {
+          "blank": 14,
+          "dash": 45,
+          "reported": 6799
+        },
+        "municipalities": {
+          "blank": 13,
+          "dash": 446,
+          "reported": 51570
+        },
+        "regions": {
+          "reported": 261
+        }
+      }
+    },
+    "rosstat/short-term-indicators/2024-05.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-05",
+      "source": "rosstat/short-term-indicators/2024-05.xlsx",
+      "source_sha256": "69365b1274c212abcdd158ca456c29b99947871a075b07eb12c0a0b8ce3088b7",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17833746,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-05.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "192b26711afe3147d9bec8be8fc0309d5107f5f4fff5e7506a55508c290c92db"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 919,
+        "reported": 12664
+      }
+    },
+    "rosstat/short-term-indicators/2024-06.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-06",
+      "source": "rosstat/short-term-indicators/2024-06.xlsx",
+      "source_sha256": "a52046ba7905b52931eb07d4949873982f2632ecd538a862b6083362495b1589",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17835230,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-06.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "ac59a5e45a605e5f7eb84d71b0d7a626bda219261f8b8d01dafaf0af47c099a1"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 864,
+        "reported": 12719
+      }
+    },
+    "rosstat/short-term-indicators/2024-07.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-07",
+      "source": "rosstat/short-term-indicators/2024-07.xlsx",
+      "source_sha256": "66984b7b3a06ec6ca57f0e113c92b6ec6856dbd39dd866b498d01f12fc22c2a0",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17835461,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-07.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "e135f88c3283f65d28f43bda56aa55946f78b0bb6d87b35efecec5558f9de778"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 833,
+        "reported": 12750
+      }
+    },
+    "rosstat/short-term-indicators/2024-08.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-08",
+      "source": "rosstat/short-term-indicators/2024-08.xlsx",
+      "source_sha256": "d38a5e1545e9ecde4c751a25c51284e03b03ad735c750768928ff53cc4a615d0",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17836556,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-08.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "262a041595dc75fef87f850232d66f40ece1ca3288537a8e10757d6355238047"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 802,
+        "reported": 12781
+      }
+    },
+    "rosstat/short-term-indicators/2024-09.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-09",
+      "source": "rosstat/short-term-indicators/2024-09.xlsx",
+      "source_sha256": "4c3871dfefe956d562d4a69d419b3360d988d3ebc376bd55547b17c9e0e6af0c",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17837171,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-09.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "c81e9beb1486afb3e5d7eccd90ad0e0906fb579248bb2c1e2cce7e82834c46fb"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 750,
+        "reported": 12833
+      }
+    },
+    "rosstat/short-term-indicators/2024-10.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-10",
+      "source": "rosstat/short-term-indicators/2024-10.xlsx",
+      "source_sha256": "2ffc64acf0c25e8df4b07ac16682ba6d943d92e542b68450e338d340e9aff947",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17837986,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-10.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "421542e3440094e5d3f44a50611214e8aa393fac2b6b503ee1a43157bdbccaf6"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 715,
+        "reported": 12868
+      }
+    },
+    "rosstat/short-term-indicators/2024-11.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-11",
+      "source": "rosstat/short-term-indicators/2024-11.xlsx",
+      "source_sha256": "26d4fe57953a4a01f8b8bf1e1e5de7bdf51009bd2ad60519c8776ab96f90a248",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17838401,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-11.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "6f9fa63c191dc0f6f0b17c22a567766e6d96b03209888afcefeec5d9dbbdd5cd"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 687,
+        "reported": 12896
+      }
+    },
+    "rosstat/short-term-indicators/2024-12.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2024-12",
+      "source": "rosstat/short-term-indicators/2024-12.xlsx",
+      "source_sha256": "876d31d4e8bfe2fa9833929a264547c73cf127919357c21f2926156b7483070e",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 17840392,
+          "path": "russia/authorities/rosstat/short-term-indicators/2024-12.csv",
+          "role": "observations",
+          "rows": 13583,
+          "schema": "source-observations.v1",
+          "sha256": "9c3549faa97539e9020c15d27f6a35a8fb327ebcb469087115006822d1840317"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 617,
+        "reported": 12966
+      }
+    },
+    "rosstat/short-term-indicators/2025-01.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-01",
+      "source": "rosstat/short-term-indicators/2025-01.xlsx",
+      "source_sha256": "aa391c93f5c984a372331bb31c67d2832797a02d87ba1e633c6d54a678e43532",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18431585,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-01.csv",
+          "role": "observations",
+          "rows": 14008,
+          "schema": "source-observations.v1",
+          "sha256": "af793d3be639a021460a5336b08618b032d8752a36693e22ebed99b9d3a2799b"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1009,
+        "reported": 12999
+      }
+    },
+    "rosstat/short-term-indicators/2025-02.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-02",
+      "source": "rosstat/short-term-indicators/2025-02.xlsx",
+      "source_sha256": "c936f979c3148b6bd6b915d593516b1ad89cfc01942018a123bfeb2829d05a30",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18478656,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-02.csv",
+          "role": "observations",
+          "rows": 14059,
+          "schema": "source-observations.v1",
+          "sha256": "abf1d52101e7283ac3b01a4a0e2e5c3443fd608547d6fe2fcaaf89976db798cd"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1027,
+        "reported": 13032
+      }
+    },
+    "rosstat/short-term-indicators/2025-03.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-03",
+      "source": "rosstat/short-term-indicators/2025-03.xlsx",
+      "source_sha256": "8e44cc9d2e304035a1cabf9af1f2365a7ff403f17658e76fffb757387aec2270",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18454386,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-03.csv",
+          "role": "observations",
+          "rows": 14025,
+          "schema": "source-observations.v1",
+          "sha256": "091d62361dccb35f98ddd5dd02b2136c4299ce6f3bbdcab3b1cbd258be2bff52"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 960,
+        "reported": 13065
+      }
+    },
+    "rosstat/short-term-indicators/2025-04.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "national",
+      "findings": [
+        "rosstat.kep2.unreviewed_data_run:retail:previous_period_index"
+      ],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-04",
+      "source": "rosstat/short-term-indicators/2025-04.xlsx",
+      "source_sha256": "61b8d80b24a50b2e124ccaffcef070e7c83e73f9ae0a6672515415b177ef940d",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18498219,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-04.csv",
+          "role": "observations",
+          "rows": 14076,
+          "schema": "source-observations.v1",
+          "sha256": "0a1abcf0a06521e6004fef4f8a667845ee9a932aa247fbee4fb95ba4dac4a68a"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 978,
+        "reported": 13098
+      }
+    },
+    "rosstat/short-term-indicators/2025-05.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-05",
+      "source": "rosstat/short-term-indicators/2025-05.xlsx",
+      "source_sha256": "5b7230d3cbedc875fa98d73c6712bdb91f7bd2e86efcc139eac0b86794a0f3f2",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18525859,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-05.csv",
+          "role": "observations",
+          "rows": 14110,
+          "schema": "source-observations.v1",
+          "sha256": "5b6664a16294131c30a5278affe2d9599ba6d3e8385617286f45c35a7a6eb8d4"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 963,
+        "reported": 13147
+      }
+    },
+    "rosstat/short-term-indicators/2025-06.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-06",
+      "source": "rosstat/short-term-indicators/2025-06.xlsx",
+      "source_sha256": "40985fbdfde15f331cb8789c15cfad0839cccc216666a380ce77d07ead38ffc6",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18525481,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-06.csv",
+          "role": "observations",
+          "rows": 14110,
+          "schema": "source-observations.v1",
+          "sha256": "57b51e08a1c37bf3337d544fa1c6d046092105dc25585638934251b08cd5baa0"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 946,
+        "reported": 13164
+      }
+    },
+    "rosstat/short-term-indicators/2025-09.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-09",
+      "source": "rosstat/short-term-indicators/2025-09.xlsx",
+      "source_sha256": "9c78f651de1429151c3a7e1bedfaa17c1b29abc44b26b4b3e3313a27bb15da30",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18513106,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-09.csv",
+          "role": "observations",
+          "rows": 14093,
+          "schema": "source-observations.v1",
+          "sha256": "cba1fa7c8f5fecc19ae3f475243824c333b56be55484a1a4fd36bfb422976996"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 790,
+        "reported": 13303
+      }
+    },
+    "rosstat/short-term-indicators/2025-10.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-10",
+      "source": "rosstat/short-term-indicators/2025-10.xlsx",
+      "source_sha256": "53894d7aafa47d3855315c79b00235b5327b0377ae983ec77fdd24247a6e42f1",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18527415,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-10.csv",
+          "role": "observations",
+          "rows": 14110,
+          "schema": "source-observations.v1",
+          "sha256": "51a68861da4a2f5ed0762fec0b68fe8d0c4d2b9b284bd0b06be440081345ecf2"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 761,
+        "reported": 13349
+      }
+    },
+    "rosstat/short-term-indicators/2025-11.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-11",
+      "source": "rosstat/short-term-indicators/2025-11.xlsx",
+      "source_sha256": "ffa8fbfac12e9205dc3ee5106e9db27ace9beaba800b73c7b53fbe7eed747203",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18527539,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-11.csv",
+          "role": "observations",
+          "rows": 14110,
+          "schema": "source-observations.v1",
+          "sha256": "d3243fe7f8ffbce9ab12ce87b83afc40da7c3a84f102a66229dca3f6611c9ab0"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 733,
+        "reported": 13377
+      }
+    },
+    "rosstat/short-term-indicators/2025-12.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2025-12",
+      "source": "rosstat/short-term-indicators/2025-12.xlsx",
+      "source_sha256": "aad8c035cf8e0e764c78fd6c956177d40e6c549a8a210c9186a7d63dfb214f0b",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 18529909,
+          "path": "russia/authorities/rosstat/short-term-indicators/2025-12.csv",
+          "role": "observations",
+          "rows": 14110,
+          "schema": "source-observations.v1",
+          "sha256": "34edc6e05e192807d7385df8e231f7e6980147cd302804628b0a4a630d03faab"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 663,
+        "reported": 13447
+      }
+    },
+    "rosstat/short-term-indicators/2026-01.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-01",
+      "source": "rosstat/short-term-indicators/2026-01.xlsx",
+      "source_sha256": "a552d6f375346a551ecff3d7490ad90f73b5cbcc7f7ad8bfc059f729a8d8586d",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19121179,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-01.csv",
+          "role": "observations",
+          "rows": 14535,
+          "schema": "source-observations.v1",
+          "sha256": "a866ad181a01534047b046f04badcdb89b1b6879abf13daa4a7f25b69b6b321b"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1055,
+        "reported": 13480
+      }
+    },
+    "rosstat/short-term-indicators/2026-02.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-02",
+      "source": "rosstat/short-term-indicators/2026-02.xlsx",
+      "source_sha256": "8397d926045e505c4e54fb3c1aa5db33b6b1bd407eafa4db36f97f1c3e24fc47",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19214222,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-02.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "3e9880ab0cd432808f1c0ddcc5bdf01cd22616b685ac3dd2c2a333170ac1cfae"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1124,
+        "reported": 13513
+      }
+    },
+    "rosstat/short-term-indicators/2026-03.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-03",
+      "source": "rosstat/short-term-indicators/2026-03.xlsx",
+      "source_sha256": "56aa9c156c13c6438954f2a3c8cc1d6e03f0fb2318c1704cec77e1ccf0f53c49",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19215179,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-03.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "9cd24576d8d48830ee987ea726ea2f9cce692a0256cdfde0c5e5fc980bcfc9bb"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1077,
+        "reported": 13560
+      }
+    },
+    "rosstat/short-term-indicators/2026-04.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "partial",
+      "family": "national",
+      "findings": [
+        "rosstat.kep2.unparsed:1.12 !R124C7",
+        "rosstat.kep2.unparsed:1.12 !R124C8",
+        "rosstat.kep2.unparsed:1.12 !R124C9",
+        "rosstat.kep2.unparsed:1.12 !R154C7",
+        "rosstat.kep2.unparsed:1.12 !R154C8",
+        "rosstat.kep2.unparsed:1.12 !R154C9",
+        "rosstat.kep2.unparsed:1.12 !R184C7",
+        "rosstat.kep2.unparsed:1.12 !R184C8",
+        "rosstat.kep2.unparsed:1.12 !R184C9",
+        "rosstat.kep2.unparsed:1.12 !R214C7",
+        "rosstat.kep2.unparsed:1.12 !R214C8",
+        "rosstat.kep2.unparsed:1.12 !R214C9",
+        "rosstat.kep2.unparsed:1.12 !R244C7",
+        "rosstat.kep2.unparsed:1.12 !R244C8",
+        "rosstat.kep2.unparsed:1.12 !R244C9",
+        "rosstat.kep2.unparsed:1.12 !R274C7",
+        "rosstat.kep2.unparsed:1.12 !R274C8",
+        "rosstat.kep2.unparsed:1.12 !R274C9"
+      ],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-04",
+      "source": "rosstat/short-term-indicators/2026-04.xlsx",
+      "source_sha256": "850ba599d6165ddc33ebc3e5f3ba98e196cf5c301a22cffb075c1ac8e3152d42",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19215120,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-04.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "11fee5e257befccc582a63af46ba896c2d07c1fa1ae2db1a624e7057c9b6cea8"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1037,
+        "reported": 13582,
+        "unparsed": 18
+      }
+    },
+    "rosstat/short-term-indicators/2026-05.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-05",
+      "source": "rosstat/short-term-indicators/2026-05.xlsx",
+      "source_sha256": "516c10d74c97b00169300ad91cb5e5748022f338db34935bc007faa3d50ac564",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19216439,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-05.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "bc484dcccdaab6a875bb7eff911ed13a682fe637b38db2285dca036246443c51"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 1009,
+        "reported": 13628
+      }
+    },
+    "rosstat/short-term-indicators/2026-06.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-06",
+      "source": "rosstat/short-term-indicators/2026-06.xlsx",
+      "source_sha256": "10a4bab16b7c1eecaab443608fb219c0164323034d67f5933a91aa1ba7290bee",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19215668,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-06.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "7d40520d60e0a6876bf742b321ee109c2e8580d70450a507b17d7e73e0bf00b7"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 956,
+        "reported": 13681
+      }
+    },
+    "rosstat/short-term-indicators/2026-07.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-07",
+      "source": "rosstat/short-term-indicators/2026-07.xlsx",
+      "source_sha256": "5b8e9a49104fc3a8949a1c71968f31a4c1d5654a6e0650cba6e2ee179113622b",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19216436,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-07.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "80079ca3650194b972d781be39c159513e532c7eb55a5dfefef45cddcc490b54"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 922,
+        "reported": 13715
+      }
+    },
+    "rosstat/short-term-indicators/2026-08.xlsx": {
+      "available_on": "2026-12-23",
+      "coverage": "complete",
+      "family": "national",
+      "findings": [],
+      "indicators": [
+        "agriculture",
+        "catering",
+        "construction",
+        "freight_turnover",
+        "investment",
+        "paid_services",
+        "retail",
+        "retail_food",
+        "retail_nonfood",
+        "wages",
+        "wholesale"
+      ],
+      "issue": "2026-08",
+      "source": "rosstat/short-term-indicators/2026-08.xlsx",
+      "source_sha256": "999b960af08ce82afc93820887979da7cb07084caea95f05e7ff7cf66270fe55",
+      "stratbox": "1899420d27ffd52463a10ffb45c23b8e82f13c42",
+      "tables": [
+        {
+          "bytes": 19216384,
+          "path": "russia/authorities/rosstat/short-term-indicators/2026-08.csv",
+          "role": "observations",
+          "rows": 14637,
+          "schema": "source-observations.v1",
+          "sha256": "8faad55e8618d36acb1bdc5cff99b0dc5df8fe162c0c3e9cc34e37c5752ea363"
+        }
+      ],
+      "target": "rosstat.short_term_indicators",
+      "value_statuses": {
+        "blank": 894,
+        "reported": 13743
+      }
     },
     "rosstat/socioeconomic-regions/info-stat-06-2026.zip": {
       "available_on": "2026-12-23",
