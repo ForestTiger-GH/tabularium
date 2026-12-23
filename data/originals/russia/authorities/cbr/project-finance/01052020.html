@@ -1,0 +1,2080 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="format-detection" content="telephone=no" />
+<meta name="zoom:lang" content="ru" />
+    <meta name="zoom:last-modified" content="Thu, 27 Aug 2020 14:16:00 GMT" />
+    <meta name="zoom:tags" content="Статистика, InMaterials" />
+<title>Информация о проектном финансировании: заключении кредитных договоров с застройщиками, использующими счета эскроу для расчетов по договорам участия в долевом строительстве, и открытии счетов эскроу для расчетов по договорам участия в долевом строительстве1 | Банк России</title>
+
+
+
+    <meta property="og:image" content="/common/images/share-1.jpg" />
+
+    
+
+
+            <link rel="stylesheet" type="text/css" href="/common/libs/jquery-ui/jquery-ui.min.css?v=v4203210001" media="all">
+
+            <!--[if IE 9]><link rel="stylesheet" type="text/css" href="/common/style/main-ie9.css?v=v1337212920" media="all"><![endif]-->
+
+            <!--[if gt IE 9]><!--><link rel="stylesheet" type="text/css" href="/common/style/main.min.css?v=v659153854" media="all"><!--<![endif]-->
+
+
+        <script type="text/javascript" src="/common/libs/jquery-3.7.1.min.js?v=v735956814"></script>
+
+
+
+        <script type="text/javascript" src="/common/libs/jquery-ui/jquery-ui.min.js?v=v4203210001"></script>
+
+        <script type="text/javascript" src="/common/libs/jquery.inputmask.min.js?v=v478607061"></script>
+
+
+        <script type="text/javascript" src="/common/scripts/vendor.js?v=v4270970564"></script>
+
+        <script type="text/javascript" src="/common/libs/jquery.floatThead.min.js?v=v478607061"></script>
+
+
+
+
+
+
+
+
+        <script type="text/javascript" src="/common/libs/popper.js?v=v478607061"></script>
+
+        <script type="text/javascript" src="/common/libs/tippy.js?v=v478607061"></script>
+
+        <script type="text/javascript" src="/common/scripts/main.min.js?v=v1337212920"></script>
+
+
+        <script type="text/javascript" src="/common/libs/localization-ru.js?v=v712023859"></script>
+        <script type="text/javascript" src="/js/jquery.ui.autocomplete-ru.js?v=v1043438991"></script>
+
+        <script type="text/javascript" src="/js/jquery.cookie.min.js?v=v4260771145"></script>
+
+        <script type="text/javascript" src="/js/site.js?v=v2848633841"></script>
+
+
+
+
+
+    <script type="text/javascript">
+        $(function () {
+            var $menu = $('[data-menu]'),
+                $menuItemBtn = $menu.find('[data-menu-item-btn]'),
+                $menuShow = $('[data-menu-show],.header_burger-big'),
+                $menuClose = $('[data-menu-close]');
+            var config = $menu.data('config');
+
+            $menuShow.on('click.cms_loadwholesite mouseenter.cms_loadwholesite', function (event) {
+                loadWholeSite();
+            });
+
+            var xhr = null;
+            function loadWholeSite() {
+                if (xhr === null) {
+                    $('.menu_wrap .networks-circle').html($('.networks-circle.footer_networks').html());
+                    $('.menu_wrap .header_search').html($('.header .offsetMenu .header_search').html());
+
+                    $('[data-cms-wholesite-placeholder]').addClass('with-centered-loader').empty();
+                    xhr = $.ajax(config.url, {
+                        dataType: "html",
+                        method: "get",
+                        success: function (html) {
+                            $('[data-cms-wholesite-placeholder]').replaceWith(html);
+
+                            $menu.find('.menu_tab[data-tabs-tab]').each(function () {
+                                var tab = $(this).data('tabs-tab');
+                                $(this).toggle($menu.find('[data-tabs-content="' + tab + '"]').length != 0);
+                            });
+
+                            $menu.trigger('new-html');
+
+                            for (var i in config.catalogPath) {
+                                $menu.find('li[data-catalog-id="' + config.catalogPath[i] + '"]')
+                                    .addClass("_active");
+                                $menu.find('li[data-catalog-id="' + config.catalogPath[i] + '"]')
+                                    .closest('[data-tabs-content]')
+                                    .trigger('open-anchor');
+                            }
+
+                            $menuShow.off('click.cms_loadwholesite mouseenter.cms_loadwholesite');
+                        },
+                        error: function () {
+                            $('[data-cms-wholesite-placeholder]').removeClass('with-centered-loader')
+                                .append('<div class="menu_content offset-md-1">' +
+                                    '<span class="group-error field-validation-error">Не удалось загрузить карту сайта. <a href="#">Попробуйте еще раз.</a></span>' +
+                                    '</div>')
+                                .find('a')
+                                .on('click', function () { loadWholeSite(); });
+                        },
+                        complete: function () {
+                            xhr = null;
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+
+
+<script>
+    if (window.localStorage) {
+        if (localStorage.getItem('vision-impaired'))
+            document.getElementsByTagName('html')[0].className += ' vision-impaired';
+    }
+</script>
+<script>
+    document.documentElement.style.setProperty('--scrollbar-width', '17px');
+    setTimeout(function () {
+        
+        var div = document.createElement('div');
+
+        div.style.overflowY = 'scroll';
+        div.style.width = '50px';
+        div.style.height = '50px';
+
+        
+        div.style.visibility = 'hidden';
+
+        document.body.appendChild(div);
+        var scrollWidth = Math.max(div.offsetWidth - div.clientWidth, 0.15); 
+        document.body.removeChild(div);
+        
+        document.documentElement.style.setProperty('--scrollbar-width', scrollWidth + 'px');
+    }, 0);
+</script>
+
+
+
+
+    
+</head>
+<body class="page-v3 page-v3-inside">
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(5774506, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/5774506" style="position:absolute; left:-9999px;" alt="" /></div></noscript>    
+<!-- /Yandex.Metrika counter -->
+        
+    
+
+    <div class="header-print">
+    <div class="offsetMenu">
+        <div class="header-print_inner">
+            <img class="header-print_logo" alt="cbr" src="/common/images/logo.svg">
+            <ul class="header-print_contacts">
+<li>107016, Москва, ул. Неглинная, д.&nbsp;12, к. В, Банк России</li>
+<li><nobr class="phone">8 800 300-30-00</nobr></li>
+<li>www.cbr.ru</li>
+</ul>
+
+        </div>
+    </div>
+</div>
+
+    <header class="header" id="header">
+        <div class="top-line" data-top-line="">
+            <div class="header_burger-big"></div>
+            <div class="offsetMenu">
+                <div class="col-md-23 header_margin-left">
+                    <div class="top-line_inner header_inner">
+                        
+
+<div class="row">
+    <div class="col-xl-4 col-md-6">
+        <div class="header_left pr-0">
+                <div class="header_menu" data-menu-show=""></div>
+            <a class="header_logo" href="/"></a>
+                <a class="header_search_btn d-flex d-md-none" href="#" data-search-form-show="" aria-label="Поиск по сайту"><div class="header_search_icon"></div></a>
+            <a class="d-flex d-md-none" href="#" data-tooltip="" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide"><div class="header_visual-impaired_item"></div></a>
+        </div>
+    </div>
+    <div class="col-xl-17 col-md-13 offset-md-1 header_block">
+        <div class="d-none d-md-block">
+            <div class="header_right">
+                <div class="networks header_link header_networks"><a class="header_appeal-link" href="/contactBR/" data-tooltip="" data-tooltip-content="Обратиться в Банк России" data-tooltip-class="mobile-hide"></a></div>
+                <div class="networks header_networks header_visual-impaired header_visual-impaired_inner"><a href="#" data-tooltip="" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide" aria-label="Версия для слабовидящих"><div class="header_visual-impaired_item"></div></a></div>
+                <div class="header_lang header_lang_inner header_networks">
+    <a href="/Localization/SwitchLanguage?url=%2Fanalytics%2Ffinansirovanie-dolevogo-stroitelstva%2F2020-05-01%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a>
+</div>
+                    <div class="header_networks header_search header_search_inner">
+                        <a class="header_search_btn" href="#" data-search-form-show="" aria-label="Поиск по сайту"><div class="header_search_icon"></div><span aria-hidden="true">Поиск по сайту</span></a>
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offsetMenu">
+            <div class="col-md-23 offset-md-1 header_margin-left">
+                <div class="header_inner">
+                    
+<div class="row">
+    <div class="col-xl-5 col-md-6">
+        <div class="header_left pr-0">
+            <div class="header_menu" data-menu-show=""></div>
+            <a class="header_logo" href="/"></a>
+            <a class="header_search_btn d-flex d-md-none" href="#" data-search-form-show="" aria-label="Поиск по сайту">
+                <div class="header_search_icon"></div>
+            </a>
+            <a class="d-flex d-md-none" href="#" data-tooltip data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide">
+                <div class="header_visual-impaired_item"></div>
+            </a>
+        </div>
+    </div>
+    <div class="col-xl-17 col-md-13 offset-md-1 header_block justify-content-end">
+        <div class="d-none d-md-block">
+            <div class="header_right">
+                <div class="networks header_link header_networks"><a class="header_appeal-link" href="/contactBR/" data-tooltip="" data-tooltip-content="Обратиться в Банк России" data-tooltip-class="mobile-hide"></a></div>
+                <div class="networks header_networks header_visual-impaired header_visual-impaired_inner">
+                    <a href="#" data-tooltip data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide" aria-label="Версия для слабовидящих">
+                        <div class="header_visual-impaired_item"></div>
+                    </a>
+                </div>
+                <div class="header_lang header_lang_inner header_networks">
+    <a href="/Localization/SwitchLanguage?url=%2Fanalytics%2Ffinansirovanie-dolevogo-stroitelstva%2F2020-05-01%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a>
+</div>
+                <div class="header_networks header_search header_search_inner">
+                    <a class="header_search_btn" href="#" data-search-form-show="" aria-label="Поиск по сайту">
+                        <div class="header_search_icon"></div><span aria-hidden="true">Поиск по сайту</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <form action="/search/" method="get" class="search-form" data-search-form=""
+      data-api-url="/Content/SearchSuggest/Suggest"
+      data-api-top-url="">
+    <div class="offsetMenu">
+        <div class="col-md-23 offset-md-1">
+            <div class="search-form_inner">
+                <div class="search-form_title">Что вы хотите найти?<img class="search-form_title-close" src="/common/images/icons/menu-close-dark-grey.svg"></div>
+                <div class="search-form_content">
+                    <div class="search-form_block">
+                        <div class="search-form_icon"></div>
+                        <div class="search-form_field">
+                            <input name="text" type="text" autocomplete="off" placeholder="Начните писать" data-search-form-input="" />
+                        </div>
+                    </div>
+                    <div class="search-form_clear" data-search-form-clear-btn=""><img src="/common/images/icons/menu-close-gray.svg"></div>
+                    <div class="search-form_btn">
+                        <button class="b-btn _blue" data-search-form-btn="">Искать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+
+<div class="menu_wrap" data-menu="" data-config="{&quot;catalogPath&quot;:[22065,19326,16628],&quot;url&quot;:&quot;/Catalog/SiteMap/GetWholeSiteHtml?blockId=59191&quot;}">
+    <div class="offsetMenu">
+        <div class="header_menu _close menu_close d-none d-md-block" data-menu-close=""></div>
+        <div class="header_inner top-line_inner d-block d-md-none">
+            <div class="row">
+                <div class="col-xl-5 col-md-9">
+                    <div class="header_left pr-0">
+                        <div class="header_menu _close" role="button" tabindex="0" aria-label="Закрыть меню" data-menu-close=""></div>
+                        <a class="header_logo" href="/"></a>
+                        <a class="header_search_btn" href="#" data-search-form-show="data-search-form-show" aria-label="Поиск по сайту"><div class="header_search_icon"></div></a>
+                        <a href="#" data-tooltip="data-tooltip" data-tooltip-content="Версия для слабовидящих" data-tooltip-class="mobile-hide"><div class="header_visual-impaired_item"></div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu row" data-tabs="data-tabs">
+            <div class="menu_quick col-md-7">
+                <div role="tablist" class="menu_quick_tabs">
+    <a role="tab" id="menu_tab_Activity" aria-controls="menu_content_Activity" aria-selected="true" class="menu_tab _active" href="#" data-tabs-tab="Activity">Деятельность</a>
+    <a role="tab" id="menu_tab_FinancialMarkets" aria-controls="menu_content_FinancialMarkets" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="FinancialMarkets">Финансовые рынки</a>
+    <a role="tab" id="menu_tab_Documents" aria-controls="menu_content_Documents" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="Documents">Документы и данные</a>
+    <a role="tab" id="menu_tab_AboutBank" aria-controls="menu_content_AboutBank" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="AboutBank">О Банке России</a>
+    <a role="tab" id="menu_tab_Services" aria-controls="menu_content_Services" aria-selected="false" class="menu_tab" href="#" data-tabs-tab="Services">Сервисы</a>
+</div>
+<div class="menu_quick_links">
+    <div class="inner_links"><a href="/support_measures/" title="Меры зашиты финансового рынка" style="color:red">Меры защиты финансового рынка</a>
+  </div>
+<div class="phones"><a class="menu_phone_val" href="tel:+74993003000">
+<div class="plus">+</div>7 499 300-30-00</a><a class="menu_phone_val" href="tel:88003003000">8 800 300-30-00</a><a class="menu_phone_val" href="tel:300">300</a><span>Бесплатно для звонков с мобильных телефонов</span></div>
+<div class="inner_links">
+  <a href="/news/" title="Новости">Новости</a>
+  <a href="/rbr/" title="Решения Банка России">Решения Банка России</a>
+  <a href="/contacts/" title="Контактная информация">Контактная информация</a>
+  <a href="/sitemap" title="Карта сайта">Карта сайта</a>
+  <a href="/about/" title="О сайте">О сайте</a>
+  </div>
+<div class="networks-circle">
+  <a class="networks-circle_item _vk" href="https://vk.com/cbr_official" title="ВКонтакте"></a>
+  <a class="networks-circle_item _yt" href="https://www.youtube.com/user/BankofRussia" title="Youtube"></a>
+  <a class="networks-circle_item _tg" href="https://telegram.me/centralbank_russia" title="Telegram"></a>
+  <a class="networks-circle_item _ydzen" href="https://zen.yandex.ru/id/622372d6a565892091994ea9" title="Яндекс Дзен"></a>
+  <a class="networks-circle_item _ok" href="https://ok.ru/group/68858679787580" title="Одноклассники"></a>
+  <a class="networks-circle_item _rt" href="https://rutube.ru/channel/23873201/" title="RUTUBE"></a>
+  <a class="networks-circle_item _max" href="https://max.ru/cbr_official" title="Макс"></a>
+</div>
+</div>
+            </div>
+            <div class="d-md-none link-above">
+                <div class="header_right">
+                    <div class="header_link"><a href="/contactBR/">Обратиться в&nbsp;Банк России</a></div>
+                    <div class="header_lang">
+            <div class="header_lang_item _active"><span><!--noindex-->RU<!--/noindex--></span></div>
+            <div class="header_lang_item"><a href="/Localization/SwitchLanguage?url=%2Fanalytics%2Ffinansirovanie-dolevogo-stroitelstva%2F2020-05-01%2F&amp;from=ru-RU&amp;to=en-CB"><!--noindex-->EN<!--/noindex--></a></div>
+</div>
+                </div>
+<div class="header_right"><div class="header_link"><a href="/about_br/">О Банке России</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/finorg/">Проверить участника финансового рынка</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/PSystem/dr/">Цифровой рубль</a></div></div>
+<div class="header_right"><div class="header_link"><a href="/beware/">Осторожно: мошенники!</a></div></div>            </div>
+            <div class="menu_content_container col-md" data-cms-wholesite-placeholder="">
+            </div>
+        </div>
+    </div>
+</div>
+
+    <main id="content">
+        <div class="offsetMenu ">
+            <div class="container-fluid">
+                <div class="col-md-23 offset-md-1">
+                        <script type='application/ld+json'>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.cbr.ru/","name":"Главная страница"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.cbr.ru/statistics/","name":"Статистика"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.cbr.ru/statistics/bank_sector/","name":"Банковский сектор"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.cbr.ru/statistics/bank_sector/equity_const_financing/","name":"Финансирование долевого строительства"}},{"@type":"ListItem","position":5,"item":{"name":"на 01.05.2020"}}]}</script>
+    <div class="breadcrumbs">
+        <div class="breadcrumbs_item"><a class="breadcrumbs_home" href="/"></a></div>
+            <div class="breadcrumbs_item">
+                <a href="/statistics/"><!--noindex-->Статистика<!--/noindex--></a>
+            </div>
+            <div class="breadcrumbs_item">
+                <a href="/statistics/bank_sector/"><!--noindex-->Банковский сектор<!--/noindex--></a>
+            </div>
+            <div class="breadcrumbs_item">
+                <a href="/statistics/bank_sector/equity_const_financing/"><!--noindex-->Финансирование долевого строительства<!--/noindex--></a>
+            </div>
+    </div>
+
+                    <!--index-->
+                                                                                                                        
+        <div class="versions-tabs tabs_wrap" data-tabs>
+            <div class="versions" data-versions>
+                <div class="versions_select_wrap">
+                    <select data-versions-select class="versions_select">
+                            <option value="2026 г.">2026 г.</option>
+                            <option value="2025 г.">2025 г.</option>
+                            <option value="2024 г.">2024 г.</option>
+                            <option value="2023 г.">2023 г.</option>
+                            <option value="2022 г.">2022 г.</option>
+                            <option value="2021 г.">2021 г.</option>
+                            <option value="2020 г.">2020 г.</option>
+                            <option value="2019 г.">2019 г.</option>
+                    </select>
+                    <div class="dropdown_select"></div>
+                </div>
+                    <div class="versions_items " data-versions-items="2026 г." data-item-select="2026 г.">
+                            <a class="versions_item"
+       href="/Collection/Collection/File/64582/01112026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 07 декабря 2026" 
+
+       data-versions-item="">на&#160;01.11.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62499/01102026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 ноября 2026" 
+
+       data-versions-item="">на&#160;01.10.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62442/01092026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 13 октября 2026" 
+
+       data-versions-item="">на&#160;01.09.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62373/01082026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 15 сентября 2026" 
+
+       data-versions-item="">на&#160;01.08.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62244/01072026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 августа 2026" 
+
+       data-versions-item="">на&#160;01.07.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62109/01062026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 02 июля 2026" 
+
+       data-versions-item="">на&#160;01.06.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/62040/01052026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 июня 2026" 
+
+       data-versions-item="">на&#160;01.05.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/60950/01042026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 мая 2026" 
+
+       data-versions-item="">на&#160;01.04.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/59817/01032026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 02 апреля 2026" 
+
+       data-versions-item="">на&#160;01.03.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/59705/01022026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 марта 2026" 
+
+       data-versions-item="">на&#160;01.02.2026</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/59645/01012026.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 11 февраля 2026" 
+
+       data-versions-item="">на&#160;01.01.2026</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2025 г." data-item-select="2025 г.">
+                            <a class="versions_item"
+       href="/Collection/Collection/File/59535/01122025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 29 декабря 2025" 
+
+       data-versions-item="">на&#160;01.12.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/59461/01112025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 декабря 2025" 
+
+       data-versions-item="">на&#160;01.11.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/59376/01102025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 07 ноября 2025" 
+
+       data-versions-item="">на&#160;01.10.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/58311/01092025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 07 ноября 2025" 
+
+       data-versions-item="">на&#160;01.09.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/57226/01082025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 октября 2025" 
+
+       data-versions-item="">на&#160;01.08.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/57132/01072025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 августа 2025" 
+
+       data-versions-item="">на&#160;01.07.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/56002/01062025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 01 июля 2025" 
+
+       data-versions-item="">на&#160;01.06.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/55942/01052025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 01 июля 2025" 
+
+       data-versions-item="">на&#160;01.05.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/55846/01042025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 мая 2025" 
+
+       data-versions-item="">на&#160;01.04.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/55520/01032025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 апреля 2025" 
+
+       data-versions-item="">на&#160;01.03.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/55178/01022025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 07 марта 2025" 
+
+       data-versions-item="">на&#160;01.02.2025</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/55108/01012025.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 10 февраля 2025" 
+
+       data-versions-item="">на&#160;01.01.2025</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2024 г." data-item-select="2024 г.">
+                            <a class="versions_item"
+       href="/Collection/Collection/File/54996/01122024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 28 декабря 2024" 
+
+       data-versions-item="">на&#160;01.12.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/54893/01112024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 25 декабря 2024" 
+
+       data-versions-item="">на&#160;01.11.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/50791/01102024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 01 ноября 2024" 
+
+       data-versions-item="">на&#160;01.10.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/50707/01092024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 октября 2024" 
+
+       data-versions-item="">на&#160;01.09.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/50597/01082024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 25 декабря 2024" 
+
+       data-versions-item="">на&#160;01.08.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/49423/01072024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 25 декабря 2024" 
+
+       data-versions-item="">на&#160;01.07.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/49278/01062024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 25 декабря 2024" 
+
+       data-versions-item="">на&#160;01.06.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/49213/01052024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 25 декабря 2024" 
+
+       data-versions-item="">на&#160;01.05.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/49125/01042024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 02 мая 2024" 
+
+       data-versions-item="">на&#160;01.04.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/49061/01032024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 апреля 2024" 
+
+       data-versions-item="">на&#160;01.03.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/48948/01022024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 марта 2024" 
+
+       data-versions-item="">на&#160;01.02.2024</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/48855/01012024.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 09 февраля 2024" 
+
+       data-versions-item="">на&#160;01.01.2024</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2023 г." data-item-select="2023 г.">
+                            <a class="versions_item"
+       href="/Collection/Collection/File/47731/01122023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 09 января 2024" 
+
+       data-versions-item="">на&#160;01.12.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/46648/01112023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 декабря 2023" 
+
+       data-versions-item="">на&#160;01.11.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/46549/01102023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 02 ноября 2023" 
+
+       data-versions-item="">на&#160;01.10.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/46372/01092023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 октября 2023" 
+
+       data-versions-item="">на&#160;01.09.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/46298/01082023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 01 сентября 2023" 
+
+       data-versions-item="">на&#160;01.08.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/45201/01072023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 02 августа 2023" 
+
+       data-versions-item="">на&#160;01.07.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/45119/01062023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 июля 2023" 
+
+       data-versions-item="">на&#160;01.06.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/45047/01052023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 июня 2023" 
+
+       data-versions-item="">на&#160;01.05.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43951/01042023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 мая 2023" 
+
+       data-versions-item="">на&#160;01.04.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43885/01032023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 апреля 2023" 
+
+       data-versions-item="">на&#160;01.03.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43817/01022023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 09 марта 2023" 
+
+       data-versions-item="">на&#160;01.02.2023</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43754/01012023.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 10 февраля 2023" 
+
+       data-versions-item="">на&#160;01.01.2023</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2022 г." data-item-select="2022 г.">
+                            <a class="versions_item"
+       href="/Collection/Collection/File/43640/01122022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 29 декабря 2022" 
+
+       data-versions-item="">на&#160;01.12.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43518/01112022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 декабря 2022" 
+
+       data-versions-item="">на&#160;01.11.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/43450/01102022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 декабря 2022" 
+
+       data-versions-item="">на&#160;01.10.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/42378/01092022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 04 октября 2022" 
+
+       data-versions-item="">на&#160;01.09.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/42288/01082022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 сентября 2022" 
+
+       data-versions-item="">на&#160;01.08.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/42213/01072022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 01 августа 2022" 
+
+       data-versions-item="">на&#160;01.07.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/42146/01062022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 05 июля 2022" 
+
+       data-versions-item="">на&#160;01.06.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/41066/01052022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 10 июня 2022" 
+
+       data-versions-item="">на&#160;01.05.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/40969/01042022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 06 мая 2022" 
+
+       data-versions-item="">на&#160;01.04.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/40906/01032022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 31 марта 2022" 
+
+       data-versions-item="">на&#160;01.03.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/40855/01022022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 марта 2022" 
+
+       data-versions-item="">на&#160;01.02.2022</a>
+    <a class="versions_item"
+       href="/Collection/Collection/File/39757/01012022.xlsx"
+        data-tooltip data-tooltip-content="Опубликовано 03 марта 2022" 
+
+       data-versions-item="">на&#160;01.01.2022</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2021 г." data-item-select="2021 г.">
+                            <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-12-01/"
+       
+
+       data-versions-item="">на&#160;01.12.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-11-01/"
+       
+
+       data-versions-item="">на&#160;01.11.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-10-01/"
+       
+
+       data-versions-item="">на&#160;01.10.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-09-01/"
+       
+
+       data-versions-item="">на&#160;01.09.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-08-01/"
+       
+
+       data-versions-item="">на&#160;01.08.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-07-01/"
+       
+
+       data-versions-item="">на&#160;01.07.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-06-01/"
+       
+
+       data-versions-item="">на&#160;01.06.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-05-01/"
+       
+
+       data-versions-item="">на&#160;01.05.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-04-01/"
+       
+
+       data-versions-item="">на&#160;01.04.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-03-01/"
+       
+
+       data-versions-item="">на&#160;01.03.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-02-01/"
+       
+
+       data-versions-item="">на&#160;01.02.2021</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2021-01-01/"
+       
+
+       data-versions-item="">на&#160;01.01.2021</a>
+                    </div>
+                    <div class="versions_items _active" data-versions-items="2020 г." data-item-select="2020 г.">
+                            <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-12-01/"
+       
+
+       data-versions-item="">на&#160;01.12.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-11-01/"
+       
+
+       data-versions-item="">на&#160;01.11.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-10-01/"
+       
+
+       data-versions-item="">на&#160;01.10.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-09-01/"
+       
+
+       data-versions-item="">на&#160;01.09.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-08-01/"
+       
+
+       data-versions-item="">на&#160;01.08.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-07-01/"
+       
+
+       data-versions-item="">на&#160;01.07.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-06-01/"
+       
+
+       data-versions-item="">на&#160;01.06.2020</a>
+    <a class="versions_item _active"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-05-01/"
+       
+
+       data-versions-item="">на&#160;01.05.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-04-01/"
+       
+
+       data-versions-item="">на&#160;01.04.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-03-02/"
+       
+
+       data-versions-item="">на&#160;02.03.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-02-03/"
+       
+
+       data-versions-item="">на&#160;03.02.2020</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2020-01-01/"
+       
+
+       data-versions-item="">на&#160;01.01.2020</a>
+                    </div>
+                    <div class="versions_items " data-versions-items="2019 г." data-item-select="2019 г.">
+                            <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2019-12-02/"
+       
+
+       data-versions-item="">на&#160;02.12.2019</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2019-10-28/"
+       
+
+       data-versions-item="">на&#160;28.10.2019</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2019-09-30/"
+       
+
+       data-versions-item="">на&#160;30.09.2019</a>
+    <a class="versions_item"
+       href="/analytics/finansirovanie-dolevogo-stroitelstva/2019-08-26/"
+       
+
+       data-versions-item="">на&#160;26.08.2019</a>
+                    </div>
+                <button class="more _hide" data-versions-toggle="" aria-expanded="false">
+                    <span class="open">Ещё +</span><span class="close">Свернуть -</span>
+                </button>
+            </div>
+        </div>
+
+
+
+
+    <script>
+        $(function () {
+            try {
+                if (window.sessionStorage && window.sessionStorage.setItem) {
+                    var scrollKey = "/Modules/Collection/Views/PageSwitcher/Display.cshtml";
+
+                    $('.versions-tabs .versions_item').click(function () {
+                        var scroll = $(window.document).scrollTop();
+                        window.sessionStorage.setItem(scrollKey, scroll);
+                    });
+
+                    var oldScroll = window.sessionStorage.getItem(scrollKey);
+                    if (oldScroll) {
+                        window.sessionStorage.removeItem(scrollKey);
+                        $(window.document).scrollTop(oldScroll);
+                        setTimeout(function () { $(window.document).scrollTop(oldScroll); }, 200);
+                    }
+                }
+            }
+            catch (e) { console.error(e); }
+        });
+    </script>
+
+<h4>Информация о&nbsp;проектном финансировании: заключении кредитных договоров с&nbsp;застройщиками, использующими счета эскроу для&nbsp;расчетов по&nbsp;договорам участия в&nbsp;долевом строительстве, и&nbsp;открытии счетов эскроу для&nbsp;расчетов по&nbsp;договорам участия в&nbsp;долевом строительстве<sup>1</sup></h4><p>на&nbsp;01.05.2020</p>
+<table class="data">
+<tr>
+<th>&#8470; п/п</th>
+<th>Субъект Российской Федерации/федеральный округ</strong></th>
+<th width="11%">
+Кол-во кредитных договоров, шт.</th>
+<th width="11%">
+Сумма кредитных договоров, млн&nbsp;руб.</th>
+<th width="11%">
+Кол-во счетов эскроу<a href="#_ftn2" name="_ftnref2"><span><sup>2</sup></span></a>&nbsp;</th>
+<th width="11%">
+Остатки средств на&nbsp;счетах эскроу<a href="#_ftn3" name="_ftnref3"><span><sup>3</sup></span></a>, млн&nbsp;руб.</th>
+<th width="11%">
+Средняя ставка по&nbsp;кредитным договорам по&nbsp;федеральному округу<a href="#_ftn4" name="_ftnref4"><span><sup>4</sup></span></a>, %</th>
+<th width="11%">
+Кол-во &laquo;раскрытых&raquo; счетов эскроу</th>
+<th width="11%">
+Сумма средств, перечисленных с&nbsp;&laquo;раскрытых&raquo; счетов эскроу, млн&nbsp;руб.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2">
+<strong>Центральный ФО</strong></td>
+<td><strong>300</strong></td>
+<td><strong>810 704,0</strong></td>
+<td><strong>32&nbsp;773</strong></td>
+<td><strong>184 389,8</strong></td>
+<td><strong>5,59</strong></td>
+<td><strong>2&nbsp;166</strong></td>
+<td><strong>3 210,1</strong></td>
+</tr>
+<tr>
+<td>1</td>
+<td>г. Москва</td>
+<td>122</td>
+<td>660 614,3</td>
+<td>19&nbsp;825</td>
+<td>149 718,6</td>
+<td>&nbsp;</td>
+<td>531</td>
+<td>3,3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Московская область</td>
+<td>66</td>
+<td>122 854,0</td>
+<td>7&nbsp;030</td>
+<td>23 813,0</td>
+<td>&nbsp;</td>
+<td>114</td>
+<td>340,0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Воронежская область</td>
+<td>14</td>
+<td>4 521,4</td>
+<td>1&nbsp;911</td>
+<td>3 572,4</td>
+<td>&nbsp;</td>
+<td>961</td>
+<td>1 564,8</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Калужская область</td>
+<td>6</td>
+<td>3 817,0</td>
+<td>878</td>
+<td>1 546,2</td>
+<td>&nbsp;</td>
+<td>213</td>
+<td>442,5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Орловская область</td>
+<td>8</td>
+<td>2 321,4</td>
+<td>622</td>
+<td>1 150,9</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Тверская область</td>
+<td>17</td>
+<td>2 733,2</td>
+<td>564</td>
+<td>1 016,9</td>
+<td>&nbsp;</td>
+<td>90</td>
+<td>256,2</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Владимирская область</td>
+<td>10</td>
+<td>1 144,0</td>
+<td>397</td>
+<td>633,5</td>
+<td>&nbsp;</td>
+<td>10</td>
+<td>44,1</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Белгородская область</td>
+<td>5</td>
+<td>800,2</td>
+<td>167</td>
+<td>533,5</td>
+<td>&nbsp;</td>
+<td>79</td>
+<td>258,5</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Тульская область</td>
+<td>9</td>
+<td>1 959,5</td>
+<td>185</td>
+<td>500,3</td>
+<td>&nbsp;</td>
+<td>22</td>
+<td>20,1</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Ярославская область</td>
+<td>9</td>
+<td>1 937,6</td>
+<td>230</td>
+<td>446,3</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>48,4</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Смоленская область</td>
+<td>4</td>
+<td>602,7</td>
+<td>257</td>
+<td>389,2</td>
+<td>&nbsp;</td>
+<td>19</td>
+<td>32,6</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Брянская область</td>
+<td>4</td>
+<td>315,9</td>
+<td>189</td>
+<td>306,8</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>68,1</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Тамбовская область</td>
+<td>2</td>
+<td>395,5</td>
+<td>245</td>
+<td>309,2</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>7,1</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Ивановская область</td>
+<td>7</td>
+<td>727,2</td>
+<td>94</td>
+<td>202,4</td>
+<td>&nbsp;</td>
+<td>63</td>
+<td>124,5</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Липецкая область</td>
+<td>7</td>
+<td>2 581,0</td>
+<td>97</td>
+<td>149,1</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Курская область</td>
+<td>5</td>
+<td>971,3</td>
+<td>70</td>
+<td>95,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Рязанская область</td>
+<td>3</td>
+<td>1 781,9</td>
+<td>6</td>
+<td>2,8</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Костромская область</td>
+<td>2</td>
+<td>625,9</td>
+<td>6</td>
+<td>3,7</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Дальневосточный ФО</strong></td>
+<td><strong>54</strong></td>
+<td><strong>27 335,5</strong></td>
+<td><strong>2&nbsp;333</strong></td>
+<td><strong>7 909,0</strong></td>
+<td><strong>4,75</strong></td>
+<td><strong>46</strong></td>
+<td><strong>135,0</strong></td>
+</tr>
+<tr>
+<td>19</td>
+<td>Приморский край</td>
+<td>32</td>
+<td>18 323,0</td>
+<td>1&nbsp;152</td>
+<td>3 285,5</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>105,9</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Сахалинская область</td>
+<td>2</td>
+<td>1 748,4</td>
+<td>444</td>
+<td>1 939,7</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Хабаровский край</td>
+<td>10</td>
+<td>4 391,6</td>
+<td>426</td>
+<td>1 625,6</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>21,1</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Амурская область</td>
+<td>1</td>
+<td>715,2</td>
+<td>194</td>
+<td>765,9</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Республика Саха (Якутия)</td>
+<td>3</td>
+<td>791,5</td>
+<td>104</td>
+<td>280,7</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>8,0</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Республика Бурятия</td>
+<td>3</td>
+<td>460,0</td>
+<td>13</td>
+<td>11,6</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Еврейская автономная область</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Забайкальский край</td>
+<td>3</td>
+<td>905,9</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Камчатский край</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Магаданская область</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Чукотский автономный округ</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Приволжский ФО</strong></td>
+<td><strong>315</strong></td>
+<td><strong>137 320,4</strong></td>
+<td><strong>20&nbsp;409</strong></td>
+<td><strong>49 213,5</strong></td>
+<td><strong>4,03</strong></td>
+<td><strong>2&nbsp;888</strong></td>
+<td><strong>6 984,4</strong></td>
+</tr>
+<tr>
+<td>30</td>
+<td>Республика Татарстан (Татарстан)</td>
+<td>45</td>
+<td>31 287,3</td>
+<td>3&nbsp;574</td>
+<td>10 924,8</td>
+<td>&nbsp;</td>
+<td>198</td>
+<td>714,1</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Нижегородская область</td>
+<td>35</td>
+<td>19 616,2</td>
+<td>2&nbsp;619</td>
+<td>8 279,4</td>
+<td>&nbsp;</td>
+<td>345</td>
+<td>1 084,0</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Пермский край</td>
+<td>32</td>
+<td>14 280,9</td>
+<td>2&nbsp;430</td>
+<td>5 855,4</td>
+<td>&nbsp;</td>
+<td>105</td>
+<td>258,3</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Чувашская Республика&nbsp;&mdash; Чувашия</td>
+<td>34</td>
+<td>8 325,0</td>
+<td>2&nbsp;335</td>
+<td>4 969,0</td>
+<td>&nbsp;</td>
+<td>751</td>
+<td>1 631,7</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Самарская область</td>
+<td>18</td>
+<td>13 632,6</td>
+<td>1&nbsp;791</td>
+<td>4 229,2</td>
+<td>&nbsp;</td>
+<td>335</td>
+<td>851,7</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Удмуртская Республика</td>
+<td>25</td>
+<td>11 489,0</td>
+<td>2&nbsp;044</td>
+<td>4 160,4</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>3,1</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Республика Башкортостан</td>
+<td>35</td>
+<td>21 041,8</td>
+<td>1&nbsp;459</td>
+<td>3 378,0</td>
+<td>&nbsp;</td>
+<td>245</td>
+<td>624,2</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Кировская область</td>
+<td>25</td>
+<td>3 930,6</td>
+<td>995</td>
+<td>1 692,4</td>
+<td>&nbsp;</td>
+<td>124</td>
+<td>275,4</td>
+</tr>
+<tr>
+<td>38</td>
+<td>Пензенская область</td>
+<td>14</td>
+<td>5 117,8</td>
+<td>781</td>
+<td>1 427,9</td>
+<td>&nbsp;</td>
+<td>89</td>
+<td>184,7</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Ульяновская область</td>
+<td>23</td>
+<td>3 112,9</td>
+<td>730</td>
+<td>1 454,0</td>
+<td>&nbsp;</td>
+<td>74</td>
+<td>239,2</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Оренбургская область</td>
+<td>9</td>
+<td>1 508,2</td>
+<td>834</td>
+<td>1 256,7</td>
+<td>&nbsp;</td>
+<td>471</td>
+<td>818,4</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Саратовская область</td>
+<td>9</td>
+<td>2 570,7</td>
+<td>598</td>
+<td>1 092,4</td>
+<td>&nbsp;</td>
+<td>110</td>
+<td>175,1</td>
+</tr>
+<tr>
+<td>42</td>
+<td>Республика Марий Эл</td>
+<td>7</td>
+<td>892,0</td>
+<td>170</td>
+<td>304,1</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>2,7</td>
+</tr>
+<tr>
+<td>43</td>
+<td>Республика Мордовия</td>
+<td>4</td>
+<td>515,4</td>
+<td>49</td>
+<td>189,8</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>121,8</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Северо-Западный ФО</strong></td>
+<td><strong>84</strong></td>
+<td><strong>143 148,7</strong></td>
+<td><strong>7&nbsp;593</strong></td>
+<td><strong>21 042,6</strong></td>
+<td><strong>5,37</strong></td>
+<td><strong>523</strong></td>
+<td><strong>1 559,6</strong></td>
+</tr>
+<tr>
+<td>44</td>
+<td>г. Санкт-Петербург</td>
+<td>33</td>
+<td>104 932,6</td>
+<td>2&nbsp;717</td>
+<td>10 321,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>45</td>
+<td>Ленинградская область</td>
+<td>19</td>
+<td>30 794,4</td>
+<td>3&nbsp;567</td>
+<td>8 497,7</td>
+<td>&nbsp;</td>
+<td>188</td>
+<td>920,5</td>
+</tr>
+<tr>
+<td>46</td>
+<td>Вологодская область</td>
+<td>11</td>
+<td>1 285,6</td>
+<td>380</td>
+<td>869,7</td>
+<td>&nbsp;</td>
+<td>79</td>
+<td>169,6</td>
+</tr>
+<tr>
+<td>47</td>
+<td>Республика Карелия</td>
+<td>2</td>
+<td>272,0</td>
+<td>459</td>
+<td>716,6</td>
+<td>&nbsp;</td>
+<td>136</td>
+<td>271,2</td>
+</tr>
+<tr>
+<td>48</td>
+<td>Калининградская область</td>
+<td>12</td>
+<td>4 496,0</td>
+<td>392</td>
+<td>491,3</td>
+<td>&nbsp;</td>
+<td>120</td>
+<td>198,4</td>
+</tr>
+<tr>
+<td>49</td>
+<td>Архангельская область</td>
+<td>3</td>
+<td>899,2</td>
+<td>47</td>
+<td>100,4</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>50</td>
+<td>Новгородская область</td>
+<td>1</td>
+<td>96,6</td>
+<td>28</td>
+<td>46,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>51</td>
+<td>Псковская область</td>
+<td>3</td>
+<td>372,4</td>
+<td>2</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>52</td>
+<td>Мурманская область</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>53</td>
+<td>Ненецкий автономный округ</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>54</td>
+<td>Республика Коми</td>
+<td>0</td>
+<td>0,0</td>
+<td>1</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Северо-Кавказский ФО</strong></td>
+<td><strong>11</strong></td>
+<td><strong>2 943,1</strong></td>
+<td><strong>663</strong></td>
+<td><strong>964,3</strong></td>
+<td><strong>5,35</strong></td>
+<td><strong>4</strong></td>
+<td><strong>7,6</strong></td>
+</tr>
+<tr>
+<td>55</td>
+<td>Ставропольский край</td>
+<td>10</td>
+<td>2 292,3</td>
+<td>641</td>
+<td>950,6</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>7,6</td>
+</tr>
+<tr>
+<td>56</td>
+<td>Республика Северная Осетия&nbsp;&mdash; Алания</td>
+<td>0</td>
+<td>0,0</td>
+<td>17</td>
+<td>11,4</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>57</td>
+<td>Республика Ингушетия</td>
+<td>0</td>
+<td>0,0</td>
+<td>5</td>
+<td>2,4</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>58</td>
+<td>Чеченская Республика</td>
+<td>1</td>
+<td>650,8</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>59</td>
+<td>Кабардино-Балкарская Республика</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>60</td>
+<td>Карачаево-Черкесская Республика</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>61</td>
+<td>Республика Дагестан</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Сибирский ФО</strong></td>
+<td><strong>119</strong></td>
+<td><strong>66 779,7</strong></td>
+<td><strong>5&nbsp;074</strong></td>
+<td><strong>11 741,6</strong></td>
+<td><strong>3,88</strong></td>
+<td><strong>186</strong></td>
+<td><strong>511,6</strong></td>
+</tr>
+<tr>
+<td>62</td>
+<td>Новосибирская область</td>
+<td>46</td>
+<td>25 510,3</td>
+<td>2&nbsp;399</td>
+<td>5 747,5</td>
+<td>&nbsp;</td>
+<td>88</td>
+<td>229,5</td>
+</tr>
+<tr>
+<td>63</td>
+<td>Красноярский край</td>
+<td>33</td>
+<td>23 758,9</td>
+<td>856</td>
+<td>2 409,1</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>64</td>
+<td>Иркутская область</td>
+<td>15</td>
+<td>7 373,3</td>
+<td>702</td>
+<td>1 819,3</td>
+<td>&nbsp;</td>
+<td>98</td>
+<td>282,1</td>
+</tr>
+<tr>
+<td>65</td>
+<td>Алтайский край</td>
+<td>15</td>
+<td>6 458,0</td>
+<td>949</td>
+<td>1 463,4</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>66</td>
+<td>Республика Хакасия</td>
+<td>5</td>
+<td>1 473,7</td>
+<td>94</td>
+<td>163,2</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>67</td>
+<td>Республика Алтай</td>
+<td>1</td>
+<td>53,0</td>
+<td>21</td>
+<td>30,3</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>68</td>
+<td>Кемеровская область</td>
+<td>0</td>
+<td>0,0</td>
+<td>23</td>
+<td>28,6</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>69</td>
+<td>Томская область</td>
+<td>2</td>
+<td>1 694,4</td>
+<td>30</td>
+<td>80,2</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>70</td>
+<td>Омская область</td>
+<td>2</td>
+<td>458,1</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>71</td>
+<td>Республика Тыва</td>
+<td>0</td>
+<td>0,0</td>
+<td>0</td>
+<td>0,0</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Уральский ФО</strong></td>
+<td><strong>152</strong></td>
+<td><strong>74 686,3</strong></td>
+<td><strong>10&nbsp;445</strong></td>
+<td><strong>25 065,1</strong></td>
+<td><strong>5,03</strong></td>
+<td><strong>1&nbsp;068</strong></td>
+<td><strong>2 468,2</strong></td>
+</tr>
+<tr>
+<td>72</td>
+<td>Тюменская область</td>
+<td>42</td>
+<td>22 913,7</td>
+<td>4&nbsp;097</td>
+<td>10 009,2</td>
+<td>&nbsp;</td>
+<td>171</td>
+<td>475,6</td>
+</tr>
+<tr>
+<td>73</td>
+<td>Свердловская область</td>
+<td>40</td>
+<td>26 873,2</td>
+<td>3&nbsp;217</td>
+<td>9 417,8</td>
+<td>&nbsp;</td>
+<td>276</td>
+<td>811,3</td>
+</tr>
+<tr>
+<td>74</td>
+<td>Ханты-Мансийский автономный округ&nbsp;&mdash; Югра</td>
+<td>18</td>
+<td>7 882,8</td>
+<td>919</td>
+<td>3 096,5</td>
+<td>&nbsp;</td>
+<td>54</td>
+<td>236,6</td>
+</tr>
+<tr>
+<td>75</td>
+<td>Челябинская область</td>
+<td>43</td>
+<td>15 357,6</td>
+<td>1&nbsp;594</td>
+<td>1 295,2</td>
+<td>&nbsp;</td>
+<td>444</td>
+<td>687,3</td>
+</tr>
+<tr>
+<td>76</td>
+<td>Курганская область</td>
+<td>8</td>
+<td>924,0</td>
+<td>340</td>
+<td>629,8</td>
+<td>&nbsp;</td>
+<td>119</td>
+<td>234,7</td>
+</tr>
+<tr>
+<td>77</td>
+<td>Ямало-Ненецкий автономный округ</td>
+<td>1</td>
+<td>734,9</td>
+<td>278</td>
+<td>616,5</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>22,7</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Южный ФО</strong></td>
+<td><strong>111</strong></td>
+<td><strong>70 598,6</strong></td>
+<td><strong>8&nbsp;792</strong></td>
+<td><strong>17 588,6</strong></td>
+<td><strong>4,00</strong></td>
+<td><strong>88</strong></td>
+<td><strong>109,8</strong></td>
+</tr>
+<tr>
+<td>78</td>
+<td>Ростовская область</td>
+<td>33</td>
+<td>20 737,7</td>
+<td>3&nbsp;790</td>
+<td>7 910,5</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>31,5</td>
+</tr>
+<tr>
+<td>79</td>
+<td>Краснодарский край</td>
+<td>53</td>
+<td>36 350,6</td>
+<td>3&nbsp;222</td>
+<td>6 019,4</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>54,5</td>
+</tr>
+<tr>
+<td>80</td>
+<td>Республика Крым</td>
+<td>5</td>
+<td>6 090,9</td>
+<td>576</td>
+<td>1 376,9</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>81</td>
+<td>Волгоградская область</td>
+<td>9</td>
+<td>2 990,8</td>
+<td>620</td>
+<td>1 031,4</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>82</td>
+<td>г. Севастополь</td>
+<td>3</td>
+<td>3 198,0</td>
+<td>235</td>
+<td>700,9</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>83</td>
+<td>Республика Калмыкия</td>
+<td>4</td>
+<td>425,5</td>
+<td>98</td>
+<td>197,0</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23,8</td>
+</tr>
+<tr>
+<td>84</td>
+<td>Астраханская область</td>
+<td>4</td>
+<td>805,2</td>
+<td>91</td>
+<td>175,6</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td>85</td>
+<td>Республика Адыгея (Адыгея)</td>
+<td>0</td>
+<td>0,0</td>
+<td>160</td>
+<td>176,9</td>
+<td>&nbsp;</td>
+<td>0</td>
+<td>0,0</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Итого</strong></td>
+<td><strong>1&nbsp;146</strong></td>
+<td><strong>1&nbsp;333 516,3</strong></td>
+<td><strong>88&nbsp;082</strong></td>
+<td><strong>317 914,6</strong></td>
+<td><strong>&nbsp;</strong></td>
+<td><strong>6&nbsp;969</strong></td>
+<td><strong>14 986,3</strong></td>
+</tr>
+</table>
+<div class="table-caption">
+<table>
+	<tr>
+		<td><a href="#_ftnref1" name="_ftn1"><span><sup>1</sup></span></a>&nbsp;Данные представляются по&nbsp;результатам обследования уполномоченных банков в&nbsp;соответствии с&nbsp;Программой обследования Банка России.</td>
+	</tr>
+	<tr>
+		<td><a href="#_ftnref2" name="_ftn2"><span><sup>2</sup></span></a>&nbsp;Включает &laquo;раскрытые&raquo; счета эскроу.</td>
+	</tr>
+	<tr>
+		<td><a href="#_ftnref3" name="_ftn3"><span><sup>3</sup></span></a>&nbsp;Включает суммы средств, перечисленных с&nbsp;&laquo;раскрытых&raquo; счетов эскроу.</td>
+	</tr>
+	<tr>
+		<td><a href="#_ftnref4" name="_ftn4"><span><sup>4</sup></span></a>&nbsp;Средняя процентная ставка по&nbsp;всем кредитным договорам, заключенным по&nbsp;объектам строительства в&nbsp;соответствующем федеральном округе, по&nbsp;которым имеется задолженность.</td>
+	</tr>
+</table>
+</div>
+
+                    
+                    <!--/index-->
+
+    <div class="page-info">
+        <!--noindex-->
+        
+
+
+<div class="page-info_helpful"
+     data-page-feedback=""
+     data-feedback-url="/Content/PageInfo/RegisterFeedback">
+    <!--noindex-->
+    <div class="helpful" data-helpful="">
+        Страница была полезной?
+        <div class="helpful_btns">
+            <button class="helpful_btn _yes" data-helpful-btn="yes"><i class="helpful_icon"></i><span>Да</span></button>
+            <button class="helpful_btn _no" data-helpful-btn="no"><i class="helpful_icon"></i><span>Нет</span></button>
+        </div>
+    </div>
+    <!--/noindex-->
+</div>
+
+            <div class="page-info_last-update">Последнее обновление страницы: 27.08.2020</div>
+        <!--/noindex-->
+    </div>
+                </div>
+            </div>
+    </main>
+
+    <footer class="footer" id="footer">
+    <div class="offsetMenu footer_margin-left">
+        <div class="footer_main">
+            <div class="col-md-23 col-xl-22 offset-md-1 offset-xl-2 footer-size">
+                <div class="footer_top">
+                    <a class="footer_logo" href="/"></a>
+                    <div class="footer_up gotoUp">
+                        <div class="footer_up_title">Наверх</div>
+                        <div class="footer_up_icon"></div>
+                    </div>
+                </div>
+                
+<div class="footer_contacts">
+<div class="footer_address">107016, Москва, ул. Неглинная, д.&nbsp;12, к. В, Банк
+России</div>
+<div class="footer_phones">
+<div class="footer_phone"><a class="footer_phone_val" href="tel:300">300</a><span>(круглосуточно, бесплатно для&nbsp;звонков с&nbsp;мобильных телефонов)</span></div>
+<div class="footer_phone"><a class="footer_phone_val" href="tel:88003003000">8&nbsp;800 300-30-00</a><span>(круглосуточно, бесплатно для&nbsp;звонков из&nbsp;регионов России)</span></div>
+<div class="footer_phone"><a class="footer_phone_val" href="tel:+74993003000">+7&nbsp;499 300-30-00</a><span>(круглосуточно, в&nbsp;соответствии с&nbsp;тарифами вашего оператора)</span></div>
+
+</div>
+</div>
+<div class="footer_main_block">
+<div class="footer_left-menu">
+<div class="footer_left-menu_item"><a href="/lk_uio/">Личный кабинет участника информационного обмена</a></div>
+<div class="footer_left-menu_item"><a href="/about_br/irp/">Отношения с&nbsp;инвесторами</a></div>
+<div class="footer_left-menu_item"><a href="/rbr/list_inside/">Перечень инсайдерской информации Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/analytics/na_vr/">Официальное опубликование нормативных актов Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/project_na/">Проекты нормативных актов Банка России</a></div>
+<div class="footer_left-menu_item"><a href="/other/holidays/">Перечень нерабочих праздничных дней и&nbsp;перенесенных выходных дней</a></div>
+</div>
+<div class="networks-circle footer_networks">
+<a class="networks-circle_item _vk" href="https://vk.com/cbr_official"></a>
+<a class="networks-circle_item _yt" href="https://www.youtube.com/user/BankofRussia"></a>
+<a class="networks-circle_item _tg" href="https://telegram.me/centralbank_russia" title="Telegram"></a>
+<a class="networks-circle_item _ydzen" href="https://dzen.ru/cbr" title="Яндекс Дзен"></a>
+<a class="networks-circle_item _ok" href="https://ok.ru/group/68858679787580" title="Одноклассники"></a>
+<a class="networks-circle_item _rt" href="https://rutube.ru/channel/23873201/" title="RUTUBE"></a>
+<a class="networks-circle_item _max" href="https://max.ru/cbr_official" title="Макс"></a>
+</div>
+</div>
+<div class="footer_menu">
+<div class="footer_menu_items">
+<div class="footer_menu_item"><a href="/about/">О&nbsp;сайте</a></div>
+<div class="footer_menu_item"><a href="/contacts/">Контакты</a></div>
+<div class="footer_menu_item"><a href="/about_br/anticor/">Противодействие коррупции</a></div>
+<div class="footer_menu_item"><a href="/development/">Технические ресурсы</a></div>
+</div>
+<a class="footer_menu_item _visually-impaired" href="#" title="Версия для слабовидящих">
+	<div class="footer_visually-impaired-icon"></div>
+	<div><span class="visually-impaired-on">Версия для&nbsp;слабовидящих</span><span class="visually-impaired-off">Обычная версия</span></div>
+</a>
+</div>
+
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="col-md-23 col-xl-23 offset-md-1 offset-xl-2 row footer_bottom-container">
+                <div class="footer_bottom_text col-md-11 col-xl-11">&#169; Банк России, 2000–2026.</div>
+<div class="footer_bottom_aic col-md-12 col-xl-11">Дизайн сайта — <a href="https://aic.ru" target="_blank"><img src="/common/images/icons/aic-logo.svg" /></a></div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+    
+
+        <div class="popup-cookies" data-popup-cookies>
+            <div class="popup-cookies_title">
+                На сайте Банка России используются файлы cookie
+            </div>
+            <div class="popup-cookies_subtitle">
+                Оставаясь на <a href="/">www.cbr.ru</a>, вы принимаете
+                <a href='/user_agreement/'>пользовательское соглашение</a>
+            </div>
+            <button class="btn _medium _blue " data-popup-cookies-btn>
+                Подтвердить
+            </button>
+        </div>
+
+    
+<!--[if IE 9]><script>$('body').addClass('ie9')</script><![endif]-->
+<script src="/Modules/Content/Scripts/PageInfo.js?v=v3116962712" type="text/javascript"></script>
+    <script type="text/javascript">
+        $(function () {
+            Content_PageInfo.init($('[data-page-feedback]'));
+        });
+    </script>
+
+
+
+</body>
+</html>
