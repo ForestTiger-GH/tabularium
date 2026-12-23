@@ -68,9 +68,9 @@
     },
     "debt_securities": {
       "first_seen_at": "2026-11-10T16:19:36Z",
-      "last_change_at": "2026-11-24T16:30:57Z",
+      "last_change_at": "2026-12-23T17:32:03Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/debt_securities/66-debt_securities.xlsx",
-      "sha256": "15f954997765a3cfaa023ba164c2c4af3f16aeafa7efd20acca978afba983409"
+      "sha256": "ac821191f55f252bb49656c8e535858e3a3dd24a7efa86a43e0f528e238780e6"
     },
     "debt_structure_benchmark_rate": {
       "first_seen_at": "2026-11-10T16:23:23Z",
