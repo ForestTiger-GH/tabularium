@@ -1,0 +1,137 @@
+name: One manual economic records run
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/build-economic-records-once.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tabularium-economic-records
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  FAMILY: all
+  MODE: update
+
+jobs:
+  discover:
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false &&
+      github.event.before == '4e55f67a33c89b3145df3c7f6b38d9a5860a49d9' &&
+      github.event.head_commit.message == 'Manually build economic records from available original files'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      jobs: ${{ steps.list.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Discover actual files in the original collections
+        id: list
+        run: python3 -B scripts/build_economic_records.py --family "$FAMILY"
+
+  extract:
+    needs: discover
+    if: needs.discover.outputs.jobs != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        worker: ${{ fromJSON(needs.discover.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Load the pinned Stratbox sources outside the corpus
+        run: |
+          set -euo pipefail
+          revision="$(sed -n "s/^STRATBOX_REVISION = '\([0-9a-f]*\)'$/\1/p" scripts/build_economic_records.py)"
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          src="$RUNNER_TEMP/stratbox"
+          git init -q "$src"
+          git -C "$src" fetch --no-tags --depth=1 https://github.com/ForestTiger-GH/stratbox.git "$revision"
+          git -C "$src" checkout --detach FETCH_HEAD
+          test "$(git -C "$src" rev-parse HEAD)" = "$revision"
+          python -m pip install --disable-pip-version-check 'openpyxl>=3.1,<4' 'xlrd>=2.0.2,<3' 'olefile>=0.47' 'pandas>=2.2,<3' 'numpy>=1.26,<3' 'rarfile>=4.2,<5'
+      - name: Extract local publications with publisher network access disabled
+        env:
+          WORKER: ${{ matrix.worker }}
+          PYTHONPATH: ${{ runner.temp }}/stratbox/src
+        run: |
+          python -B scripts/build_economic_records.py --worker "$WORKER" --family "$FAMILY" \
+            --mode "$MODE" --directory "$RUNNER_TEMP/records-batch"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: records-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.worker }}
+          path: ${{ runner.temp }}/records-batch
+          retention-days: 1
+          compression-level: 6
+          if-no-files-found: error
+
+  publish:
+    needs: [discover, extract]
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false &&
+      needs.extract.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: records-${{ github.run_id }}-${{ github.run_attempt }}-*
+          path: ${{ runner.temp }}/records-inputs
+      - name: Validate source identity, schemas, record counts and exact destination paths
+        id: check
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          root="$RUNNER_TEMP/records-inputs"
+          for path in "$root"/records-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"-*; do
+            name="$(basename "$path")"
+            mv "$path" "$root/${name#records-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-}"
+          done
+          python3 -B scripts/build_economic_records.py --family "$FAMILY" --publish \
+            --directory "$root" --paths-file "$RUNNER_TEMP/records-paths"
+      - name: Commit only verified CSV releases and their index
+        if: steps.check.outputs.changed != '0'
+        run: |
+          set -euo pipefail
+          paths="$RUNNER_TEMP/records-paths"
+          test -s "$paths"
+          git --literal-pathspecs add --pathspec-from-file="$paths" --pathspec-file-nul
+          git diff --cached --name-only -z | sort -z > "$RUNNER_TEMP/staged"
+          sort -z "$paths" | cmp - "$RUNNER_TEMP/staged"
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Extract verified economic records from retained originals [skip ci]"
+          git push origin HEAD:refs/heads/main
+      - name: Report any rejected sources after preserving complete releases
+        if: steps.check.outputs.failed != '0'
+        run: |
+          echo '::error::One or more sources were rejected. See the job summary.'
+          exit 1
