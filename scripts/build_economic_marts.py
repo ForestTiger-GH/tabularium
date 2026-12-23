@@ -46,7 +46,7 @@ def release_id(through, snapshot):
 def select(as_of, through):
     from stratbox.actions.products.economic_marts.snapshot import TARGETS, WIDE
     from stratbox.actions.products.regional_mart.periods.catalog import OPENING, POPULATION
-    from stratbox.domains.fns.common.calendars import aligned
+    from stratbox.domains.fns.common.calendars import aligned, candidate
 
     index = json.loads(INDEX.read_bytes())
     check(index['format'] == 1, 'Unknown records index')
@@ -95,13 +95,16 @@ def select(as_of, through):
     # These are already published regional CSVs with no corresponding acquisition stage.
     # Their presence is attested at this checkout. Only the publisher calendar defines alignment.
     for folder, suffix, target in (('1yur', '1-YUR', 'fns.1yur'), ('sme', 'SME-REG', 'fns.sme')):
+        first = candidate(target, OPENING + timedelta(days=1))
+        last = min(as_of, candidate(target, through + timedelta(days=1)))
         for path in sorted((AUTHORITIES / 'fns' / folder).glob(f'????/????-??-??_{suffix}.csv')):
             issue = date.fromisoformat(path.name[:10])
-            boundary = aligned(target, issue)
-            check(path.parent.name == str(issue.year) and boundary, f'Unaligned FNS file: {path.name}')
-            if issue > as_of or not OPENING <= boundary - timedelta(days=1) <= through:
+            if not first <= issue <= last:
                 omitted['outside_register_window'] += 1
                 continue
+            boundary = aligned(target, issue)
+            check(path.parent.name == str(issue.year) and boundary and OPENING <= boundary - timedelta(days=1) <= through,
+                  f'Unaligned FNS file: {path.name}')
             check(path.is_file() and path.resolve() == path, 'Invalid register table')
             entries.append(dict(path=path.relative_to(RECORDS).as_posix(), target=target, issue=str(issue),
                                 available_on=str(as_of), schema=WIDE, sha256=digest(path)))

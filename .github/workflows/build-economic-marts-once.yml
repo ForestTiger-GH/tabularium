@@ -23,8 +23,8 @@ jobs:
       github.repository == 'ForestTiger-GH/tabularium' &&
       github.ref == 'refs/heads/main' &&
       github.event.repository.private == false &&
-      github.event.before == 'd779b00a560ef46eaac9d86cb55db180213175a6' &&
-      github.event.head_commit.message == 'Manually publish economic workbooks from the verified records'
+      github.event.before == '9cce8322325fb754061f2b996c03914a92393f9a' &&
+      github.event.head_commit.message == 'Select in-range FNS issues before calendar validation and publish the economic edition'
     runs-on: ubuntu-24.04
     timeout-minutes: 75
     steps:
