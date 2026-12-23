@@ -1,0 +1,145 @@
+name: Build economic marts
+
+on:
+  workflow_dispatch:
+    inputs:
+      coverage:
+        description: Publish available observations or require full planned coverage
+        type: choice
+        options: [available, complete]
+        default: available
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tabularium-economic-marts
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+  OPENBLAS_NUM_THREADS: '1'
+
+jobs:
+  build:
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitattributes
+            /scripts/
+            /data/_registry/economic-records.json
+            /data/records/russia/authorities/cbr/
+            !/data/records/russia/authorities/cbr/service-network/
+            /data/records/russia/authorities/fns/1yur/
+            /data/records/russia/authorities/fns/sme/
+            /data/records/russia/authorities/rosstat/
+            /data/records/russia/authorities/minfin/
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Load the pinned Stratbox revision outside the data tree
+        run: |
+          set -euo pipefail
+          revision="$(sed -n "s/^STRATBOX_REVISION = '\([0-9a-f]*\)'$/\1/p" scripts/build_economic_marts.py)"
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          src="$RUNNER_TEMP/stratbox"
+          git init -q "$src"
+          git -C "$src" fetch --no-tags --depth=1 https://github.com/ForestTiger-GH/stratbox.git "$revision"
+          git -C "$src" checkout --detach FETCH_HEAD
+          test "$(git -C "$src" rev-parse HEAD)" = "$revision"
+          python -m pip install --disable-pip-version-check 'XlsxWriter==3.2.5' 'openpyxl==3.1.5' 'pandas>=2.2,<3' 'numpy>=1.26,<3'
+      - name: Project committed CSVs offline and verify every worksheet
+        env:
+          COVERAGE: ${{ inputs.coverage || 'available' }}
+          PYTHONPATH: ${{ runner.temp }}/stratbox/src
+        run: |
+          set -euo pipefail
+          flags=()
+          case "$COVERAGE" in
+            available) ;;
+            complete) flags+=(--complete-only) ;;
+            *) exit 2 ;;
+          esac
+          python -B scripts/build_economic_marts.py --stage "$RUNNER_TEMP/edition" \
+            --build "$RUNNER_TEMP/evidence" "${flags[@]}"
+          git diff --exit-code
+      - name: Retain the source, revision, observation and gap ledgers
+        if: always() && !cancelled()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: economic-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/evidence/
+          if-no-files-found: ignore
+          retention-days: 14
+          compression-level: 1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: economic-edition-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/edition/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 1
+
+  publish:
+    needs: build
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false &&
+      needs.build.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitattributes
+            /.gitignore
+            /scripts/
+            /data/_registry/economic-records.json
+            /data/_registry/economic-marts/
+            /data/wiki/economic-marts/
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: economic-edition-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/edition
+      - name: Validate release, run, index digest, archives and write paths
+        id: check
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          python3 -B scripts/build_economic_marts.py --stage "$RUNNER_TEMP/edition" \
+            --publish "$RUNNER_TEMP/mart-paths"
+      - name: Publish four workbooks and one audit manifest atomically
+        if: steps.check.outputs.changed == '1'
+        env:
+          RELEASE: ${{ steps.check.outputs.release }}
+        run: |
+          set -euo pipefail
+          paths="$RUNNER_TEMP/mart-paths"
+          test -s "$paths"
+          git --literal-pathspecs add --force --pathspec-from-file="$paths" --pathspec-file-nul
+          git diff --cached --name-only -z | sort -z > "$RUNNER_TEMP/staged"
+          sort -z "$paths" | cmp - "$RUNNER_TEMP/staged"
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish economic workbooks $RELEASE from committed records [skip ci]"
+          git push origin HEAD:refs/heads/main

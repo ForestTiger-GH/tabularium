@@ -54,6 +54,16 @@ The extraction workers have read-only checkout access. A separate job verifies t
 the same revision and publishes the named paths together. Inspect rejected inputs in the workflow summary.
 A rejected release does not replace an earlier accepted group. Missing originals never trigger deletion.
 
+## Manual economic workbooks
+
+[Build economic marts](.github/workflows/build-economic-marts.yml) is the independent third stage.
+Choose **Run workflow** on public `main`. The [publisher](scripts/build_economic_marts.py)
+reads committed CSVs offline and runs the two Stratbox scenarios on one snapshot.
+Find each four-book release under [wiki](data/wiki/economic-marts/russia/) and its matching
+[coverage and provenance manifest](data/_registry/economic-marts/). With `available`, missing
+observations remain blank. With `complete`, any coverage gap blocks publication.
+Neither option runs acquisition, records extraction or a timer.
+
 ## Where to start
 
 Choose a source and the [form of evidence](data/) you need.
