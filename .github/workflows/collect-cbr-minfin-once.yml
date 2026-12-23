@@ -1,0 +1,154 @@
+name: One manual collection of CBR and Minfin originals
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect-cbr-minfin-once.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tabularium-economic-originals
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  collect:
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false &&
+      github.event.before == 'd6bb6672f027d4e5b967fd8f8351e3d9bf012a46' &&
+      github.event.head_commit.message == 'Manually collect Bank of Russia and Ministry of Finance originals'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    outputs:
+      manifest_sha: ${{ steps.collect.outputs.manifest_sha }}
+      changed: ${{ steps.collect.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Load the pinned Stratbox sources outside the corpus
+        shell: bash
+        run: |
+          set -euo pipefail
+          revision="$(sed -n "s/^STRATBOX_REVISION = '\([0-9a-f]*\)'$/\1/p" scripts/collect_economic_originals.py)"
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          src="$RUNNER_TEMP/stratbox"
+          git init -q "$src"
+          git -C "$src" fetch --no-tags --depth=1 https://github.com/ForestTiger-GH/stratbox.git "$revision"
+          git -C "$src" checkout --detach FETCH_HEAD
+          test "$(git -C "$src" rev-parse HEAD)" = "$revision"
+          python -m pip install --disable-pip-version-check 'requests>=2.32,<3' 'urllib3>=2.2,<3'
+      - name: Inventory sources and stage accepted originals
+        id: collect
+        env:
+          PYTHONPATH: ${{ runner.temp }}/stratbox/src
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/originals-batch"
+          mkdir -p "$out/payload"
+          for family in budget bank industries escrow; do
+            echo "Collecting $family"
+            if ! GITHUB_OUTPUT="" python -B scripts/collect_economic_originals.py --write --family "$family" --start "2019-12" --stop "2026-11" --bundle "$RUNNER_TEMP/accepted-$family"; then
+              echo "::warning::No publishable batch for $family. Review the acquisition report."
+            fi
+          done
+          python -B - <<'PY'
+          import os, json, shutil, hashlib, pathlib, sys
+          sys.path.insert(0, "scripts")
+          import collect_economic_originals as app
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          head = app._clean()
+          combined = dict(base=head, stratbox=app.STRATBOX_REVISION, entries=[])
+          ok = 0
+          for family in "budget bank industries escrow".split():
+              batch = root / ('accepted-' + family)
+              if not (batch / 'manifest.json').exists():
+                  continue
+              info = json.loads((batch / 'manifest.json').read_bytes())
+              if info['base'] != head or info['stratbox'] != app.STRATBOX_REVISION:
+                  raise ValueError('Changed checkout')
+              ok += 1
+              for entry in info['entries']:
+                  name = entry['path']
+                  app.destination(app.ROOT, name)
+                  domain = 'minfin' if family == 'budget' else 'cbr'
+                  if not (name.startswith(app.BASE + domain + '/') and entry['target'].startswith(domain + '.')):
+                      raise ValueError('Unrequested source')
+                  dest = root / 'originals-batch' / 'payload' / name
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  if dest.exists():
+                      raise ValueError('Duplicate path')
+                  shutil.move(batch / 'payload' / name, dest)
+                  combined['entries'].append(entry)
+          if not ok:
+              raise ValueError('No successful selection')
+          body = json.dumps(combined, sort_keys=True).encode()
+          (root / 'originals-batch' / 'manifest.json').write_bytes(body)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print('manifest_sha=' + hashlib.sha256(body).hexdigest(), file=output)
+              print('changed=' + str(len(combined['entries'])), file=output)
+          PY
+      - name: Pass only the selected files and manifest
+        if: steps.collect.outputs.changed != '0'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: originals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/originals-batch
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    if: >-
+      github.repository == 'ForestTiger-GH/tabularium' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == false &&
+      needs.collect.outputs.changed != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: originals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/originals-batch
+      - name: Revalidate and commit the exact allowlist on the original main revision
+        env:
+          MANIFEST: ${{ needs.collect.outputs.manifest_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          paths="$RUNNER_TEMP/approved-paths"
+          python -B scripts/collect_economic_originals.py --write --publish "$MANIFEST" \
+            --bundle "$RUNNER_TEMP/originals-batch" --paths-file "$paths"
+          test -s "$paths"
+          git --literal-pathspecs add --pathspec-from-file="$paths" --pathspec-file-nul
+          git diff --cached --name-only -z | sort -z > "$RUNNER_TEMP/staged"
+          sort -z "$paths" | cmp - "$RUNNER_TEMP/staged"
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Collect selected economic originals [skip ci]"
+          git push origin HEAD:refs/heads/main
