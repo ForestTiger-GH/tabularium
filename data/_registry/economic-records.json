@@ -6051,86 +6051,6 @@
           ],
           [
             "Табл. 35",
-            2197,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            2445,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            2451,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            2863,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            3349,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            3942,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            5923,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            5924,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            5925,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            5926,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
             6092,
             [
               "unqualified_municipal_role"
@@ -6139,27 +6059,16 @@
           ],
           [
             "Табл. 35",
-            7078,
+            15576,
             [
-              "unqualified_municipal_role"
+              "non_integral_person"
             ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            7429,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 35",
-            7686,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
+            {
+              "total": [
+                "B15576",
+                "8790.197912861987788346596062183380126953125"
+              ]
+            }
           ]
         ]
       },
@@ -6175,11 +6084,11 @@
         "controls": 67,
         "duplicates": 0,
         "input_rows": 25962,
-        "localities": 2355,
-        "municipalities": 23456,
+        "localities": 2357,
+        "municipalities": 23454,
         "nonempty_totals": 25896,
         "subject_rows": 84,
-        "unresolved": 30
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "component_mismatch": 8,
@@ -6192,7 +6101,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2012.zip",
       "source_sha256": "83d9a6a0026235542e03a570927891af3e0bb0e54df0433d5b30d4b001521ecd",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5275,
@@ -6203,162 +6112,29 @@
           "sha256": "de1c681a725accf580d05c5b832c82d11ce6178572236ae351ab5082b3023d1f"
         },
         {
-          "bytes": 4065677,
+          "bytes": 4064492,
           "path": "russia/authorities/rosstat/population-municipalities/2012-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 23456,
+          "rows": 23454,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "18d2ddca4ca2ff37bf5fdfae01fbfdf74102fd85abdeae194cb6c1b8a56049ec"
+          "sha256": "859e4fceaac0a9b1496fadd5de2a5fc6139e4ef145b1ea1aa45471487b3be6ee"
         },
         {
-          "bytes": 442973,
+          "bytes": 443425,
           "path": "russia/authorities/rosstat/population-municipalities/2012-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2355,
+          "rows": 2357,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "de68404dd09b46111ab344a2fafcdf01d30bec67466d6c18902687f98f6b2ed7"
+          "sha256": "c83ad9e41f6d8372eb4da93bf671f1803007cb0d60cc5e4d3bf3b55591ecfc07"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
         [
-          2197,
-          "sb-ru:dagestan@subject",
-          "Цунтинский муниципальный район",
-          "Бежтинский участок",
-          ""
-        ],
-        [
-          2445,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Гашун-Бургустинское сельс. муниципальное образование",
-          ""
-        ],
-        [
-          2451,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          ""
-        ],
-        [
-          2863,
-          "sb-ru:komi@subject",
-          "Муниципальный район Княжпогостский",
-          "пгг. Синдор",
-          ""
-        ],
-        [
-          3349,
-          "sb-ru:mordovia@subject",
-          "Ельниковский муниципальный район",
-          "Большемордовско-Пошатское сельское посел.",
-          ""
-        ],
-        [
-          3942,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          ""
-        ],
-        [
-          5923,
-          "sb-ru:chechnya@subject",
-          "",
-          "Заводской",
-          ""
-        ],
-        [
-          5924,
-          "sb-ru:chechnya@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          5925,
-          "sb-ru:chechnya@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          5926,
-          "sb-ru:chechnya@subject",
-          "",
-          "Старопромысловский",
-          ""
-        ],
-        [
           6092,
           "sb-ru:chechnya@subject",
           "Шатоевский муниципальный район",
           "Больше-Варандинское",
-          ""
-        ],
-        [
-          7078,
-          "sb-ru:altai-krai@subject",
-          "Тальменский муниципальный район",
-          "птг. Тальменка",
-          ""
-        ],
-        [
-          7429,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Кыринский",
-          "Сельское посление Хапчерангинское",
-          ""
-        ],
-        [
-          7686,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский",
-          "Агинский Бурятский округ - территория с особым статусом",
-          ""
-        ],
-        [
-          7776,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          ""
-        ],
-        [
-          9317,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          ""
-        ],
-        [
-          10265,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          ""
-        ],
-        [
-          13963,
-          "sb-ru:irkutsk@subject",
-          "Шелеховский муниципальный район",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          ""
-        ],
-        [
-          15214,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          ""
-        ],
-        [
-          18058,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский муиципальный район",
           ""
         ]
       ],
@@ -6366,12 +6142,12 @@
         "localities": {
           "blank": 38,
           "dash": 3,
-          "reported": 7024
+          "reported": 7030
         },
         "municipalities": {
           "blank": 39,
           "dash": 9,
-          "reported": 70319,
+          "reported": 70313,
           "unparsed": 1
         },
         "regions": {
@@ -6385,54 +6161,6 @@
         "municipalities": [
           [
             "Табл.33",
-            2197,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2445,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2451,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2863,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            3932,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5467,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
             6078,
             [
               "unqualified_municipal_role"
@@ -6441,107 +6169,16 @@
           ],
           [
             "Табл.33",
-            7414,
+            15469,
             [
-              "unqualified_municipal_role"
+              "non_integral_person"
             ],
-            {}
-          ],
-          [
-            "Табл.33",
-            7671,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            7761,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            9293,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            10239,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13429,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13436,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13439,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13440,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13441,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13444,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13446,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            13448,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
+            {
+              "total": [
+                "B15469",
+                "8600.197912861987788346596062183380126953125"
+              ]
+            }
           ]
         ]
       },
@@ -6555,11 +6192,11 @@
         "controls": 68,
         "duplicates": 0,
         "input_rows": 25832,
-        "localities": 2331,
-        "municipalities": 23349,
+        "localities": 2332,
+        "municipalities": 23348,
         "nonempty_totals": 25764,
         "subject_rows": 84,
-        "unresolved": 43
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -6588,7 +6225,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2013.zip",
       "source_sha256": "37791d3230211395628d7e8cb92b42ecc84e847f6b8d0794646062827b587218",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5404,
@@ -6599,173 +6236,40 @@
           "sha256": "4f34b0a182ff3c65d261fdd465096f9805a9d50d88bc1b831f073a52513bfc6b"
         },
         {
-          "bytes": 4046049,
+          "bytes": 4047704,
           "path": "russia/authorities/rosstat/population-municipalities/2013-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 23349,
+          "rows": 23348,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "820d43e80f1b34cfae134636237c3dffefa81e7043b161bd00b80eb701d51f9c"
+          "sha256": "5bb616a920d02660d6aa79d5d1ba0c210f51a0f322c6e77647ea712851e1c9d0"
         },
         {
-          "bytes": 437707,
+          "bytes": 439455,
           "path": "russia/authorities/rosstat/population-municipalities/2013-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2331,
+          "rows": 2332,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "30f440e40933fbc000ea27502bc3aea4a1b3160c94fc1349c7553bf8e171a0e6"
+          "sha256": "3ba5596d6eec0c7186c53df40e1aa56dbc5c16b46533e6a6c027f85785e5195c"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2197,
-          "sb-ru:dagestan@subject",
-          "Цунтинский муниципальный район",
-          "Бежтинский участок в составе Цунтинского муниципального района",
-          ""
-        ],
-        [
-          2445,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Гашун-Бургустинское сельс. муниципальное образование",
-          ""
-        ],
-        [
-          2451,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          ""
-        ],
-        [
-          2863,
-          "sb-ru:komi@subject",
-          "Муниципальный район Княжпогостский",
-          "пгг. Синдор",
-          ""
-        ],
-        [
-          3932,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          ""
-        ],
-        [
-          5467,
-          "sb-ru:udmurtia@subject",
-          "Балезинский муниципальный район",
-          "Андрейшурское сельское поселегие",
-          ""
-        ],
         [
           6078,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           ""
-        ],
-        [
-          7414,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Кыринский",
-          "Сельское посление Хапчерангинское",
-          ""
-        ],
-        [
-          7671,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский",
-          "Агинский Бурятский округ - территория с особым статусом",
-          ""
-        ],
-        [
-          7761,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          ""
-        ],
-        [
-          9293,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          ""
-        ],
-        [
-          10239,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          ""
-        ],
-        [
-          13429,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Иркутск\"",
-          ""
-        ],
-        [
-          13436,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование города Братска",
-          ""
-        ],
-        [
-          13439,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Правобережный",
-          ""
-        ],
-        [
-          13440,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Падунский",
-          ""
-        ],
-        [
-          13441,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Центральный",
-          ""
-        ],
-        [
-          13444,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Саянск\"",
-          ""
-        ],
-        [
-          13446,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Тулун\"",
-          ""
-        ],
-        [
-          13448,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование города Усолье-Сибирское",
-          ""
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 35,
-          "reported": 6958
+          "reported": 6961
         },
         "municipalities": {
           "blank": 14,
-          "reported": 70032,
+          "reported": 70029,
           "unparsed": 1
         },
         "regions": {
@@ -6779,142 +6283,6 @@
         "municipalities": [
           [
             "Табл.33",
-            183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            184,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            185,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            186,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            187,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            188,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            189,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2191,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2439,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2445,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            2856,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            3918,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5434,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5875,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5876,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5877,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
-            5878,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.33",
             6044,
             [
               "unqualified_municipal_role"
@@ -6923,19 +6291,54 @@
           ],
           [
             "Табл.33",
-            7026,
+            9498,
             [
-              "unqualified_municipal_role"
+              "non_integral_person"
             ],
-            {}
+            {
+              "total": [
+                "B9498",
+                "122805.362562967711710371077060699462890625"
+              ],
+              "urban": [
+                "C9498",
+                "122805.362562967711710371077060699462890625"
+              ]
+            }
           ],
           [
             "Табл.33",
-            7376,
+            9499,
             [
-              "unqualified_municipal_role"
+              "non_integral_person"
             ],
-            {}
+            {
+              "total": [
+                "B9499",
+                "84153.512775529219652526080608367919921875"
+              ],
+              "urban": [
+                "C9499",
+                "84153.512775529219652526080608367919921875"
+              ]
+            }
+          ],
+          [
+            "Табл.33",
+            9500,
+            [
+              "non_integral_person"
+            ],
+            {
+              "total": [
+                "B9500",
+                "212857.1246615030686371028423309326171875"
+              ],
+              "urban": [
+                "C9500",
+                "212857.1246615030686371028423309326171875"
+              ]
+            }
           ]
         ]
       },
@@ -6950,11 +6353,11 @@
         "controls": 68,
         "duplicates": 0,
         "input_rows": 25590,
-        "localities": 2302,
-        "municipalities": 23136,
+        "localities": 2304,
+        "municipalities": 23134,
         "nonempty_totals": 25521,
         "subject_rows": 84,
-        "unresolved": 55
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 4
@@ -6980,7 +6383,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2014.zip",
       "source_sha256": "37ab79dfc4e880d1d5c132cba5bd51f419d6d0918f469da90dcb71042bdd2cba",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5404,
@@ -6991,173 +6394,40 @@
           "sha256": "36dbadcbd6d1d95286dbcb11725153a51e53a2bb2cd1c97e988508b11669bb9d"
         },
         {
-          "bytes": 4007515,
+          "bytes": 4009213,
           "path": "russia/authorities/rosstat/population-municipalities/2014-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 23136,
+          "rows": 23134,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "e00609c2e111cff8abc7bb4b8e5b974be361708e38841959bdece210e1e714bd"
+          "sha256": "a063cff769ceb9ac3663b7071ce162121684faa70eb92e9c430c8231bc741da9"
         },
         {
-          "bytes": 431288,
+          "bytes": 433248,
           "path": "russia/authorities/rosstat/population-municipalities/2014-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2302,
+          "rows": 2304,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "bc7dbdb7581b7f36cdd507e11fbbdc71fbaaf8bb801051462c4e3bb0f3b00fbf"
+          "sha256": "ccf96f2ac3923b62a916d8b01ddf7de66893251d74701e5782522ca979d9db94"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          183,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Демский",
-          ""
-        ],
-        [
-          184,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Калининский",
-          ""
-        ],
-        [
-          185,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Кировский",
-          ""
-        ],
-        [
-          186,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          187,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          188,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Орджоникидзевский",
-          ""
-        ],
-        [
-          189,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Советский",
-          ""
-        ],
-        [
-          2191,
-          "sb-ru:dagestan@subject",
-          "Цунтинский муниципальный район",
-          "Бежтинский участок в составе Цунтинского муниципального района",
-          ""
-        ],
-        [
-          2439,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Гашун-Бургустинское сельс. муниципальное образование",
-          ""
-        ],
-        [
-          2445,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          ""
-        ],
-        [
-          2856,
-          "sb-ru:komi@subject",
-          "Муниципальный район Княжпогостский",
-          "пгг. Синдор",
-          ""
-        ],
-        [
-          3918,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          ""
-        ],
-        [
-          5434,
-          "sb-ru:udmurtia@subject",
-          "Балезинский муниципальный район",
-          "Андрейшурское сельское поселегие",
-          ""
-        ],
-        [
-          5875,
-          "sb-ru:chechnya@subject",
-          "",
-          "Заводской",
-          ""
-        ],
-        [
-          5876,
-          "sb-ru:chechnya@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          5877,
-          "sb-ru:chechnya@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          5878,
-          "sb-ru:chechnya@subject",
-          "",
-          "Старопромысловский",
-          ""
-        ],
         [
           6044,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           ""
-        ],
-        [
-          7026,
-          "sb-ru:altai-krai@subject",
-          "Тальменский муниципальный район",
-          "птг. Тальменка",
-          ""
-        ],
-        [
-          7376,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Кыринский",
-          "Сельское посление Хапчерангинское",
-          ""
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 7,
-          "reported": 6899
+          "reported": 6905
         },
         "municipalities": {
           "blank": 15,
-          "reported": 69387,
+          "reported": 69381,
           "unparsed": 6
         },
         "regions": {
@@ -7171,150 +6441,6 @@
         "municipalities": [
           [
             "Табл.34",
-            183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            184,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            185,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            186,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            187,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            188,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            189,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            2437,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            2443,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            3041,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            3042,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            3043,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            4196,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            5714,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            6155,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            6156,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            6157,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
-            6158,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.34",
             6324,
             [
               "unqualified_municipal_role"
@@ -7323,7 +6449,20 @@
           ],
           [
             "Табл.34",
-            7303,
+            15596,
+            [
+              "non_integral_person"
+            ],
+            {
+              "total": [
+                "B15596",
+                "8464.197912861987788346596062183380126953125"
+              ]
+            }
+          ],
+          [
+            "Табл.34",
+            25632,
             [
               "unqualified_municipal_role"
             ],
@@ -7342,11 +6481,11 @@
         "controls": 68,
         "duplicates": 0,
         "input_rows": 25737,
-        "localities": 2308,
-        "municipalities": 23275,
+        "localities": 2310,
+        "municipalities": 23273,
         "nonempty_totals": 25670,
         "subject_rows": 86,
-        "unresolved": 50
+        "unresolved": 2
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -7373,7 +6512,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2015.zip",
       "source_sha256": "ba73d81709f45613d36b6e4a24754b0c0482abd3e79f57d2e0e00f4825ab6531",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -7384,150 +6523,24 @@
           "sha256": "d5d72adcdbcc9d156914399ea35eabc76f411d315266d52af934305d86e36b51"
         },
         {
-          "bytes": 4033483,
+          "bytes": 4035016,
           "path": "russia/authorities/rosstat/population-municipalities/2015-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 23275,
+          "rows": 23273,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "10b8eb1e1b997e8f812fdbd79f09163cf2fafe5aaf8ce19710b885f310398f0a"
+          "sha256": "602784e137e535dfdd0a3a1ac46f25c6f149f37e3ce2758594550349e0b5c749"
         },
         {
-          "bytes": 431446,
+          "bytes": 433295,
           "path": "russia/authorities/rosstat/population-municipalities/2015-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2308,
+          "rows": 2310,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "0e20655a54df08646e1c2e7cd5aef94032fb65c60fcbdc0f83a3adc2d18a4f60"
+          "sha256": "cb2590b923ba4f51791a0199a518354f0bec12acdd96a0e65a5561fcb49c11de"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          183,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Демский",
-          ""
-        ],
-        [
-          184,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Калининский",
-          ""
-        ],
-        [
-          185,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Кировский",
-          ""
-        ],
-        [
-          186,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          187,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          188,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Орджоникидзевский",
-          ""
-        ],
-        [
-          189,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Советский",
-          ""
-        ],
-        [
-          2437,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Гашун-Бургустинское сельс. муниципальное образование",
-          ""
-        ],
-        [
-          2443,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          ""
-        ],
-        [
-          3041,
-          "sb-ru:crimea@subject",
-          "",
-          "Железнодорожный",
-          ""
-        ],
-        [
-          3042,
-          "sb-ru:crimea@subject",
-          "",
-          "Киевский",
-          ""
-        ],
-        [
-          3043,
-          "sb-ru:crimea@subject",
-          "",
-          "Центральный",
-          ""
-        ],
-        [
-          4196,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          ""
-        ],
-        [
-          5714,
-          "sb-ru:udmurtia@subject",
-          "Балезинский муниципальный район",
-          "Андрейшурское сельское поселегие",
-          ""
-        ],
-        [
-          6155,
-          "sb-ru:chechnya@subject",
-          "",
-          "Заводской",
-          ""
-        ],
-        [
-          6156,
-          "sb-ru:chechnya@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          6157,
-          "sb-ru:chechnya@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          6158,
-          "sb-ru:chechnya@subject",
-          "",
-          "Старопромысловский",
-          ""
-        ],
         [
           6324,
           "sb-ru:chechnya@subject",
@@ -7536,21 +6549,21 @@
           ""
         ],
         [
-          7303,
-          "sb-ru:altai-krai@subject",
-          "Тальменский муниципальный район",
-          "птг. Тальменка",
+          25632,
+          "sb-ru:sevastopol@subject",
+          "Балаклавский муниципальный округ",
+          "Балаклава",
           ""
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 5,
-          "reported": 6919
+          "reported": 6925
         },
         "municipalities": {
           "blank": 18,
-          "reported": 69806,
+          "reported": 69800,
           "unparsed": 1
         },
         "regions": {
@@ -7572,22 +6585,6 @@
           ]
         ],
         "municipalities": [
-          [
-            "Табл.36",
-            2435,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            2441,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
           [
             "Табл.36",
             3039,
@@ -7614,55 +6611,7 @@
           ],
           [
             "Табл.36",
-            4192,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
             6320,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7644,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7899,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7989,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            9496,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            10411,
             [
               "unqualified_municipal_role"
             ],
@@ -7678,57 +6627,9 @@
           ],
           [
             "Табл.36",
-            13433,
+            21636,
             [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13442,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13450,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13452,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13454,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13456,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13458,
-            [
-              "unqualified_municipal_role"
+              "component_mismatch"
             ],
             {}
           ]
@@ -7745,11 +6646,11 @@
         "controls": 68,
         "duplicates": 0,
         "input_rows": 25213,
-        "localities": 2306,
-        "municipalities": 22753,
+        "localities": 2308,
+        "municipalities": 22751,
         "nonempty_totals": 25148,
         "subject_rows": 86,
-        "unresolved": 48
+        "unresolved": 5
       },
       "hierarchy_findings": {
         "component_mismatch": 2
@@ -7765,7 +6666,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2016.zip",
       "source_sha256": "80f0c44b09ba4ab244d5cf2e75a1f602dd2bbcc6819a0cc789f0406a54f51d3b",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -7776,38 +6677,24 @@
           "sha256": "e4d6fe7fa794d646eb247be109057f0c9605d28e16c85d3f1a03ed76291cbd73"
         },
         {
-          "bytes": 3938799,
+          "bytes": 3940239,
           "path": "russia/authorities/rosstat/population-municipalities/2016-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 22753,
+          "rows": 22751,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "912a5a9731b6475a9211ea516b194638c0f7f44ae919d81eb388a44f26a19c92"
+          "sha256": "4cdd5ae61c9c5e49274fa80c97e58392903659bd94a6375fc2d2f1038736a69f"
         },
         {
-          "bytes": 428046,
+          "bytes": 429816,
           "path": "russia/authorities/rosstat/population-municipalities/2016-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2306,
+          "rows": 2308,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "0dcbc11d6f26dde79898bf6282e1259bed648c4f3f3b1a945cdd3e6afa884d22"
+          "sha256": "7089d8c52e1ff9c49c6652f07a0b62c96010317d93c4c73906e26af44d361700"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2435,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Гашун-Бургустинское сельс. муниципальное образование",
-          "8562544400"
-        ],
-        [
-          2441,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
         [
           3039,
           "sb-ru:crimea@subject",
@@ -7830,13 +6717,6 @@
           "357013680011000"
         ],
         [
-          4192,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
-        [
           6320,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
@@ -7844,105 +6724,21 @@
           "9662841600"
         ],
         [
-          7644,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Кыринский район\"",
-          "Сельское посление Хапчерангинское",
-          "7662445200"
-        ],
-        [
-          7899,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7989,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9496,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          "5780000000"
-        ],
-        [
-          10411,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
           12724,
           "sb-ru:vologda@subject",
           "Череповецкий муниципальный район",
           "Югское муниципальное образование",
           "1965648300"
-        ],
-        [
-          13433,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Иркутск\"",
-          "2570100000"
-        ],
-        [
-          13442,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование города Братска",
-          "2571400020"
-        ],
-        [
-          13450,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Саянск\"",
-          "2572600000"
-        ],
-        [
-          13452,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Тулун\"",
-          "2573200000"
-        ],
-        [
-          13454,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование города Усолье-Сибирское",
-          "2573600000"
-        ],
-        [
-          13456,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Муниципальное образование \"Город Усть-Илимск\"",
-          "2573800020"
-        ],
-        [
-          13458,
-          "sb-ru:irkutsk@subject",
-          "",
-          "Черемховское муниципальное образование",
-          "2574500000"
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 11,
-          "reported": 6907
+          "reported": 6913
         },
         "municipalities": {
           "blank": 16,
-          "reported": 68243
+          "reported": 68237
         },
         "regions": {
           "reported": 261
@@ -7955,159 +6751,7 @@
         "municipalities": [
           [
             "Табл.36",
-            2441,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            4183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
             6304,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7625,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7880,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            7970,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            9477,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            10391,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            13851,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            14979,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            17223,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            17417,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            20112,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21073,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21074,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21075,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21076,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21077,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21078,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.36",
-            21079,
             [
               "unqualified_municipal_role"
             ],
@@ -8124,11 +6768,11 @@
         "controls": 85,
         "duplicates": 0,
         "input_rows": 25119,
-        "localities": 2308,
-        "municipalities": 22639,
+        "localities": 2310,
+        "municipalities": 22637,
         "nonempty_totals": 25034,
         "subject_rows": 87,
-        "unresolved": 26
+        "unresolved": 1
       },
       "hierarchy_findings": {},
       "hierarchy_totals": 25034,
@@ -8142,7 +6786,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2017.zip",
       "source_sha256": "53405c960a0875b4ef8057543bab1a2b6f060d13d54fd32c99354c3ac92b7909",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -8153,174 +6797,41 @@
           "sha256": "bf35cc31683d5a0542d1e31229638caffa57067af925359c5341b49e205f9774"
         },
         {
-          "bytes": 3918409,
+          "bytes": 3917515,
           "path": "russia/authorities/rosstat/population-municipalities/2017-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 22639,
+          "rows": 22637,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "69e4c30193057860c8ca19211ac21cf1c4af084c64ad549c7f659a19e26e91c5"
+          "sha256": "90451772e39cb4209f9b79c15059077a89d44ea4c103172a521296afac89a6c8"
         },
         {
-          "bytes": 429671,
+          "bytes": 429972,
           "path": "russia/authorities/rosstat/population-municipalities/2017-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2308,
+          "rows": 2310,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "031bb6016ca867668cbcc4e454bf0c523c5716bf9e36ac4f902eb4a85d1ec513"
+          "sha256": "037ae99f1df057df35474064f02f08bd8b7d2829725ee1117cc8bcb3bb1450da"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2441,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
-        [
-          4183,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
         [
           6304,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           "9662841600"
-        ],
-        [
-          7625,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Кыринский район\"",
-          "Сельское посление Хапчерангинское",
-          "7662445200"
-        ],
-        [
-          7880,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7970,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9477,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          "5780000000"
-        ],
-        [
-          10391,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          13851,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          14979,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          17223,
-          "sb-ru:murmansk@subject",
-          "Городской округ п. Видяево",
-          "н.п. Видяево",
-          "477350001012100"
-        ],
-        [
-          17417,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский мунципальный район",
-          "2261800000"
-        ],
-        [
-          20112,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          21073,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          21074,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          21075,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          21076,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          21077,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          21078,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          21079,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 17,
           "dash": 1,
-          "reported": 6906
+          "reported": 6912
         },
         "municipalities": {
           "blank": 17,
-          "reported": 67900
+          "reported": 67894
         },
         "regions": {
           "reported": 261
@@ -8333,55 +6844,7 @@
         "municipalities": [
           [
             "Табл.26",
-            2440,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            4178,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
             6299,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7619,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7874,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7964,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            9471,
             [
               "unqualified_municipal_role"
             ],
@@ -8403,102 +6866,6 @@
                 "84553.644589000585"
               ]
             }
-          ],
-          [
-            "Табл.26",
-            10271,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            13703,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            14831,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            16978,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            17173,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            19854,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20803,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20804,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20805,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20806,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20807,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            20808,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
@@ -8512,11 +6879,11 @@
         "controls": 85,
         "duplicates": 0,
         "input_rows": 24740,
-        "localities": 2311,
-        "municipalities": 22257,
+        "localities": 2314,
+        "municipalities": 22254,
         "nonempty_totals": 24655,
         "subject_rows": 87,
-        "unresolved": 27
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -8535,7 +6902,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2018.zip",
       "source_sha256": "18d7be8b1de957a8d5ab46e1dde7245221ede8e54b4521e6388d4dd5ffcb501e",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -8546,12 +6913,12 @@
           "sha256": "31f900c2d199dfffdd99dd1b64dea2895ddea38c3c95383b8cb7f475c7264f97"
         },
         {
-          "bytes": 3847081,
+          "bytes": 3846062,
           "path": "russia/authorities/rosstat/population-municipalities/2018-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 22257,
+          "rows": 22254,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "4d1436fbd12f2ea8982fe0ff6963b9dd1afeeef53387b0295de0a0ed6c69fd6c"
+          "sha256": "76caead66e8615fd41528280d3eae3c35d106a198eee33503b0d811060aa9c09"
         },
         {
           "bytes": 5503,
@@ -8562,155 +6929,22 @@
           "sha256": "9f29e89ffd401b4ca5554f7f3b229ad657781ef0608488dde3624b7b921560af"
         },
         {
-          "bytes": 426933,
+          "bytes": 427359,
           "path": "russia/authorities/rosstat/population-municipalities/2018-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2311,
+          "rows": 2314,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "89455415016f80d02902200c5b8584ac2ae6f858ad440b964df615da6e7158b6"
+          "sha256": "5c822a9a9e0f02aa1c43f9127dcbacd9e57da87a8fed272d81a69b2e18cb8089"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2440,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
-        [
-          4178,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
         [
           6299,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           "9662841600"
-        ],
-        [
-          7619,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Кыринский район\"",
-          "Сельское посление Хапчерангинское",
-          "7662445200"
-        ],
-        [
-          7874,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7964,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9471,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          "5780000000"
-        ],
-        [
-          10271,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          13703,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          14831,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16978,
-          "sb-ru:murmansk@subject",
-          "Городской округ п Видяево",
-          "нп Видяево",
-          "477350001012100"
-        ],
-        [
-          17173,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский мунципальный район",
-          "2261800000"
-        ],
-        [
-          19854,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          20803,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          20804,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          20805,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          20806,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          20807,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          20808,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          20809,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
         ]
       ],
       "value_statuses": {
@@ -8719,11 +6953,11 @@
         },
         "localities": {
           "blank": 19,
-          "reported": 6914
+          "reported": 6923
         },
         "municipalities": {
           "blank": 42,
-          "reported": 66727,
+          "reported": 66718,
           "unparsed": 2
         },
         "regions": {
@@ -8737,55 +6971,7 @@
         "municipalities": [
           [
             "Табл.26",
-            2440,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            4144,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
             6266,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7586,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7841,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            7931,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            9376,
             [
               "unqualified_municipal_role"
             ],
@@ -8807,70 +6993,6 @@
                 "84934.644589000585"
               ]
             }
-          ],
-          [
-            "Табл.26",
-            10175,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            13502,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            14618,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            16860,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            19539,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            22466,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            22486,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл.26",
-            24288,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
@@ -8885,11 +7007,11 @@
         "controls": 84,
         "duplicates": 0,
         "input_rows": 24378,
-        "localities": 2311,
-        "municipalities": 21896,
+        "localities": 2312,
+        "municipalities": 21895,
         "nonempty_totals": 24295,
         "subject_rows": 87,
-        "unresolved": 15
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -8919,7 +7041,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2019.zip",
       "source_sha256": "ff2c8a6a3d1185e64d998bce006d31c8c9d65fcde4d2ee9a364fb9463fe7e3c0",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5505,
@@ -8930,12 +7052,12 @@
           "sha256": "08c931d60ac7196b3ce01d47a10acf5781c135a479ad6714fdf21ad2fd4c496f"
         },
         {
-          "bytes": 3782840,
+          "bytes": 3781983,
           "path": "russia/authorities/rosstat/population-municipalities/2019-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 21896,
+          "rows": 21895,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "f476d6a0a0b4f4acfd2f17df54788952e807826973f9a85f62444e230791b439"
+          "sha256": "79378c641e84c9bee5e4b3a97e74b78d6a15a9d9793db3add95369d1d3fd8657"
         },
         {
           "bytes": 5504,
@@ -8946,120 +7068,22 @@
           "sha256": "8e7153ae3e5edf7b101617a8e576b38b4d90cec057472a547fe642945e3d3913"
         },
         {
-          "bytes": 423838,
+          "bytes": 424018,
           "path": "russia/authorities/rosstat/population-municipalities/2019-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2311,
+          "rows": 2312,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "183e6f7ed1ad00b911d708d45d791987e10ef044dcdebed3ecdb6ca02e5204be"
+          "sha256": "834706db535cac7857e46ceb93a083c7bbac3158f28dc29dfa3e2be86c6e10cd"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2440,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
-        [
-          4144,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
         [
           6266,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           "9662841600"
-        ],
-        [
-          7586,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Кыринский район\"",
-          "Сельское посление Хапчерангинское",
-          "7662445200"
-        ],
-        [
-          7841,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7931,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9376,
-          "sb-ru:perm@subject",
-          "Чусовской муниципальный район",
-          "Коми-Пермяцкий округ",
-          "5780000000"
-        ],
-        [
-          10175,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          13502,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          14618,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16860,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский мунципальный район",
-          "2261800000"
-        ],
-        [
-          19539,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          22466,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Верхнекетский",
-          "Межселённые территории Верхнекетского муниципального района",
-          "6961670021"
-        ],
-        [
-          22486,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Каргасокский",
-          "Межселённые территории Каргасокского муниципального района",
-          "6962470021"
-        ],
-        [
-          24288,
-          "sb-ru:sevastopol@subject",
-          "Балаклавский муниципальный округ",
-          "Балаклава",
-          "673620000011000"
         ]
       ],
       "value_statuses": {
@@ -9068,11 +7092,11 @@
         },
         "localities": {
           "blank": 17,
-          "reported": 6916
+          "reported": 6919
         },
         "municipalities": {
           "blank": 40,
-          "reported": 65646,
+          "reported": 65643,
           "unparsed": 2
         },
         "regions": {
@@ -9086,39 +7110,7 @@
         "municipalities": [
           [
             "Табл. 25",
-            2440,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            4088,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
             6200,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            7775,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            7865,
             [
               "unqualified_municipal_role"
             ],
@@ -9140,118 +7132,6 @@
                 "86850.644589000585"
               ]
             }
-          ],
-          [
-            "Табл. 25",
-            9930,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            13199,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            14178,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            16248,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            16256,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            16262,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            18923,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19867,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19868,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19869,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19870,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19871,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19872,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл. 25",
-            19873,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
@@ -9266,11 +7146,11 @@
         "controls": 84,
         "duplicates": 0,
         "input_rows": 23638,
-        "localities": 2296,
-        "municipalities": 21171,
+        "localities": 2300,
+        "municipalities": 21167,
         "nonempty_totals": 23558,
         "subject_rows": 87,
-        "unresolved": 25
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -9299,7 +7179,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2020.zip",
       "source_sha256": "0d918cec7df2e4cda38b17750d3c4fe37aa83a216df8af01e833c1e5b20b3fb5",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -9310,12 +7190,12 @@
           "sha256": "46de215bfe2fff992cb2c9023c9461a41fbb0bbdc0206106064d21ab0d13b62f"
         },
         {
-          "bytes": 3655292,
+          "bytes": 3654269,
           "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 21171,
+          "rows": 21167,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "4e23f6377099ab99a43435c0ba74abaf2f9d44ea5685b3a1bb6b214ed296f514"
+          "sha256": "b42b2bc8e25a7c55c0f5fd8fd77d123cb59e9b972cf32eac42eb701780211ffc"
         },
         {
           "bytes": 5505,
@@ -9326,155 +7206,22 @@
           "sha256": "fbeb30e9bb0c123fa63bd61c5704f532d1ac6dd698d55c18d4106df96bace771"
         },
         {
-          "bytes": 413061,
+          "bytes": 413805,
           "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2296,
+          "rows": 2300,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "3f30df461383619ee951266d31c202dc1b93a5e7d1309314eeb8ec380d8b584c"
+          "sha256": "84d52d1f50a753f754e310571066177032e152a09134e124a39463fcf5f87dce"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          2440,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
-        [
-          4088,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
         [
           6200,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           "9662841600"
-        ],
-        [
-          7775,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7865,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9930,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          13199,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          14178,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16248,
-          "sb-ru:nizhny-novgorod@subject",
-          "Варнавинский муниципальный район",
-          "пгтВарнавино",
-          "226151510511000"
-        ],
-        [
-          16256,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "пгтВача",
-          "226171510511000"
-        ],
-        [
-          16262,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский мунципальный район",
-          "2261800000"
-        ],
-        [
-          18923,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          19867,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          19868,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          19869,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          19870,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          19871,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          19872,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          19873,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
-        ],
-        [
-          19874,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013880011000"
         ]
       ],
       "value_statuses": {
@@ -9483,11 +7230,11 @@
         },
         "localities": {
           "blank": 26,
-          "reported": 6862
+          "reported": 6874
         },
         "municipalities": {
           "blank": 30,
-          "reported": 63481,
+          "reported": 63469,
           "unparsed": 2
         },
         "regions": {
@@ -9499,30 +7246,6 @@
       "available_on": "2026-12-23",
       "cell_findings": {
         "municipalities": [
-          [
-            "Табл._27",
-            4063,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            7730,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            7819,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
           [
             "Табл._27",
             9258,
@@ -9539,144 +7262,23 @@
                 "87646.644589000585"
               ]
             }
-          ],
-          [
-            "Табл._27",
-            12799,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            13758,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            18338,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19282,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19283,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19284,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19285,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19286,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19287,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19288,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19289,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            19290,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            21118,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            21138,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Табл._27",
-            22897,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
       "coverage": "partial",
       "family": "population",
       "findings": [
-        "municipalities.non_integral_person",
-        "municipalities.unqualified_municipal_role"
+        "municipalities.non_integral_person"
       ],
       "hierarchy": {
         "controls": 86,
         "duplicates": 0,
         "input_rows": 22987,
-        "localities": 2303,
-        "municipalities": 20511,
+        "localities": 2304,
+        "municipalities": 20510,
         "nonempty_totals": 22904,
         "subject_rows": 87,
-        "unresolved": 18
+        "unresolved": 0
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -9708,7 +7310,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2021.zip",
       "source_sha256": "2775a2bd56ac2ebf61a1b389874a7f2c965dd52c9a71df66ea991b8b3b4321a2",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5501,
@@ -9719,12 +7321,12 @@
           "sha256": "b062d30f5f009b0137db8ff65b726883c13eccb894fa017d725c023d1169e9b6"
         },
         {
-          "bytes": 3533994,
+          "bytes": 3533810,
           "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 20511,
+          "rows": 20510,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "c123935e35e0136d733f417d0a815438dc956ec9eb9d233886c2e40ac2218fba"
+          "sha256": "b36cf332e004f3c59a038e1bd4a570e2e5338d629dd1ef6417bdf19c45297a1e"
         },
         {
           "bytes": 5503,
@@ -9735,154 +7337,27 @@
           "sha256": "5f6ab77494dd06841045c1ccf084886e067847d70a5e4efe37d71f340ef2c1e2"
         },
         {
-          "bytes": 409272,
+          "bytes": 409455,
           "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2303,
+          "rows": 2304,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "6b7d6f45c1f1efb48e7f7d8d5903c0e42cc1b7fcc7c2d2eb74fef67695244485"
+          "sha256": "b29169a7e2546d8f54e3fc4a82deaae98b4f3f170179385ff50e67ee71947a08"
         }
       ],
       "target": "rosstat.population_municipalities",
-      "unresolved_examples": [
-        [
-          4063,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
-        [
-          7730,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7819,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          12799,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          13758,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          18338,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          19282,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          19283,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          19284,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          19285,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          19286,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          19287,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          19288,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
-        ],
-        [
-          19289,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013880011000"
-        ],
-        [
-          19290,
-          "sb-ru:samara@subject",
-          "",
-          "Советский район",
-          "367013920011000"
-        ],
-        [
-          21118,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Верхнекетский",
-          "Межселённые территории Верхнекетского муниципального района",
-          "6961670021"
-        ],
-        [
-          21138,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Каргасокский",
-          "Межселённые территории Каргасокского муниципального района",
-          "6962470021"
-        ],
-        [
-          22897,
-          "sb-ru:sevastopol@subject",
-          "Балаклавский муниципальный округ",
-          "Балаклава",
-          "673620000011000"
-        ]
-      ],
+      "unresolved_examples": [],
       "value_statuses": {
         "averages": {
           "reported": 261
         },
         "localities": {
-          "blank": 13,
-          "reported": 6896
+          "blank": 14,
+          "reported": 6898
         },
         "municipalities": {
-          "blank": 22,
-          "reported": 61509,
+          "blank": 21,
+          "reported": 61507,
           "unparsed": 2
         },
         "regions": {
@@ -9894,62 +7369,6 @@
       "available_on": "2026-12-23",
       "cell_findings": {
         "municipalities": [
-          [
-            "Таб_27",
-            183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            184,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            185,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            186,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            187,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            188,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            189,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
           [
             "Таб_27",
             2214,
@@ -9992,14 +7411,6 @@
           ],
           [
             "Таб_27",
-            4064,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
             4275,
             [
               "unqualified_municipal_role"
@@ -10032,23 +7443,15 @@
           ],
           [
             "Таб_27",
-            7399,
+            18068,
             [
-              "unqualified_municipal_role"
+              "component_mismatch"
             ],
             {}
           ],
           [
             "Таб_27",
-            7488,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Таб_27",
-            8901,
+            22245,
             [
               "unqualified_municipal_role"
             ],
@@ -10071,7 +7474,7 @@
         "municipalities": 19865,
         "nonempty_totals": 22250,
         "subject_rows": 87,
-        "unresolved": 35
+        "unresolved": 9
       },
       "hierarchy_findings": {
         "component_mismatch": 2
@@ -10099,7 +7502,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2022.xlsx",
       "source_sha256": "bfbf55cfb81ee7a31a4d2700878548cb0ab70a464c15c3c94ecb8636bb2bcd33",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5500,
@@ -10110,12 +7513,12 @@
           "sha256": "0ebc5553b9db08f8ed37c09a18aab6742e41ea18368850bc3cf03e8f58bb2e25"
         },
         {
-          "bytes": 3399037,
+          "bytes": 3398894,
           "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
           "rows": 19865,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "348db26d373313b487e5f3e02c306aaa99eecc086c538b58c0abcc97382092ff"
+          "sha256": "411bc8be905351fcd5fa58197bc3dc360cc73e3d8e061e9e109235069d8d2b3a"
         },
         {
           "bytes": 5501,
@@ -10126,65 +7529,16 @@
           "sha256": "dab80e44bcf0a90365bf359c45350c7e45f9446300528c11957c8b18daf98451"
         },
         {
-          "bytes": 402637,
+          "bytes": 402696,
           "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-LOC.csv",
           "role": "localities",
           "rows": 2300,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "6b5a7f640d161f9f65a54ec8ccf8bbdae570a06d7e9169b3215731366dc86bd4"
+          "sha256": "626646cba2b6b34d6377f9dad8d143cac7a7499c2856ecef1d6504043d569302"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          183,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Демский",
-          ""
-        ],
-        [
-          184,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Калининский",
-          ""
-        ],
-        [
-          185,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Кировский",
-          ""
-        ],
-        [
-          186,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          187,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          188,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Орджоникидзевский",
-          ""
-        ],
-        [
-          189,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Советский",
-          ""
-        ],
         [
           2214,
           "sb-ru:ingushetia@subject",
@@ -10211,13 +7565,6 @@
           "sb-ru:ingushetia@subject",
           "Городской округ город Назрань",
           "Центральный административный округ",
-          ""
-        ],
-        [
-          4064,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
           ""
         ],
         [
@@ -10249,31 +7596,10 @@
           ""
         ],
         [
-          7399,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский район",
-          "Агинский Бурятский округ - территория с особым статусом",
-          ""
-        ],
-        [
-          7488,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          ""
-        ],
-        [
-          8901,
-          "sb-ru:stavropol@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          8902,
-          "sb-ru:stavropol@subject",
-          "",
-          "Октябрьский",
+          22245,
+          "sb-ru:sevastopol@subject",
+          "Балаклавский муниципальный округ",
+          "Балаклава",
           ""
         ]
       ],
@@ -10310,62 +7636,6 @@
         "municipalities": [
           [
             "Численность_по_МО",
-            183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            184,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            185,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            186,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            187,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            188,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            189,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
             2215,
             [
               "unqualified_municipal_role"
@@ -10398,22 +7668,6 @@
           ],
           [
             "Численность_по_МО",
-            3012,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            4054,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
             6711,
             [
               "component_mismatch"
@@ -10422,47 +7676,7 @@
           ],
           [
             "Численность_по_МО",
-            7146,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            8513,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            8514,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            8515,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            12653,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16674,
+            21059,
             [
               "unqualified_municipal_role"
             ],
@@ -10482,11 +7696,11 @@
         "controls": 78,
         "duplicates": 23,
         "input_rows": 21148,
-        "localities": 2299,
-        "municipalities": 18660,
+        "localities": 2300,
+        "municipalities": 18659,
         "nonempty_totals": 21069,
         "subject_rows": 88,
-        "unresolved": 20
+        "unresolved": 5
       },
       "hierarchy_findings": {
         "component_mismatch": 2
@@ -10515,7 +7729,7 @@
       ],
       "source": "rosstat/population-municipalities/BUL_MO_2023.xlsx",
       "source_sha256": "6759601d7a94dd16c11cb8ef1173e94c5edba10149c4e38c9f10cc4198c2c443",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5492,
@@ -10526,12 +7740,12 @@
           "sha256": "b1ce75053a86757657e775178f84580f2c77a2703d2dd8cb55ed409aff70df33"
         },
         {
-          "bytes": 3188026,
+          "bytes": 3188024,
           "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 18660,
+          "rows": 18659,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "7825dbf2ecf01d0f74491ebb417c69ad42486d5dd8b7aa424e968684eaa0c187"
+          "sha256": "366c3e2fd1523fec6c34bd9efe3742bbfac89fc41f4a69f5859996954936f891"
         },
         {
           "bytes": 5492,
@@ -10542,65 +7756,16 @@
           "sha256": "e2024b5366b23692b8dbb014a9818c6a1c3b9ed2964d235a580260c2756dc6fa"
         },
         {
-          "bytes": 396436,
+          "bytes": 396621,
           "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2299,
+          "rows": 2300,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "047d2ced306dba2a602267c6022799c62ff25d6b4fadd8d7a2cec726b9c0e850"
+          "sha256": "93ad1cfb7dbab5b49042ab0f2382d0671d2da8ed6b5446f108fc169c3ebd1cd1"
         }
       ],
       "target": "rosstat.population_municipalities",
       "unresolved_examples": [
-        [
-          183,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Демский",
-          ""
-        ],
-        [
-          184,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Калининский",
-          ""
-        ],
-        [
-          185,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Кировский",
-          ""
-        ],
-        [
-          186,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          187,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          188,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Орджоникидзевский",
-          ""
-        ],
-        [
-          189,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Советский",
-          ""
-        ],
         [
           2215,
           "sb-ru:ingushetia@subject",
@@ -10630,62 +7795,6 @@
           ""
         ],
         [
-          3012,
-          "sb-ru:crimea@subject",
-          "Городской округ Симферополь",
-          "гСимферополь",
-          ""
-        ],
-        [
-          4054,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
-          ""
-        ],
-        [
-          7146,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          ""
-        ],
-        [
-          8513,
-          "sb-ru:stavropol@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          8514,
-          "sb-ru:stavropol@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          8515,
-          "sb-ru:stavropol@subject",
-          "",
-          "Промышленный",
-          ""
-        ],
-        [
-          12653,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          ""
-        ],
-        [
-          16674,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          ""
-        ],
-        [
           21059,
           "sb-ru:sevastopol@subject",
           "Балаклавский муниципальный округ",
@@ -10700,12 +7809,12 @@
         "localities": {
           "blank": 16,
           "dash": 2,
-          "reported": 6879
+          "reported": 6882
         },
         "municipalities": {
           "blank": 97,
           "dash": 1,
-          "reported": 55882
+          "reported": 55879
         },
         "regions": {
           "reported": 261
@@ -10714,184 +7823,19 @@
     },
     "rosstat/population-municipalities/BUL_MO_2024.xlsx": {
       "available_on": "2026-12-23",
-      "cell_findings": {
-        "municipalities": [
-          [
-            "Численность_по_МО",
-            4038,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7004,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7091,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            11585,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            12463,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16341,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17272,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17273,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17274,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17275,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17276,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17277,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17278,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17279,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17280,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18061,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18063,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18149,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18151,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18165,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ]
-        ]
-      },
-      "coverage": "partial",
+      "cell_findings": {},
+      "coverage": "complete",
       "family": "population",
-      "findings": [
-        "municipalities.unqualified_municipal_role"
-      ],
+      "findings": [],
       "hierarchy": {
         "controls": 79,
         "duplicates": 0,
         "input_rows": 20485,
-        "localities": 2300,
-        "municipalities": 18019,
+        "localities": 2301,
+        "municipalities": 18018,
         "nonempty_totals": 20407,
         "subject_rows": 87,
-        "unresolved": 22
+        "unresolved": 0
       },
       "hierarchy_findings": {},
       "hierarchy_totals": 20407,
@@ -10908,7 +7852,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/BUL_MO_2024.xlsx",
       "source_sha256": "25f020e9a4662d27a06ce7f87b9771004abd9c172a651da62c5be1090f70dcfe",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5492,
@@ -10919,12 +7863,12 @@
           "sha256": "350e3e3a4a397ffa246bebf8096f1031ae1514bd8a1793769d9b45ae93307bb3"
         },
         {
-          "bytes": 3061915,
+          "bytes": 3061564,
           "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-MUN.csv",
           "role": "municipalities",
-          "rows": 18019,
+          "rows": 18018,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "09a6903d587510276bb0e835386b33e42b5373659f9fc038cdc22c3b0901adc2"
+          "sha256": "03b0e4856ae677df6979c530c2cb846cb80413726330016562dd4d8a1b792564"
         },
         {
           "bytes": 5492,
@@ -10935,168 +7879,27 @@
           "sha256": "bdb4ce5bc41bdedc32ab6f948531c42d535427e62e062865148fb4cdfdf2a92e"
         },
         {
-          "bytes": 389715,
+          "bytes": 390163,
           "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-LOC.csv",
           "role": "localities",
-          "rows": 2300,
+          "rows": 2301,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "71214621435e28726d04e00a83413b0bf37c4a34fd9897477bdf24f56d162000"
+          "sha256": "d4fad1226eec67e42e934fa28500a07a9587e57bf9811829be9908a85e7e89dd"
         }
       ],
       "target": "rosstat.population_municipalities",
-      "unresolved_examples": [
-        [
-          4038,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
-          "9863741111"
-        ],
-        [
-          7004,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский район",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7091,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080000011"
-        ],
-        [
-          11585,
-          "sb-ru:irkutsk@subject",
-          "Шелеховский муниципальный район",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          12463,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16341,
-          "sb-ru:pskov@subject",
-          "Локнянский муниципальный округ",
-          "Невельский муниипальный округ",
-          "5852000000"
-        ],
-        [
-          17272,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013050011000"
-        ],
-        [
-          17273,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013100011000"
-        ],
-        [
-          17274,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013150011000"
-        ],
-        [
-          17275,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013200011000"
-        ],
-        [
-          17276,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013250011000"
-        ],
-        [
-          17277,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013300011000"
-        ],
-        [
-          17278,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013350011000"
-        ],
-        [
-          17279,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013400011000"
-        ],
-        [
-          17280,
-          "sb-ru:samara@subject",
-          "",
-          "Советский район",
-          "367013450011000"
-        ],
-        [
-          18061,
-          "sb-ru:sverdlovsk@subject",
-          "",
-          "Муниципальное образование город Екатеринбург",
-          "6570100000"
-        ],
-        [
-          18063,
-          "sb-ru:sverdlovsk@subject",
-          "",
-          "Муниципальное образование город Алапаевск",
-          "6572800000"
-        ],
-        [
-          18149,
-          "sb-ru:sverdlovsk@subject",
-          "Городской округ ЗАТО Уральский",
-          "Муниципальное образование Алапаевское",
-          "6577100000"
-        ],
-        [
-          18151,
-          "sb-ru:sverdlovsk@subject",
-          "Городской округ ЗАТО Уральский",
-          "Махнёвское муниципальное образование",
-          "6576900000"
-        ],
-        [
-          18165,
-          "sb-ru:sverdlovsk@subject",
-          "Гаринский городской округ",
-          "Ирбитское муниципальное образование",
-          "6571100000"
-        ]
-      ],
+      "unresolved_examples": [],
       "value_statuses": {
         "averages": {
           "reported": 261
         },
         "localities": {
           "blank": 6,
-          "reported": 6894
+          "reported": 6897
         },
         "municipalities": {
           "blank": 9,
-          "reported": 54048
+          "reported": 54045
         },
         "regions": {
           "reported": 261
@@ -11109,39 +7912,7 @@
         "municipalities": [
           [
             "Численность по МО",
-            2440,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            4088,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
             6200,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            7775,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            7865,
             [
               "unqualified_municipal_role"
             ],
@@ -11163,118 +7934,6 @@
                 "86850.644589000585"
               ]
             }
-          ],
-          [
-            "Численность по МО",
-            9930,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            13199,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            14178,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            16248,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            16256,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            16262,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            18923,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19867,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19868,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19869,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19870,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19871,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19872,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность по МО",
-            19873,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
@@ -11288,11 +7947,11 @@
         "controls": 84,
         "duplicates": 0,
         "input_rows": 23638,
-        "localities": 2296,
-        "municipalities": 21171,
+        "localities": 2300,
+        "municipalities": 21167,
         "nonempty_totals": 23558,
         "subject_rows": 87,
-        "unresolved": 25
+        "unresolved": 1
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -11304,7 +7963,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2020.xlsx",
       "source_sha256": "b71c309b9467e8204137839edb62d4a804f7bedd45063fe7bb40556626d1fec3",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5503,
@@ -11315,173 +7974,40 @@
           "sha256": "b2c432e501a8ce5e26163a6ba37e85237f284da30d7879e43c0c545c4d7f6e02"
         },
         {
-          "bytes": 3655292,
+          "bytes": 3654269,
           "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 21171,
+          "rows": 21167,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "4e23f6377099ab99a43435c0ba74abaf2f9d44ea5685b3a1bb6b214ed296f514"
+          "sha256": "b42b2bc8e25a7c55c0f5fd8fd77d123cb59e9b972cf32eac42eb701780211ffc"
         },
         {
-          "bytes": 413061,
+          "bytes": 413805,
           "path": "russia/authorities/rosstat/population-municipalities/2020-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2296,
+          "rows": 2300,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "3f30df461383619ee951266d31c202dc1b93a5e7d1309314eeb8ec380d8b584c"
+          "sha256": "84d52d1f50a753f754e310571066177032e152a09134e124a39463fcf5f87dce"
         }
       ],
       "target": "rosstat.population_operational",
       "unresolved_examples": [
-        [
-          2440,
-          "sb-ru:kalmykia@subject",
-          "Кетченеровский муниципальный район",
-          "Лаганский мунципальный район",
-          "8561500000"
-        ],
-        [
-          4088,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
         [
           6200,
           "sb-ru:chechnya@subject",
           "Шатойский муниципальный район",
           "Больше-Варандинское",
           "9662841600"
-        ],
-        [
-          7775,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7865,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9930,
-          "sb-ru:amur@subject",
-          "Белогорский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          13199,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          14178,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16248,
-          "sb-ru:nizhny-novgorod@subject",
-          "Варнавинский муниципальный район",
-          "пгтВарнавино",
-          "226151510511000"
-        ],
-        [
-          16256,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "пгтВача",
-          "226171510511000"
-        ],
-        [
-          16262,
-          "sb-ru:nizhny-novgorod@subject",
-          "Вачский муниципальный район",
-          "Ветлужский мунципальный район",
-          "2261800000"
-        ],
-        [
-          18923,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          19867,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          19868,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          19869,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          19870,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          19871,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          19872,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          19873,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
-        ],
-        [
-          19874,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013880011000"
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 26,
-          "reported": 6862
+          "reported": 6874
         },
         "municipalities": {
           "blank": 30,
-          "reported": 63481,
+          "reported": 63469,
           "unparsed": 2
         },
         "regions": {
@@ -11493,30 +8019,6 @@
       "available_on": "2026-12-23",
       "cell_findings": {
         "municipalities": [
-          [
-            "Численность_по_МО",
-            4063,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7730,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7819,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
           [
             "Численность_по_МО",
             9258,
@@ -11533,144 +8035,23 @@
                 "87646.644589000585"
               ]
             }
-          ],
-          [
-            "Численность_по_МО",
-            12799,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            13758,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18338,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19282,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19283,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19284,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19285,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19286,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19287,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19288,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19289,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19290,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            21118,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            21138,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            22897,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
           ]
         ]
       },
       "coverage": "partial",
       "family": "population",
       "findings": [
-        "municipalities.non_integral_person",
-        "municipalities.unqualified_municipal_role"
+        "municipalities.non_integral_person"
       ],
       "hierarchy": {
         "controls": 86,
         "duplicates": 0,
         "input_rows": 22987,
-        "localities": 2303,
-        "municipalities": 20511,
+        "localities": 2304,
+        "municipalities": 20510,
         "nonempty_totals": 22904,
         "subject_rows": 87,
-        "unresolved": 18
+        "unresolved": 0
       },
       "hierarchy_findings": {
         "non_integral_person": 1
@@ -11695,7 +8076,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2021.xlsx",
       "source_sha256": "58fea3b14350de7e2f4f8836ac04e14983a9103eea63fa668d20b96490ac1171",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5501,
@@ -11706,160 +8087,33 @@
           "sha256": "e7310756c639c842ca22fcdb8f55a17467ca5daa1d748d37c8a17f6fe52af4db"
         },
         {
-          "bytes": 3533994,
+          "bytes": 3533810,
           "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 20511,
+          "rows": 20510,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "c123935e35e0136d733f417d0a815438dc956ec9eb9d233886c2e40ac2218fba"
+          "sha256": "b36cf332e004f3c59a038e1bd4a570e2e5338d629dd1ef6417bdf19c45297a1e"
         },
         {
-          "bytes": 409272,
+          "bytes": 409455,
           "path": "russia/authorities/rosstat/population-municipalities/2021-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2303,
+          "rows": 2304,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "6b7d6f45c1f1efb48e7f7d8d5903c0e42cc1b7fcc7c2d2eb74fef67695244485"
+          "sha256": "b29169a7e2546d8f54e3fc4a82deaae98b4f3f170179385ff50e67ee71947a08"
         }
       ],
       "target": "rosstat.population_operational",
-      "unresolved_examples": [
-        [
-          4063,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
-        [
-          7730,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район \"Шилкинский район\"",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7819,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          12799,
-          "sb-ru:irkutsk@subject",
-          "Муниципальный район - Шелеховский муниципальное образование",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          13758,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          18338,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          19282,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          19283,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          19284,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          19285,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          19286,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
-        ],
-        [
-          19287,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013850011000"
-        ],
-        [
-          19288,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013860011000"
-        ],
-        [
-          19289,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013880011000"
-        ],
-        [
-          19290,
-          "sb-ru:samara@subject",
-          "",
-          "Советский район",
-          "367013920011000"
-        ],
-        [
-          21118,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Верхнекетский",
-          "Межселённые территории Верхнекетского муниципального района",
-          "6961670021"
-        ],
-        [
-          21138,
-          "sb-ru:tomsk@subject",
-          "Муниципальный район Каргасокский",
-          "Межселённые территории Каргасокского муниципального района",
-          "6962470021"
-        ],
-        [
-          22897,
-          "sb-ru:sevastopol@subject",
-          "Балаклавский муниципальный округ",
-          "Балаклава",
-          "673620000011000"
-        ]
-      ],
+      "unresolved_examples": [],
       "value_statuses": {
         "localities": {
-          "blank": 13,
-          "reported": 6896
+          "blank": 14,
+          "reported": 6898
         },
         "municipalities": {
-          "blank": 21,
+          "blank": 20,
           "missing": 1,
-          "reported": 61509,
+          "reported": 61507,
           "unparsed": 2
         },
         "regions": {
@@ -11913,14 +8167,6 @@
           ],
           [
             "Численность_по_МО",
-            4063,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
             4274,
             [
               "unqualified_municipal_role"
@@ -11953,81 +8199,9 @@
           ],
           [
             "Численность_по_МО",
-            7398,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7487,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            9278,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            12410,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            13304,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17736,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
             18067,
             [
               "component_mismatch"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18680,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18681,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18682,
-            [
-              "unqualified_municipal_role"
             ],
             {}
           ]
@@ -12043,11 +8217,11 @@
         "controls": 81,
         "duplicates": 0,
         "input_rows": 22325,
-        "localities": 2300,
-        "municipalities": 19857,
+        "localities": 2301,
+        "municipalities": 19856,
         "nonempty_totals": 22242,
         "subject_rows": 87,
-        "unresolved": 25
+        "unresolved": 8
       },
       "hierarchy_findings": {
         "component_mismatch": 2
@@ -12059,7 +8233,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2022.xlsx",
       "source_sha256": "afbeffcd8b5822a9f415ed237dd73dbd134e329eb9e5684127f495a844f7c608",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5499,
@@ -12070,20 +8244,20 @@
           "sha256": "1a1a22321148769abc7d6f1999ed40f196ae07ac1ff3dad473cd42a210c897bc"
         },
         {
-          "bytes": 3399652,
+          "bytes": 3399222,
           "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 19857,
+          "rows": 19856,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "259b9b24a9ea10c7a2e15657b06ed3594bbdb23d03fec370629b65814f108031"
+          "sha256": "a237d3f3fcfab545d2291a645fd663067052c2ecf567c260f8182abf8a3495ca"
         },
         {
-          "bytes": 404037,
+          "bytes": 404221,
           "path": "russia/authorities/rosstat/population-municipalities/2022-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2300,
+          "rows": 2301,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "e819b36e91c45d42b6456105a0a90a735f99f352bfa2638b15f20dc5b31671f7"
+          "sha256": "0b3900274393ce7e819e0e60506cbcc8f84d46ebfd23473abcbb4228bef2b716"
         }
       ],
       "target": "rosstat.population_operational",
@@ -12117,13 +8291,6 @@
           "267063780011000"
         ],
         [
-          4063,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
-          "9863741111"
-        ],
-        [
           4274,
           "sb-ru:north-ossetia@subject",
           "Городской округ город Владикавказ",
@@ -12150,93 +8317,16 @@
           "Городской округ город Владикавказ",
           "Северо-Западный район",
           "907013740011000"
-        ],
-        [
-          7398,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский район",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7487,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080011000"
-        ],
-        [
-          9278,
-          "sb-ru:amur@subject",
-          "Архаринский муниципальный район",
-          "Благовещенский район",
-          "1061100000"
-        ],
-        [
-          12410,
-          "sb-ru:irkutsk@subject",
-          "Шелеховский муниципальный район",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          13304,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          17736,
-          "sb-ru:pskov@subject",
-          "Муниципальный район Локнянский",
-          "Муниипальный район Невельский",
-          "5862000000"
-        ],
-        [
-          18680,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013640011000"
-        ],
-        [
-          18681,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013680011000"
-        ],
-        [
-          18682,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013730011000"
-        ],
-        [
-          18683,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013780011000"
-        ],
-        [
-          18684,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013830011000"
         ]
       ],
       "value_statuses": {
         "localities": {
           "blank": 10,
-          "reported": 6890
+          "reported": 6893
         },
         "municipalities": {
           "blank": 42,
-          "reported": 59529
+          "reported": 59526
         },
         "regions": {
           "blank": 1,
@@ -12258,62 +8348,6 @@
           ]
         ],
         "municipalities": [
-          [
-            "Численность_по_МО",
-            182,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            183,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            184,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            185,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            186,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            187,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            188,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
           [
             "Численность_по_МО",
             2214,
@@ -12341,22 +8375,6 @@
           [
             "Численность_по_МО",
             2217,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            3013,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            4055,
             [
               "unqualified_municipal_role"
             ],
@@ -12404,15 +8422,7 @@
           ],
           [
             "Численность_по_МО",
-            7146,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            8513,
+            21059,
             [
               "unqualified_municipal_role"
             ],
@@ -12431,11 +8441,11 @@
         "controls": 78,
         "duplicates": 23,
         "input_rows": 21149,
-        "localities": 2299,
-        "municipalities": 18661,
+        "localities": 2300,
+        "municipalities": 18660,
         "nonempty_totals": 21069,
         "subject_rows": 88,
-        "unresolved": 24
+        "unresolved": 9
       },
       "hierarchy_findings": {
         "component_mismatch": 2
@@ -12447,7 +8457,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2023.xlsx",
       "source_sha256": "6473906f2ea7059a2a2341b6542fb45be8421996a79c42dbf87ca7acbc48f7f1",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5491,
@@ -12458,73 +8468,24 @@
           "sha256": "d6dcb6543c42965e143fe242154afa169f9cd0927c2e1ee1fa94c5745cd2a822"
         },
         {
-          "bytes": 3188314,
+          "bytes": 3188312,
           "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 18661,
+          "rows": 18660,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "53a6e9d64da43db3e477d408f866e9312acadc4531bb7087f170b780ef3cbf02"
+          "sha256": "d80a65f783df791d233d9d1e81a9442d00f6e57392d51def2c557e7e00c361d0"
         },
         {
-          "bytes": 396214,
+          "bytes": 396399,
           "path": "russia/authorities/rosstat/population-municipalities/2023-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2299,
+          "rows": 2300,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "8d7acaff8f0c745b53cdbbe34c5a4f3f81ed4368d75c217951543f6295a0a6a3"
+          "sha256": "5fcac5c1cfd737ff768a710181afe053aae8e8830e880e09dadf1099f6fc8fef"
         }
       ],
       "target": "rosstat.population_operational",
       "unresolved_examples": [
-        [
-          182,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Демский",
-          ""
-        ],
-        [
-          183,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Калининский",
-          ""
-        ],
-        [
-          184,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Кировский",
-          ""
-        ],
-        [
-          185,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          186,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Октябрьский",
-          ""
-        ],
-        [
-          187,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Орджоникидзевский",
-          ""
-        ],
-        [
-          188,
-          "sb-ru:bashkortostan@subject",
-          "",
-          "Советский",
-          ""
-        ],
         [
           2214,
           "sb-ru:ingushetia@subject",
@@ -12551,20 +8512,6 @@
           "sb-ru:ingushetia@subject",
           "Городской округ - город Назрань",
           "Центральный административный округ",
-          ""
-        ],
-        [
-          3013,
-          "sb-ru:crimea@subject",
-          "Городской округ Симферополь",
-          "гСимферополь",
-          ""
-        ],
-        [
-          4055,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
           ""
         ],
         [
@@ -12596,24 +8543,10 @@
           ""
         ],
         [
-          7146,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          ""
-        ],
-        [
-          8513,
-          "sb-ru:stavropol@subject",
-          "",
-          "Ленинский",
-          ""
-        ],
-        [
-          8514,
-          "sb-ru:stavropol@subject",
-          "",
-          "Октябрьский",
+          21059,
+          "sb-ru:sevastopol@subject",
+          "Балаклавский муниципальный округ",
+          "Балаклава",
           ""
         ]
       ],
@@ -12621,12 +8554,12 @@
         "localities": {
           "blank": 17,
           "dash": 149,
-          "reported": 6731
+          "reported": 6734
         },
         "municipalities": {
           "blank": 116,
           "dash": 1,
-          "reported": 55866
+          "reported": 55863
         },
         "regions": {
           "blank": 1,
@@ -12636,184 +8569,19 @@
     },
     "rosstat/population-municipalities/Chisl_MO_01-01-2024.xlsx": {
       "available_on": "2026-12-23",
-      "cell_findings": {
-        "municipalities": [
-          [
-            "Численность_по_МО",
-            4039,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7005,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            7092,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            11586,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            12464,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16342,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17273,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17274,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17275,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17276,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17277,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17278,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17279,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17280,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17281,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18062,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18064,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18150,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18152,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            18166,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ]
-        ]
-      },
-      "coverage": "partial",
+      "cell_findings": {},
+      "coverage": "complete",
       "family": "population",
-      "findings": [
-        "municipalities.unqualified_municipal_role"
-      ],
+      "findings": [],
       "hierarchy": {
         "controls": 79,
         "duplicates": 0,
         "input_rows": 20485,
-        "localities": 2300,
-        "municipalities": 18019,
+        "localities": 2301,
+        "municipalities": 18018,
         "nonempty_totals": 20407,
         "subject_rows": 87,
-        "unresolved": 22
+        "unresolved": 0
       },
       "hierarchy_findings": {},
       "hierarchy_totals": 20407,
@@ -12823,7 +8591,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2024.xlsx",
       "source_sha256": "6af1b4c3687ec4fc855977e244c0f68e0ec5eb3bed8c24a826364937375442f2",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5492,
@@ -12834,173 +8602,32 @@
           "sha256": "965ddb854a69e47cfd9c9bf194c4e57704d7485a6948b41325780a4905b51ecd"
         },
         {
-          "bytes": 3061915,
+          "bytes": 3061564,
           "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 18019,
+          "rows": 18018,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "09a6903d587510276bb0e835386b33e42b5373659f9fc038cdc22c3b0901adc2"
+          "sha256": "03b0e4856ae677df6979c530c2cb846cb80413726330016562dd4d8a1b792564"
         },
         {
-          "bytes": 389715,
+          "bytes": 390163,
           "path": "russia/authorities/rosstat/population-municipalities/2024-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2300,
+          "rows": 2301,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "71214621435e28726d04e00a83413b0bf37c4a34fd9897477bdf24f56d162000"
+          "sha256": "d4fad1226eec67e42e934fa28500a07a9587e57bf9811829be9908a85e7e89dd"
         }
       ],
       "target": "rosstat.population_operational",
-      "unresolved_examples": [
-        [
-          4039,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение Олеринский Суктул",
-          "9863741111"
-        ],
-        [
-          7005,
-          "sb-ru:zabaykalsky@subject",
-          "Муниципальный район Шилкинский район",
-          "Агинский Бурятский округ - территория с особым статусом",
-          "7680000000"
-        ],
-        [
-          7092,
-          "sb-ru:kamchatka@subject",
-          "Усть-Камчатский муниципальный район",
-          "Муниципальные образования территории с особым статусом - Корякский округ",
-          "3080000011"
-        ],
-        [
-          11586,
-          "sb-ru:irkutsk@subject",
-          "Шелеховский муниципальный район",
-          "Территория с особым статусом - Усть-Ордынский Бурятский округ",
-          "2580000000"
-        ],
-        [
-          12464,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          16342,
-          "sb-ru:pskov@subject",
-          "Локнянский муниципальный округ",
-          "Невельский муниипальный округ",
-          "5852000000"
-        ],
-        [
-          17273,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013050011000"
-        ],
-        [
-          17274,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013100011000"
-        ],
-        [
-          17275,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013150011000"
-        ],
-        [
-          17276,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013200011000"
-        ],
-        [
-          17277,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013250011000"
-        ],
-        [
-          17278,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013300011000"
-        ],
-        [
-          17279,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013350011000"
-        ],
-        [
-          17280,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013400011000"
-        ],
-        [
-          17281,
-          "sb-ru:samara@subject",
-          "",
-          "Советский район",
-          "367013450011000"
-        ],
-        [
-          18062,
-          "sb-ru:sverdlovsk@subject",
-          "",
-          "Муниципальное образование город Екатеринбург",
-          "6570100000"
-        ],
-        [
-          18064,
-          "sb-ru:sverdlovsk@subject",
-          "",
-          "Муниципальное образование город Алапаевск",
-          "6572800000"
-        ],
-        [
-          18150,
-          "sb-ru:sverdlovsk@subject",
-          "Городской округ ЗАТО Уральский",
-          "Муниципальное образование Алапаевское",
-          "6577100000"
-        ],
-        [
-          18152,
-          "sb-ru:sverdlovsk@subject",
-          "Городской округ ЗАТО Уральский",
-          "Махнёвское муниципальное образование",
-          "6576900000"
-        ],
-        [
-          18166,
-          "sb-ru:sverdlovsk@subject",
-          "Гаринский городской округ",
-          "Ирбитское муниципальное образование",
-          "6571100000"
-        ]
-      ],
+      "unresolved_examples": [],
       "value_statuses": {
         "localities": {
           "blank": 6,
-          "reported": 6894
+          "reported": 6897
         },
         "municipalities": {
           "blank": 9,
-          "reported": 54048
+          "reported": 54045
         },
         "regions": {
           "reported": 261
@@ -13009,136 +8636,19 @@
     },
     "rosstat/population-municipalities/Chisl_MO_01-01-2025.xlsx": {
       "available_on": "2026-12-23",
-      "cell_findings": {
-        "municipalities": [
-          [
-            "Численность_по_МО",
-            4021,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            12217,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            15928,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16779,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16780,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16781,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16782,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16783,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16784,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16785,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16786,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            16787,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            17562,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ],
-          [
-            "Численность_по_МО",
-            19709,
-            [
-              "unqualified_municipal_role"
-            ],
-            {}
-          ]
-        ]
-      },
-      "coverage": "partial",
+      "cell_findings": {},
+      "coverage": "complete",
       "family": "population",
-      "findings": [
-        "municipalities.unqualified_municipal_role"
-      ],
+      "findings": [],
       "hierarchy": {
         "controls": 78,
         "duplicates": 0,
         "input_rows": 19794,
-        "localities": 2306,
-        "municipalities": 17323,
+        "localities": 2307,
+        "municipalities": 17322,
         "nonempty_totals": 19716,
         "subject_rows": 87,
-        "unresolved": 14
+        "unresolved": 0
       },
       "hierarchy_findings": {},
       "hierarchy_totals": 19716,
@@ -13148,7 +8658,7 @@
       "regional_differences": [],
       "source": "rosstat/population-municipalities/Chisl_MO_01-01-2025.xlsx",
       "source_sha256": "96ec196a9d03c94762f7ded05fd5126217073c4a7029a4b2a3c23038cbf3258d",
-      "stratbox": "5f68412ed0bf639651d07233831817d7733ea09b",
+      "stratbox": "48fc6e8be26b7b0188c223ace48f972fd2af81c0",
       "tables": [
         {
           "bytes": 5492,
@@ -13159,133 +8669,34 @@
           "sha256": "9eba5e57db986ec4df4eebb8e7974345f9f5059947f5fd8b6fb1eb1b43d247df"
         },
         {
-          "bytes": 2945060,
+          "bytes": 2945136,
           "path": "russia/authorities/rosstat/population-municipalities/2025-01-01_POPULATION-MUN-OP.csv",
           "role": "municipalities",
-          "rows": 17323,
+          "rows": 17322,
           "schema": "rosstat.population.municipalities.compact",
-          "sha256": "d8929e8ed00bc8cb07736e195982f43969905ebc82c0171b65e8bd206f6423f5"
+          "sha256": "28a31fa45dfacf2726f3244f77a023c872d7b383f189f73a8d629265a14ec523"
         },
         {
-          "bytes": 386423,
+          "bytes": 386700,
           "path": "russia/authorities/rosstat/population-municipalities/2025-01-01_POPULATION-LOC-OP.csv",
           "role": "localities",
-          "rows": 2306,
+          "rows": 2307,
           "schema": "rosstat.population.localities.compact",
-          "sha256": "b863d5a1b07640cd01eb9505f5c2f66cd60615adad3863fb74e2c5abf2c268dc"
+          "sha256": "0e648a7fe2fc2a92086388471473963eb97a51a9f283908f8f6eb975854c079d"
         }
       ],
       "target": "rosstat.population_operational",
-      "unresolved_examples": [
-        [
-          4021,
-          "sb-ru:sakha@subject",
-          "Нижнеколымский муниципальный район",
-          "Сельское национальное юкагирское поселение \"Олеринский Суктул\"",
-          "9863741111"
-        ],
-        [
-          12217,
-          "sb-ru:kirov@subject",
-          "Уржумский муниципальный район",
-          "Большеройское селькое поселение",
-          "3364141600"
-        ],
-        [
-          15928,
-          "sb-ru:pskov@subject",
-          "Локнянский муниципальный округ",
-          "Невельский муниипальный округ",
-          "5852000000"
-        ],
-        [
-          16779,
-          "sb-ru:samara@subject",
-          "",
-          "Железнодорожный район",
-          "367013050011000"
-        ],
-        [
-          16780,
-          "sb-ru:samara@subject",
-          "",
-          "Кировский район",
-          "367013100011000"
-        ],
-        [
-          16781,
-          "sb-ru:samara@subject",
-          "",
-          "Красноглинский район",
-          "367013150011000"
-        ],
-        [
-          16782,
-          "sb-ru:samara@subject",
-          "",
-          "Куйбышевский район",
-          "367013200011000"
-        ],
-        [
-          16783,
-          "sb-ru:samara@subject",
-          "",
-          "Ленинский район",
-          "367013250011000"
-        ],
-        [
-          16784,
-          "sb-ru:samara@subject",
-          "",
-          "Октябрьский район",
-          "367013300011000"
-        ],
-        [
-          16785,
-          "sb-ru:samara@subject",
-          "",
-          "Промышленный район",
-          "367013350011000"
-        ],
-        [
-          16786,
-          "sb-ru:samara@subject",
-          "",
-          "Самарский район",
-          "367013400011000"
-        ],
-        [
-          16787,
-          "sb-ru:samara@subject",
-          "",
-          "Советский район",
-          "367013450011000"
-        ],
-        [
-          17562,
-          "sb-ru:sverdlovsk@subject",
-          "",
-          "Муниципальное образование город Екатеринбург",
-          "6570100000"
-        ],
-        [
-          19709,
-          "sb-ru:sevastopol@subject",
-          "Балаклавский муниципальный округ",
-          "нп Балаклава",
-          "673020000511000"
-        ]
-      ],
+      "unresolved_examples": [],
       "value_statuses": {
         "localities": {
           "blank": 14,
           "dash": 55,
-          "reported": 6849
+          "reported": 6852
         },
         "municipalities": {
           "blank": 13,
           "dash": 436,
-          "reported": 51520
+          "reported": 51517
         },
         "regions": {
           "reported": 261
