@@ -25,14 +25,16 @@ if __package__:
 else:
     from corpus_paths import require_layout
 
-STRATBOX_REVISION = '5f68412ed0bf639651d07233831817d7733ea09b'
-# Preserve the original parser revisions for unchanged routes. Reprocess all
-# Rosstat publications after the changes to the common numerical token rules.
+STRATBOX_REVISION = '48fc6e8be26b7b0188c223ace48f972fd2af81c0'
+# Preserve the original parser revisions for reviewed, unchanged routes.
+# This revision changes only population hierarchy rules relative to its parent.
 COMPATIBLE = {
-    ('16df4648d0ee54a7a963d034e625823fcd204702', '5f68412ed0bf639651d07233831817d7733ea09b'):
+    ('16df4648d0ee54a7a963d034e625823fcd204702', '48fc6e8be26b7b0188c223ace48f972fd2af81c0'):
         frozenset({'bank', 'debt', 'issuance', 'escrow'}),
-    ('1899420d27ffd52463a10ffb45c23b8e82f13c42', '5f68412ed0bf639651d07233831817d7733ea09b'):
+    ('1899420d27ffd52463a10ffb45c23b8e82f13c42', '48fc6e8be26b7b0188c223ace48f972fd2af81c0'):
         frozenset({'budget'}),
+    ('5f68412ed0bf639651d07233831817d7733ea09b', '48fc6e8be26b7b0188c223ace48f972fd2af81c0'):
+        frozenset({'regions', 'national'}),
 }
 ROOT = Path(__file__).resolve().parents[1]
 BASE = Path('russia/authorities')
