@@ -25,8 +25,8 @@ jobs:
       github.repository == 'ForestTiger-GH/tabularium' &&
       github.ref == 'refs/heads/main' &&
       github.event.repository.private == false &&
-      github.event.before == 'ef7bcd0588c504c71a694282f0cb1b99a07d8e89' &&
-      github.event.head_commit.message == 'Manually publish remaining records from the retained original files'
+      github.event.before == '4fc28c8c2bf4fe0651fc39abff05c9c98509e765' &&
+      github.event.head_commit.message == 'Manually reconcile all available economic releases after Rosstat layout corrections'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     outputs:
