@@ -2,6 +2,34 @@
 
 Machine-readable corpus of primary public financial, corporate, statistical, and institutional publications, plus documented bridges to canonical high-volume primary datasets.
 
+## Manual economic originals
+
+[Collect economic originals](.github/workflows/collect-economic-originals.yml) runs only on an explicit
+dispatch from public main. Choose a closed observation month range and a family. The default `all`
+covers the required Bank of Russia workbooks, corporate activity reports, project finance, Rosstat
+short-term indicators, regional archives and population publications. The optional `budget` family
+selects nine Ministry of Finance workbooks separately. FNS and service-network captures retain
+their independent direct-to-records routes.
+
+| Mode | Result |
+| --- | --- |
+| `preview` | Check the local inventory and relevant publication listings. Fixed URLs are candidates until downloaded. |
+| `collect` | Retrieve current workbooks and missing dated issues. Keep unchanged bytes and report unavailable issues. |
+| `refresh` | Also recheck retained dated issues for publisher revisions. A format change requires separate review. |
+
+The default range starts in December 2019. The issue calendar includes the months required for
+the opening annual flow and the actual exceptional escrow dates. The end defaults to the last
+closed month in Moscow. Split large requests by family or dates when the 768 MiB batch limit is reached.
+An unavailable issue stays visible in the run summary. A selection with no usable issues fails.
+If another publication moves main, repeat the dispatch on the current revision.
+
+The [collector](scripts/collect_economic_originals.py) loads pinned Stratbox sources outside the checkout.
+Its acquisition job has read access. An independent publishing job validates the manifest digest, base
+commit, byte identities, formats and destinations. Only the exact changed originals and minimal route
+notes are staged. Current workbooks share a publisher directory. Dated publications have one series
+directory. Runtime state and the transfer manifest stay outside the corpus. This workflow does not
+run the records or wiki stages.
+
 ## Where to start
 
 Choose a source and the [form of evidence](data/) you need.

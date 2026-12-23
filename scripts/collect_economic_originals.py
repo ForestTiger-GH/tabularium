@@ -22,11 +22,11 @@ else:
     from corpus_paths import ORIGINALS, require_layout
 
 ROOT = Path(__file__).resolve().parents[1]
-STRATBOX_REVISION = 'a6d4fd0128e63f520812669e0a0b9893c4217e92'
+STRATBOX_REVISION = 'aab50f6bc9eedaf1943b5034b062a71dc003376a'
 FAMILIES = ('bank', 'industries', 'escrow', 'population', 'national', 'regions', 'budget')
 BASE = 'russia/authorities/'
 FOLDERS = {
-    'cbr': (r'[A-Za-z0-9][A-Za-z0-9_. ()-]*\.xlsx', 'Bank of Russia rolling statistics and dated series'),
+    'cbr': (r'[0-9]{2}_[0-9]{2}_[A-Za-z0-9_-]+\.xlsx', 'Bank of Russia rolling statistics and dated series'),
     'cbr/debt-0105a': (r'01_05_A_Debt_corp_\d{8}\.xlsx', 'Corporate debt by economic activity'),
     'cbr/issuance-0104a': (r'01_04_A_New_loans_corp_\d{8}\.xlsx', 'Corporate lending by economic activity'),
     'cbr/project-finance': (r'\d{8}\.(?:xlsx|html)', 'Project finance and escrow by reporting date'),
@@ -70,6 +70,8 @@ def destination(root, name):
         raise ValueError('Redirected path.')
     root_dir = root / ORIGINALS
     for part in key.parts:
+        if (root_dir / part).is_symlink():
+            raise ValueError('Redirected name in the approved route.')
         if root_dir.is_dir() and any(p.name.casefold() == part.casefold() and p.name != part
                                       for p in root_dir.iterdir()):
             raise ValueError('Case collision.')
