@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+from collections import Counter
 from datetime import datetime
 from hashlib import sha256
 from io import StringIO
@@ -48,8 +49,16 @@ def identify(family, path):
 
 def _population(box, item, material, folder):
     target, year = item['target'], item['issue']
-    result = invoke(box, 'operation.records.extract_group', {'material': material}, target,
-                    format=Path(item['source']).suffix[1:], issue_id=year)
+    from stratbox.core.formats.archives.members import RarArchiveReader
+    from stratbox.domains.rosstat.methods.population.extract import encode
+    from stratbox.domains.rosstat.series.population import RULES, OPERATIONAL_RULES
+
+    rules = RULES if target == editions.BULLETIN else OPERATIONAL_RULES
+    fmt = Path(item['source']).suffix[1:]
+    context = SimpleNamespace(parameters=dict(format=fmt, issue_id=year), budget=None,
+                              checkpoint=lambda: None,
+                              provider=lambda name: {'archive_reader': RarArchiveReader()}[name])
+    result = encode({'material': material}, rules, context)
     meta, tables = result['metadata'], result['tables']
     if (meta['coverage'] != 'complete' or meta['source_sha256'] != item['source_sha256']
             or meta['layout_id'] != f'{editions.CHANNELS[target]}-{year}'
@@ -59,6 +68,20 @@ def _population(box, item, material, folder):
     item['findings'] = list(meta['findings'])
     item['hierarchy_totals'] = meta['hierarchy']['counts']['nonempty_totals']
     item['national_deltas'] = dict(meta.get('national_deltas', {}))
+    from build_rosstat_population_records import REVIEWED
+    known = REVIEWED.get(Path(item['source']).name)
+    if known and known[0] == item['source_sha256'] and known[1] != item['hierarchy_totals']:
+        raise ValueError(f'Population input control failed: {item["hierarchy_totals"]} versus {known[1]}')
+    item['coverage'] = result['assessment'].status
+    item['value_statuses'] = {role: dict(meta['tables'][population.MEMBERS[role]]['status_counts'])
+                              for role in tables}
+    item['hierarchy'] = meta['hierarchy']['counts']
+    item['hierarchy_findings'] = dict(meta['hierarchy'].get('findings', {}))
+    item['qualified_homonyms'] = list(meta['hierarchy'].get('qualified_homonyms', ()))
+    item['regional_differences'] = list(meta.get('regional_differences', ()))
+    if (item['hierarchy']['municipalities'] != meta['tables'][population.MEMBERS['municipalities']]['row_count']
+            or item['hierarchy']['localities'] != meta['tables'].get(population.MEMBERS['localities'], {}).get('row_count', 0)):
+        raise ValueError('Unreconciled municipal hierarchy')
     for role, data in tables.items():
         desc = meta['tables'][population.MEMBERS[role]]
         count = sum(1 for _ in population.rows(data, role, target, year,
@@ -73,9 +96,26 @@ def _population(box, item, material, folder):
         yield name, role, population.SCHEMAS[role], count
 
 
+def _national(material, issue):
+    """Keep decoded cells local to a single extraction, outside subsequent plan inputs."""
+    from stratbox.domains.rosstat.methods.tables.extraction import decode_kep2, extract
+    from stratbox.domains.rosstat.methods.interpretation.tables import interpret
+    from stratbox.domains.rosstat.methods.validation.observations import validate
+    from stratbox.domains.rosstat.series.kep2 import RULES
+
+    context = SimpleNamespace(parameters=dict(issue_id=issue, workbook_read_profile='exact_source',
+                              workbook_sheet_scope='method'), budget=None, checkpoint=lambda: None)
+    physical = decode_kep2({'material': material}, RULES, context)
+    tables = extract(physical, RULES, context)
+    interpreted = interpret(tables, RULES, context)
+    return validate(interpreted, RULES, context)['dataset']
+
+
 def _observations(box, item, path, material):
     family, target, issue = item['family'], item['target'], item['issue']
-    if family in ('escrow', 'regions'):
+    if family == 'national':
+        dataset, prefix = _national(material, issue), ''
+    elif family in ('escrow', 'regions'):
         from stratbox.actions.products.regional_mart.periods.inputs.economy_materials import _decode
         source = SimpleNamespace(target=target, issue=issue, name=path.name, data=lambda: material.data)
         dataset, prefix = _decode(source, SimpleNamespace(checkpoint=lambda: None, warn=print))
@@ -85,15 +125,16 @@ def _observations(box, item, path, material):
         if family in ('debt', 'issuance'):
             selection['as_of'] = issue
         data = {'material': material, 'issue': selection}
-        if family == 'national':
-            physical = invoke(box, 'command.workbook.decode', {'material': material}, target,
-                              workbook_read_profile='exact_source', workbook_sheet_scope='method')['physical']
-            data = {'physical': physical, 'issue': selection}
         dataset = invoke(box, 'operation.series.extract_any', data, target, format='xlsx')['dataset']
     if dataset.source_id != target or (issue != 'rolling' and dataset.issue_id != issue):
         raise ValueError('Wrong source or reporting date')
     item['coverage'] = dataset.assessment.status
     item['findings'] = [str(x) for x in dataset.assessment.findings]
+    if family == 'national':
+        item['value_statuses'] = dict(Counter(row['value_status'] for row in dataset.rows))
+        item['indicators'] = sorted({row['indicator_id'] for row in dataset.rows})
+        if not item['value_statuses'].get('reported'):
+            raise ValueError('No reported national observations')
     if family == 'budget':
         return dataset, None
     rows = record_rows(dataset)
@@ -110,6 +151,8 @@ def convert(box, item, path, folder):
     meta = dict(filename=path.name, issue_id='' if issue == 'rolling' else issue)
     if family == 'population':
         meta['asset_id'] = editions.ASSETS[target]
+    elif family == 'national':
+        meta['asset_id'] = 'main_workbook'
     material = Material(data, source_id=target, metadata=meta)
     if family == 'population':
         yield from _population(box, item, material, folder)

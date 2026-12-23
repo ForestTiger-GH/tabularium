@@ -47,9 +47,10 @@ jobs:
           persist-credentials: false
       - name: Discover actual files in the original collections
         id: list
-        run: python3 -B scripts/build_economic_records.py --family "$FAMILY"
+        run: python3 -B scripts/build_economic_records.py --family "$FAMILY" --mode "$MODE"
 
   extract:
+    name: extract (${{ matrix.worker }})
     needs: discover
     if: needs.discover.outputs.jobs != '[]'
     runs-on: ubuntu-24.04
@@ -58,12 +59,23 @@ jobs:
       fail-fast: false
       max-parallel: 12
       matrix:
-        worker: ${{ fromJSON(needs.discover.outputs.jobs) }}
+        include: ${{ fromJSON(needs.discover.outputs.jobs) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitignore
+            /.gitattributes
+            /scripts/
+            /data/README.md
+            /data/*/README.md
+            /data/_registry/economic-records.json
+            /data/originals/russia/authorities/${{ matrix.folder }}/*.*
+            /data/records/russia/authorities/${{ matrix.folder }}/*.csv
+            /data/records/russia/authorities/minfin/*/*.csv
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12'
@@ -122,7 +134,7 @@ jobs:
             name="$(basename "$path")"
             mv "$path" "$root/${name#records-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-}"
           done
-          python3 -B scripts/build_economic_records.py --family "$FAMILY" --publish \
+          python3 -B scripts/build_economic_records.py --family "$FAMILY" --mode "$MODE" --publish \
             --directory "$root" --paths-file "$RUNNER_TEMP/records-paths"
       - name: Commit only verified CSV releases and their index
         if: steps.check.outputs.changed != '0'

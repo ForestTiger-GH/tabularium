@@ -32,6 +32,28 @@ notes are staged. Current workbooks share a publisher directory. Dated publicati
 directory. Runtime state and the transfer manifest stay outside the corpus. This workflow does not
 run the records or wiki stages.
 
+## Manual economic records
+
+[Build economic records](.github/workflows/build-economic-records.yml) is the independent second stage.
+Choose a family or use all available collections. The [builder](scripts/build_economic_records.py)
+enumerates local originals. Gaps in an issue calendar do not generate requests or placeholder rows.
+It does not run acquisition, update direct FNS or office captures, or publish workbooks.
+
+| Mode | Work performed |
+|---|---|
+| `update` | Reuse an indexed release when its source and all CSV digests match and its Stratbox revision is current or reviewed for this family. Process new and revised releases. |
+| `rebuild` | Run the selected parsers again from the local originals. Retain identical files unchanged. |
+
+Read the [source-to-table index](data/_registry/economic-records.json) with the
+[public-authority collections](data/records/russia/authorities/). Source paths are relative to
+`data/originals/russia/authorities/`, record paths to `data/records/`. The availability date is the
+first local records build date for these source bytes in Moscow. It does not assert a publisher release date.
+An unchanged digest preserves that date. Check both file digests before reusing a release.
+
+The extraction workers have read-only checkout access. A separate job verifies the files again against
+the same revision and publishes the named paths together. Inspect rejected inputs in the workflow summary.
+A rejected release does not replace an earlier accepted group. Missing originals never trigger deletion.
+
 ## Where to start
 
 Choose a source and the [form of evidence](data/) you need.

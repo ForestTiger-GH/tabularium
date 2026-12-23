@@ -25,7 +25,13 @@ if __package__:
 else:
     from corpus_paths import require_layout
 
-STRATBOX_REVISION = '16df4648d0ee54a7a963d034e625823fcd204702'
+STRATBOX_REVISION = '1899420d27ffd52463a10ffb45c23b8e82f13c42'
+# Only the population and budget methods and national workbook binding changed.
+# Preserve provenance for the five unchanged routes. Further upgrades require review.
+COMPATIBLE = {
+    ('16df4648d0ee54a7a963d034e625823fcd204702', '1899420d27ffd52463a10ffb45c23b8e82f13c42'):
+        frozenset({'bank', 'debt', 'issuance', 'escrow', 'regions'}),
+}
 ROOT = Path(__file__).resolve().parents[1]
 BASE = Path('russia/authorities')
 SOURCES = ROOT / 'data/originals' / BASE
@@ -40,7 +46,7 @@ ROUTES = {
     'budget': ('minfin', r'annex[368]-(?:monthly|quarterly|annual)\.xlsx', 1),
     'population': ('rosstat/population-municipalities',
                    r'(?:BUL_MO_[0-9]{4}\.(?:zip|rar|xlsx)|Chisl_MO_01-01-[0-9]{4}\.xlsx)', 3),
-    'national': ('rosstat/short-term-indicators', r'[0-9]{4}-[0-9]{2}\.xlsx', 3),
+    'national': ('rosstat/short-term-indicators', r'[0-9]{4}-[0-9]{2}\.xlsx', 7),
     'regions': ('rosstat/socioeconomic-regions', r'info-stat-[0-9]{2}-[0-9]{4}\.(?:zip|rar)', 1),
 }
 FISCAL = {'3': 'fedbud', '6': 'subbud', '8': 'conbud'}
@@ -164,6 +170,38 @@ def inspect(item, path, root, *, parse=True):
             raise ValueError(f'Record integrity failure {relative}')
 
 
+def compatible(item):
+    return (item['stratbox'] == STRATBOX_REVISION or
+            item['family'] in COMPATIBLE.get((item['stratbox'], STRATBOX_REVISION), ()))
+
+
+def pending(jobs, mode, index):
+    """Skip a whole worker only after checking all of its source and table bytes."""
+    if mode == 'rebuild':
+        return jobs, []
+    needed, retained = {}, []
+    for job, sources in jobs.items():
+        family = job.rsplit('-', 1)[0]
+        verified = []
+        for source in sources:
+            key = source.relative_to(SOURCES).as_posix()
+            item = index.get(key)
+            if (not item or item['source'] != key or item['family'] != family
+                    or not compatible(item) or digest(source) != item['source_sha256']):
+                break
+            try:
+                inspect(item, source, RECORDS, parse=False)
+            except (OSError, ValueError):
+                break
+            verified.append((family, key, 'retained', len(item['tables']),
+                             sum(t['rows'] for t in item['tables'])))
+        if len(verified) == len(sources):
+            retained.extend(verified)
+        else:
+            needed[job] = sources
+    return needed, retained
+
+
 def extract(box, family, source, stamp, stage, previous, mode):
     from economic_records_stratbox import identify, convert
     key = source.relative_to(SOURCES).as_posix()
@@ -172,7 +210,7 @@ def extract(box, family, source, stamp, stage, previous, mode):
     previous = previous.get(key)
     if previous and previous['source_sha256'] == checksum:
         stamp = previous['available_on']
-        if (mode == 'update' and previous['stratbox'] == STRATBOX_REVISION
+        if (mode == 'update' and compatible(previous)
                 and previous['target'] == target and previous['issue'] == issue):
             try:
                 inspect(previous, source, RECORDS, parse=False)
@@ -256,7 +294,8 @@ def protected_population(path, item):
 def publish(args, head, jobs):
     batches = external(args.directory)
     index = load_index()
-    files, seen, summaries = {}, set(), []
+    jobs, summaries = pending(jobs, args.mode, index)
+    files, seen = {}, set()
     errors = 0
     for name, sources in jobs.items():
         folder = direct(batches / name)
@@ -279,7 +318,8 @@ def publish(args, head, jobs):
                 summaries.append((family, key, status, 0, 0))
                 continue
             if (item['family'] != family or item['source_sha256'] != digest(source)
-                    or item['stratbox'] != STRATBOX_REVISION):
+                    or not compatible(item)
+                    or status == 'built' and item['stratbox'] != STRATBOX_REVISION):
                 raise ValueError(f'Input changed {key}')
             old = index.get(key)
             if status == 'retained' and old == item:
@@ -334,8 +374,9 @@ def publish(args, head, jobs):
         if isinstance(src, bytes):
             dest.write_bytes(src)
         else:
-            shutil.copyfile(src, dest)
-            if digest(dest) != digest(src):
+            checksum = digest(src)
+            shutil.move(src, dest)
+            if digest(dest) != checksum:
                 raise ValueError(f'Copy verification failed {dest}')
         names.append(dest.relative_to(ROOT).as_posix())
     report = ['## Economic records', '', '| Family | Built | Retained | Failed | CSV | Rows |',
@@ -376,12 +417,15 @@ def main():
             parser.error('Installation requires the Actions host and an explicit allowlist file.')
         publish(args, head, jobs)
     else:
+        print(f'{sum(map(len, jobs.values()))} available original files')
+        jobs, retained = pending(jobs, args.mode, load_index())
+        print(f'{len(retained)} verified releases in unchanged batches')
         for key, sources in jobs.items():
             print(f'{key} {len(sources)} originals')
-        print(f'{sum(map(len, jobs.values()))} available original files')
         if os.getenv('GITHUB_OUTPUT'):
             with external(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as out:
-                print('jobs=' + json.dumps(list(jobs)), file=out)
+                matrix = [dict(worker=key, folder=ROUTES[key.rsplit('-', 1)[0]][0]) for key in jobs]
+                print('jobs=' + json.dumps(matrix), file=out)
 
 
 if __name__ == '__main__':
