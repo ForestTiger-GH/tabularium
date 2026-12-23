@@ -77,6 +77,9 @@ def _population(box, item, material, folder):
                               for role in tables}
     item['hierarchy'] = meta['hierarchy']['counts']
     item['hierarchy_findings'] = dict(meta['hierarchy'].get('findings', {}))
+    item['unresolved_examples'] = list(meta['hierarchy'].get('unresolved', ()))
+    item['cell_findings'] = {role: meta['tables'][population.MEMBERS[role]]['examples']
+                             for role in tables if meta['tables'][population.MEMBERS[role]]['examples']}
     item['qualified_homonyms'] = list(meta['hierarchy'].get('qualified_homonyms', ()))
     item['regional_differences'] = list(meta.get('regional_differences', ()))
     if (item['hierarchy']['municipalities'] != meta['tables'][population.MEMBERS['municipalities']]['row_count']
