@@ -12,7 +12,7 @@ import re
 import shutil
 import zipfile
 
-STRATBOX_REVISION = '9f5a53371db44801c022c05037b75ee12f0bab26'
+STRATBOX_REVISION = 'ef3189b02f96d7314d0b5886bb158c97bca4a960'
 DATA = Path(__file__).resolve().parents[1] / 'data'
 RECORDS = DATA / 'records'
 AUTHORITIES = RECORDS / 'russia/authorities'
@@ -155,6 +155,24 @@ def _outline(home, start):
     return rows, bands
 
 
+def _check_labels(sheet, key, *, home=False, regional=False):
+    """Verify the published labels and row heights independently of the writer."""
+    sizes = {'A1': 15} if home else {'B1': 11, 'C3' if regional else 'B3': 14}
+    for line, cells in enumerate(sheet.iter_rows(max_col=sheet.max_column if home else 4), 1):
+        if line > 1:
+            height = sheet.row_dimensions[line].height
+            if not home and line <= 6:
+                check(height == 18, f'Header height in {key}, row {line}')
+            else:
+                check(height in (16.5, 18), f'Row height in {key}, row {line}')
+        for cell in cells:
+            if isinstance(cell.value, str):
+                check(not cell.alignment.wrap_text and not cell.alignment.shrink_to_fit
+                      and '\n' not in cell.value and '\r' not in cell.value
+                      and cell.font.name == 'Arial' and cell.font.sz == sizes.get(cell.coordinate, 10),
+                      f'Expected single-line fixed-size label in {key}/{cell.coordinate}')
+
+
 def check_books(folder, audits, through, records):
     """Read each finished book independently of the writer and its projection plan."""
     from openpyxl import load_workbook
@@ -175,6 +193,7 @@ def check_books(folder, audits, through, records):
             titles = [p.name for p in plans] if period else list(TABS.values())
             check(book.sheetnames == [TOC, *titles], f'Unexpected tabs in {name}')
             home = book.worksheets[0]
+            _check_labels(home, name + '/' + home.title, home=True)
             start = 8 if period else 7
             lines, bands = _outline(home, start)
             check(len(lines) == len(plans or indicators) and home.freeze_panes == f'A{start}'
@@ -193,8 +212,9 @@ def check_books(folder, audits, through, records):
                       and link.fill.fgColor.rgb.endswith('FFEA00'), f'Home link in {key}')
                 check(sheet.freeze_panes == ('C7' if period else 'E7') and sheet.column_dimensions['A'].hidden
                       and all(c.value is None for c in (*sheet['A'], *sheet[2]))
-                      and all(sheet.row_dimensions[j].height == 36 for j in range(1, 6)),
+                      and sheet.row_dimensions[1].height == 36,
                       f'Pane or title area in {key}')
+                _check_labels(sheet, key, regional=bool(period))
                 col = 3 if period else 5
                 dates = tuple(sheet.cell(6, j).value.date() for j in range(col, col + len(axes[role])))
                 check(dates == axes[role], f'Dates in {key}')

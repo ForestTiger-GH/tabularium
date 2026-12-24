@@ -11,6 +11,8 @@ sections are expanded on the data tabs. Regional **Источник** links open
 In the current layout the yellow button and cell link in B1 both return to the contents.
 Column A is hidden on data sheets. Dates are in row 6. Regional values start at C7.
 National section headings start in row 7 and values at E8. Rows 1–6 remain visible.
+Below the 36 pt button, rows 2–6 use 18 pt and ordinary data rows use 16.5 pt.
+Titles and labels keep their font sizes on every tab. Scroll right for long titles.
 Earlier releases retain their original layout. A new snapshot or code revision produces
 a new folder.
 
