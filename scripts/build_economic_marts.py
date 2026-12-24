@@ -12,7 +12,7 @@ import re
 import shutil
 import zipfile
 
-STRATBOX_REVISION = 'ef3189b02f96d7314d0b5886bb158c97bca4a960'
+STRATBOX_REVISION = '267f7745bab95be3a2b0cee536f40c9849cf217b'
 DATA = Path(__file__).resolve().parents[1] / 'data'
 RECORDS = DATA / 'records'
 AUTHORITIES = RECORDS / 'russia/authorities'
@@ -173,19 +173,42 @@ def _check_labels(sheet, key, *, home=False, regional=False):
                       f'Expected single-line fixed-size label in {key}/{cell.coordinate}')
 
 
+def _national_rows(audit, records, country, lines):
+    """Derive membership from the actual Russia cells, independently of macro coverage."""
+    from stratbox.actions.products.economic_marts.catalogue import catalogue, layout_digest
+    active = {metric for metric, roles in country.items() if any(roles.values())}
+    plan = catalogue(records['tables'], active)
+    declared = audit['layout']
+    check(layout_digest(declared) == audit['layout_sha256'], 'National layout digest mismatch')
+    check(set(audit['country']['excluded']) == set(country) - active, 'Unaccounted regional measures')
+    check(len(lines) == len(plan) == len(declared), 'National contents length')
+    for spec, row, line in zip(plan, declared, lines, strict=True):
+        check(row['key'] == spec.key and row['row'] == line and row['group'] == spec.group
+              and row['title'] == spec.title and row['unit'] == spec.unit and row['publisher'] == spec.publisher
+              and row['source_unit'] == spec.source_unit and row['output_scale'] == spec.divisor
+              and row['source_scale'] == getattr(spec, 'native_scale', spec.divisor)
+              and row['origin'] == ('country' if spec.key in active else 'native'), f'Layout at row {line}')
+    sme = [getattr(spec, 'sme', False) for spec in plan]
+    check(sme == sorted(sme), 'SME series must be last')
+    print('National indicators:', len(plan), 'including', len(active), 'with verified Russia values')
+    return plan
+
+
 def check_books(folder, audits, through, records):
     """Read each finished book independently of the writer and its projection plan."""
     from openpyxl import load_workbook
     from stratbox.actions.products.economic_marts.national import TABS
-    from stratbox.actions.products.economic_marts.snapshot import catalogue
     from stratbox.actions.products.regional_mart.contracts import TOC
     from stratbox.actions.products.regional_mart.periods.catalog import calendar, sheets_for
     from stratbox.shared.reference.geography import ROWS
 
     axes = calendar(through)
-    indicators = catalogue(records['tables'])
+    country_row, = (r for r in ROWS if r.kind == 'country' and r.geo_id == 'sb-ru:ru'
+                    and r.perimeter_id == 'source-declared')
+    country = {}
+    check(audits['macro']['country']['row_id'] == country_row.row_id, 'Unexpected national perimeter')
     verified = {}
-    for period, name in [(None, MACRO), *REGIONAL.items()]:
+    for period, name in [*REGIONAL.items(), (None, MACRO)]:
         file = folder / name
         book = load_workbook(file, keep_links=False)
         try:
@@ -196,6 +219,7 @@ def check_books(folder, audits, through, records):
             _check_labels(home, name + '/' + home.title, home=True)
             start = 8 if period else 7
             lines, bands = _outline(home, start)
+            indicators = () if period else _national_rows(audits['macro'], records, country, lines)
             check(len(lines) == len(plans or indicators) and home.freeze_panes == f'A{start}'
                   and home.cell(start-1, 5).value == 'Последняя дата', f'Contents in {name}')
             if period:
@@ -232,6 +256,11 @@ def check_books(folder, audits, through, records):
                             min_row=7, min_col=2, max_col=col+len(dates)-1), strict=True):
                         check(cells[0].value == region.display_ru, f'Territories in {key}')
                         n, end = _values(cells[1:], dates, p.unit, key)
+                        if region.row_id == country_row.row_id:
+                            roles = country.setdefault(p.metric_id, {})
+                            check(role not in roles, f'Duplicate country row in {key}')
+                            roles[role] = {day: cell.value for day, cell in zip(dates, cells[1:], strict=True)
+                                           if cell.value is not None}
                         values += n
                         latest = max(latest, end)
                     check(values == counts['observed'] + counts['calculated']
@@ -253,9 +282,18 @@ def check_books(folder, audits, through, records):
                               and not sheet.row_dimensions[j].hidden and sheet.row_dimensions[j].outlineLevel == 1
                               and bands[max(k for k in bands if k < j)] == p.group,
                               f'Indicator or links in {key}, row {j}')
-                        n, end = _values(sheet[j][4:], dates, p.unit, key)
+                        cells = sheet[j][4:]
+                        n, end = _values(cells, dates, p.unit, key)
                         entry = audits['macro']['coverage'][role][p.key]
-                        check(n == entry['satisfied'] and end == entry['latest'], f'Coverage in {key}, row {j}')
+                        if p.key in country:
+                            actual = {day: cell.value for day, cell in zip(dates, cells, strict=True)
+                                      if cell.value is not None}
+                            check(actual == country[p.key].get(role, {}), f'Country values in {key}, row {j}')
+                            check(n == entry['observed'] + entry['calculated']
+                                  and entry['zeros'] == sum(value == 0 for value in actual.values()),
+                                  f'Country accounting in {key}, row {j}')
+                        check(n == entry['satisfied'] + entry.get('supplementary', 0) and end == entry['latest'],
+                              f'Coverage in {key}, row {j}')
                         _date(row[i+1], end, key, 'Нет данных')
                         _date(row[4], max(audits['macro']['coverage'][f][p.key]['latest'] for f in TABS), key)
                         values += n
@@ -331,12 +369,39 @@ def build(stage, evidence, complete_only):
                     complete=all(part['complete'] for part in edition.values()),
                     coverage={k: v['coverage'] for k, v in audits.items()},
                     macro_revisions=len(audits['macro']['revisions']), regional_totals=region['totals'],
+                    national_layout=audits['macro']['layout'], national_layout_sha256=audits['macro']['layout_sha256'],
+                    country={k: v for k, v in audits['macro']['country'].items() if k != 'observations' and k != 'sources'},
                     unresolved_count=len(region['unresolved']), rejected=region['rejected'],
                     warnings=region['warnings'], qualifications=region['qualifications'])
     output = stage / REGISTRY / (release + '.json')
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=2) + '\n', encoding='utf-8')
     print('Verified', release, 'complete coverage:', manifest['complete'])
+
+
+def _compare_national_membership(manifest, directory):
+    """Compare the latest published plan. No values are sourced from previous editions."""
+    plan = {row['key'] for row in manifest['national_layout']}
+    check(plan and len(plan) == len(manifest['national_layout'])
+          and all(set(items) == plan for items in manifest['coverage']['macro'].values()),
+          'National layout and coverage disagree')
+    previous = None
+    for path in directory.glob('*.json'):
+        if path.stem == manifest['release']:
+            continue
+        item = json.loads(path.read_bytes())
+        if item['through'] <= manifest['through'] and (
+                previous is None or int(item['run_id']) > int(previous['run_id'])):
+            previous = item
+    if previous is None:
+        return
+    before = set(previous['coverage']['macro']['monthly'])
+    print('National indicators since', previous['release'], 'retained', len(plan & before),
+          'added', len(plan - before), 'removed', len(before - plan))
+    for key in sorted(before - plan):
+        explanation = manifest['country']['excluded'].get(key)
+        check(explanation and explanation.get('reason'), f'Unexplained loss of national indicator {key}')
+        print('No longer present:', key, explanation)
 
 
 def install(stage, paths):
@@ -351,6 +416,7 @@ def install(stage, paths):
           and manifest['records_index_sha256'] == digest(INDEX)
           and manifest['format'] == 1 and not manifest['rejected'], 'Stale or invalid edition')
     check(set(manifest['workbooks']) == NAMES, 'Incomplete four-book edition')
+    _compare_national_membership(manifest, DATA / REGISTRY)
     registry = REGISTRY / (release + '.json')
     folder = PRODUCT / release
     expected = {registry, *(folder / name for name in NAMES)}

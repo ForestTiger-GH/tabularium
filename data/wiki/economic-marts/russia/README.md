@@ -31,6 +31,11 @@ is the end of the grid. Actual publication dates and available history vary by i
   from the latest retained release reporting that observation, with earlier revisions recorded.
   Budget revenues, expenditures and signed balances are reported from January through each
   period end in billions of roubles. Monthly and quarterly budget columns are cumulative.
+- The national workbook also includes indicators with a value for **Российская Федерация**
+  in at least one regional period. Each matching cell is checked against the regional
+  workbooks before publication, including recorded zeros and gaps. A missing country total
+  stays blank. Industry indices retain their comparison bases. The two SME lending sections
+  come last. The release manifest records the row order, coverage and exclusions.
 - Regional sheets use the common geography and domain rules in the pinned Stratbox revision.
   Balances use reporting boundaries. Flows require the component months. Production indices
   retain their respective bases. Opening annual population uses regional bulletin figures,
