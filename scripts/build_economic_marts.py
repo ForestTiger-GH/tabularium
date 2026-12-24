@@ -12,18 +12,18 @@ import re
 import shutil
 import zipfile
 
-STRATBOX_REVISION = '607749775b841050183d5b48e0d25ea2b957b8bb'
+STRATBOX_REVISION = '9f5a53371db44801c022c05037b75ee12f0bab26'
 DATA = Path(__file__).resolve().parents[1] / 'data'
 RECORDS = DATA / 'records'
 AUTHORITIES = RECORDS / 'russia/authorities'
 INDEX = DATA / '_registry/economic-records.json'
 PRODUCT = Path('wiki/economic-marts/russia')
 REGISTRY = Path('_registry/economic-marts')
-MACRO = 'Макроэкономическая_витрина.xlsx'
+MACRO = 'Макроэкономические_данные.xlsx'
 REGIONAL = {
-    'monthly': 'Региональная_витрина_месячная.xlsx',
-    'quarterly': 'Региональная_витрина_квартальная.xlsx',
-    'annual': 'Региональная_витрина_годовая.xlsx',
+    'monthly': 'Региональные_данные_по_месяцам.xlsx',
+    'quarterly': 'Региональные_данные_по_кварталам.xlsx',
+    'annual': 'Региональные_данные_по_годам.xlsx',
 }
 NAMES = {MACRO, *REGIONAL.values()}
 
@@ -114,8 +114,49 @@ def select(as_of, through):
     return entries, dict(counts=counts, exclusions=omitted, absent_targets=absent)
 
 
+def _date(cell, expected, key, empty='—'):
+    value = cell.value
+    if isinstance(value, datetime):
+        value = value.date().isoformat()
+    else:
+        check(value == empty, f'Expected a typed date or {empty} at {key}')
+        value = ''
+    check(value == expected, f'Last date disagrees at {key}: {value} vs {expected}')
+
+
+def _values(cells, axis, unit, key):
+    """Count zeros as filled and recover the last populated period from the actual cells."""
+    number = '#,##0.0;[Red](#,##0.0);0.0' if unit == '%' else '#,##0;[Red](#,##0);0'
+    count, latest = 0, ''
+    for cell, day in zip(cells, axis, strict=True):
+        if cell.value is None:
+            continue
+        check(cell.number_format == number and (cell.data_type == 'n' or (
+            cell.data_type == 's' and re.fullmatch(r'-?[0-9]{16,}', cell.value))),
+            f'Wrong value or format in {key}/{cell.coordinate}')
+        count += 1
+        latest = day.isoformat()
+    return count, latest
+
+
+def _outline(home, start):
+    rows, bands = [], {}
+    check(not home.sheet_properties.outlinePr.summaryBelow, 'Contents headings must precede details')
+    for line in range(start, home.max_row + 1):
+        dim = home.row_dimensions[line]
+        if dim.outlineLevel == 1:
+            check(dim.hidden and not dim.collapsed and bands, f'Bad contents detail at {line}')
+            rows.append(line)
+        else:
+            title = home.cell(line, 1)
+            check(not dim.hidden and dim.collapsed and dim.outlineLevel == 0 and title.value
+                  and title.fill.fgColor.rgb.endswith('087454'), f'Bad contents section at {line}')
+            bands[line] = title.value
+    return rows, bands
+
+
 def check_books(folder, audits, through, records):
-    """Read the actual XLSX packages again with an independent Excel reader."""
+    """Read each finished book independently of the writer and its projection plan."""
     from openpyxl import load_workbook
     from stratbox.actions.products.economic_marts.national import TABS
     from stratbox.actions.products.economic_marts.snapshot import catalogue
@@ -134,49 +175,78 @@ def check_books(folder, audits, through, records):
             titles = [p.name for p in plans] if period else list(TABS.values())
             check(book.sheetnames == [TOC, *titles], f'Unexpected tabs in {name}')
             home = book.worksheets[0]
-            targets = [row for row in home.iter_rows(min_row=3, max_col=4)
-                       if row[3].hyperlink]
-            check(len(targets) == len(plans or indicators), f'Contents count in {name}')
-            stats = {}
+            start = 8 if period else 7
+            lines, bands = _outline(home, start)
+            check(len(lines) == len(plans or indicators) and home.freeze_panes == f'A{start}'
+                  and home.cell(start-1, 5).value == 'Последняя дата', f'Contents in {name}')
+            if period:
+                check(home['D7'].value == 'Источник' and not home['A4'].hyperlink, 'Regional navigation')
+            else:
+                check(list(bands.values()) == list(dict.fromkeys(p.group for p in indicators)),
+                      'National sections')
+            stats, latest_by_sheet = {}, {}
             for i, sheet in enumerate(book.worksheets[1:]):
                 role = period or list(TABS)[i]
                 key = name + '/' + sheet.title
-                link = sheet['A1']
-                check(link.value == 'ГЛАВНАЯ' and link.hyperlink.location == f"'{TOC}'!A1"
+                link = sheet['B1']
+                check(link.value == 'В ОГЛАВЛЕНИЕ' and link.hyperlink.location == f"'{TOC}'!A1"
                       and link.fill.fgColor.rgb.endswith('FFEA00'), f'Home link in {key}')
-                check(sheet.freeze_panes == ('B7' if period else 'D7') and sheet['A7'].value,
-                      f'Pane or first observation in {key}')
-                start = 2 if period else 4
-                dates = tuple(sheet.cell(6, j).value.date() for j in range(start, start + len(axes[role])))
+                check(sheet.freeze_panes == ('C7' if period else 'E7') and sheet.column_dimensions['A'].hidden
+                      and all(c.value is None for c in (*sheet['A'], *sheet[2]))
+                      and all(sheet.row_dimensions[j].height == 36 for j in range(1, 6)),
+                      f'Pane or title area in {key}')
+                col = 3 if period else 5
+                dates = tuple(sheet.cell(6, j).value.date() for j in range(col, col + len(axes[role])))
                 check(dates == axes[role], f'Dates in {key}')
+                values, latest = 0, ''
                 if period:
-                    p, row = plans[i], targets[i]
-                    check([cell.value for cell in row[:3]] == [p.title, p.unit, p.source]
+                    p, row = plans[i], home[lines[i]]
+                    check([cell.value for cell in row[:4]] == [p.title, p.unit, p.source, 'Открыть источник']
                           and row[3].hyperlink.target == p.report
-                          and row[0].hyperlink.location == "'" + p.name.replace("'", "''") + "'!A1",
+                          and row[0].hyperlink.location == "'" + p.name.replace("'", "''") + "'!B1",
                           f'Source or contents link in {key}')
-                    check((sheet['B3'].value, sheet['B4'].value, sheet['A6'].value)
+                    check((sheet['C3'].value, sheet['C4'].value, sheet['B6'].value)
                           == (p.title, p.unit, 'Территория'), f'Heading in {key}')
-                    check([sheet.cell(j, 1).value for j in range(7, sheet.max_row + 1)]
-                          == [r.display_ru for r in ROWS], f'Territories in {key}')
                     counts = audits['regional']['coverage'][role][p.metric_id]
-                    expected = counts['observed'] + counts['calculated']
+                    for region, cells in zip(ROWS, sheet.iter_rows(
+                            min_row=7, min_col=2, max_col=col+len(dates)-1), strict=True):
+                        check(cells[0].value == region.display_ru, f'Territories in {key}')
+                        n, end = _values(cells[1:], dates, p.unit, key)
+                        values += n
+                        latest = max(latest, end)
+                    check(values == counts['observed'] + counts['calculated']
+                          and latest == counts['latest'] and p.unit == counts['display_unit'],
+                          f'Coverage mismatch in {key}')
+                    _date(row[4], latest, key)
                 else:
-                    check([c.value for c in sheet[6][:3]] == ['Показатель', 'Ведомство', 'Единица измерения']
-                          and sheet.max_row == len(indicators) + 6, f'Heading in {key}')
-                    for j, p in enumerate(indicators, 7):
-                        check([sheet.cell(j, c).value for c in (1, 2, 3)] == [p.title, p.publisher, p.unit]
-                              and not sheet.cell(j, 2).hyperlink and targets[j-7][0].value == p.title
-                              and targets[j-7][i+1].hyperlink.location == f"'{sheet.title}'!A{j}",
+                    check([c.value for c in sheet[6][1:4]] == ['Показатель', 'Ведомство', 'Единица измерения']
+                          and sheet.max_row == home.max_row and home.cell(3+i, 1).hyperlink.location
+                          == f"'{sheet.title}'!B1", f'Heading in {key}')
+                    for j, title in bands.items():
+                        check(sheet.cell(j, 2).value == title and not sheet.row_dimensions[j].hidden
+                              and sheet.cell(j, 2).fill.fgColor.rgb.endswith('087454'), f'Group in {key}')
+                    for j, p in zip(lines, indicators, strict=True):
+                        row = home[j]
+                        check([sheet.cell(j, c).value for c in (2, 3, 4)] == [p.title, p.publisher, p.unit]
+                              and not sheet.cell(j, 3).hyperlink and row[0].value == p.title
+                              and row[i+1].hyperlink.location == f"'{sheet.title}'!B{j}"
+                              and not sheet.row_dimensions[j].hidden and sheet.row_dimensions[j].outlineLevel == 1
+                              and bands[max(k for k in bands if k < j)] == p.group,
                               f'Indicator or links in {key}, row {j}')
-                    expected = sum(c['satisfied'] for c in audits['macro']['coverage'][role].values())
-                values = sum(value is not None for row in sheet.iter_rows(
-                    min_row=7, min_col=start, max_col=start + len(dates) - 1, values_only=True) for value in row)
-                check(values == expected, f'{key}: {values} cells, expected {expected}')
+                        n, end = _values(sheet[j][4:], dates, p.unit, key)
+                        entry = audits['macro']['coverage'][role][p.key]
+                        check(n == entry['satisfied'] and end == entry['latest'], f'Coverage in {key}, row {j}')
+                        _date(row[i+1], end, key, 'Нет данных')
+                        _date(row[4], max(audits['macro']['coverage'][f][p.key]['latest'] for f in TABS), key)
+                        values += n
+                        latest = max(latest, end)
+                    _date(home.cell(3+i, 5), latest, key)
                 stats[sheet.title] = values
+                latest_by_sheet[sheet.title] = latest
             verified[name] = dict(sha256=digest(file), bytes=file.stat().st_size, sheets=len(book.worksheets),
-                                  populated_cells=sum(stats.values()), empty=[s for s, n in stats.items() if not n])
-            print(name, verified[name])
+                                  populated_cells=sum(stats.values()), empty=[s for s, n in stats.items() if not n],
+                                  last_periods=latest_by_sheet)
+            print(name, sum(stats.values()), 'cells, empty:', verified[name]['empty'])
         finally:
             book.close()
     return verified

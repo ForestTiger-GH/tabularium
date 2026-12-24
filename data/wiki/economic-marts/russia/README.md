@@ -2,8 +2,17 @@
 
 Open a release by closing month, snapshot prefix and Stratbox revision prefix. Each folder
 contains one national workbook and three regional workbooks (month, quarter, year). Use the
-contents page, then the yellow home link in A1. Row 6 holds dates and row 7 starts the data.
-The first six rows remain visible. A new snapshot or code revision produces a new folder.
+first tab **Оглавление** and expand the green sections with the outline controls.
+**Последняя дата** is the last populated period, including numeric zero and calculated
+periods. A dash indicates a series with no values. Click a date or **Нет данных** in
+the national index to reach the indicator in the corresponding frequency. National
+sections are expanded on the data tabs. Regional **Источник** links open publisher pages.
+
+In the current layout the yellow button and cell link in B1 both return to the contents.
+Column A is hidden on data sheets. Dates are in row 6. Regional values start at C7.
+National section headings start in row 7 and values at E8. Rows 1–6 remain visible.
+Earlier releases retain their original layout. A new snapshot or code revision produces
+a new folder.
 
 ## Reading the numbers
 
@@ -11,6 +20,11 @@ The calendar starts with the December 2019 comparison and ends at the most recen
 Moscow month. Quarter and year columns end at complete calendar boundaries. The closing month
 is the end of the grid. Actual publication dates and available history vary by indicator.
 
+- Monetary totals are shown in billions of roubles. The regional conversion from millions
+  follows aggregation. The original source tables and evidence retain their native units.
+  Wages are in roubles, and population, counts and physical quantities retain their own units.
+  Percentages and indices have one decimal place. Other values display as whole numbers.
+  Small amounts can display as zero. Select a cell to inspect the underlying number.
 - National rows follow the same order in every frequency. Rosstat intervals are taken directly
   from the latest retained release reporting that observation, with earlier revisions recorded.
   Budget revenues, expenditures and signed balances are reported from January through each
