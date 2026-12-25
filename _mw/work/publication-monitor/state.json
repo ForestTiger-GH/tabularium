@@ -206,9 +206,9 @@
     },
     "obs_table_20s": {
       "first_seen_at": "2026-11-10T16:20:01Z",
-      "last_change_at": "2026-12-01T16:52:19Z",
+      "last_change_at": "2026-12-25T12:42:03Z",
       "resolved_url": "https://www.cbr.ru/Content/Document/File/115862/obs_tabl20%D1%81.xlsx",
-      "sha256": "488a280de049c3db7b217d90137b163c3d30acd8d32e8f226a07d16ce57ffea1"
+      "sha256": "033b2439e943f8dab2b22a2a66bd42e9fe19350881e4255339a44630e9e4f549"
     },
     "sme_borrowers_info": {
       "first_seen_at": "2026-11-10T16:19:33Z",
