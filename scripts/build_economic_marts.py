@@ -17,7 +17,7 @@ DATA = Path(__file__).resolve().parents[1] / 'data'
 RECORDS = DATA / 'records'
 AUTHORITIES = RECORDS / 'russia/authorities'
 INDEX = DATA / '_registry/economic-records.json'
-PRODUCT = Path('wiki/economic-marts/russia')
+PRODUCT = Path('wiki')
 REGISTRY = Path('_registry/economic-marts')
 MACRO = 'Макроэкономические_данные.xlsx'
 REGIONAL = {
@@ -359,6 +359,7 @@ def build(stage, evidence, complete_only):
     print('Geography:', str(region['unresolved'][:6])[:1200])
     print('Warnings:', str(region['warnings'])[:1200])
     check(not region['rejected'], 'A selected records file was rejected. See the regional audit.')
+    # The SDK requires a fresh edition below wiki. Only the staging area uses this subdirectory.
     folder = stage / PRODUCT / release
     publish_marts(edition, folder, allow_partial=not complete_only)
     verified = check_books(folder, audits, closing, records)
@@ -418,41 +419,48 @@ def install(stage, paths):
     check(set(manifest['workbooks']) == NAMES, 'Incomplete four-book edition')
     _compare_national_membership(manifest, DATA / REGISTRY)
     registry = REGISTRY / (release + '.json')
-    folder = PRODUCT / release
-    expected = {registry, *(folder / name for name in NAMES)}
+    sources = {PRODUCT / name: PRODUCT / release / name for name in NAMES}
+    sources[registry] = registry
     members = list(stage.rglob('*'))
     check(not any(p.is_symlink() for p in members)
-          and {p.relative_to(stage) for p in members if p.is_file()} == expected,
+          and {p.relative_to(stage) for p in members if p.is_file()} == set(sources.values()),
           'Unexpected staged paths')
-    for rel in expected:
+    for rel, src in sources.items():
         dst = DATA / rel
-        check(dst.resolve() == dst and dst.is_relative_to(DATA), 'Invalid destination')
+        check(dst.resolve() == dst and dst.is_relative_to(DATA) and (not dst.exists() or dst.is_file()),
+              'Invalid destination')
         if rel == registry:
             continue
-        file = stage / rel
+        file = stage / src
         item = manifest['workbooks'][rel.name]
         check(file.stat().st_size == item['bytes'] and digest(file) == item['sha256'], f'Bad digest: {rel}')
         with zipfile.ZipFile(file) as package:
             check('xl/workbook.xml' in package.namelist() and package.testzip() is None, f'Damaged book: {rel}')
-    unchanged = (DATA / registry).exists() or (DATA / folder).exists()
-    if unchanged:
+    # Preserve the first receipt for an identical edition. The four live files can
+    # still differ, e.g. after the separate appendix step or an earlier snapshot.
+    if (DATA / registry).is_file():
         old = json.loads((DATA / registry).read_bytes())
         check(old['snapshot'] == manifest['snapshot'] and old['stratbox'] == STRATBOX_REVISION
-              and old['workbooks'] == manifest['workbooks']
-              and all(digest(DATA / folder / n) == manifest['workbooks'][n]['sha256'] for n in NAMES),
+              and old['workbooks'] == manifest['workbooks'],
               'This release already exists with different contents')
-        print('The verified edition is already published.')
-    else:
+        del sources[registry]
+    changed = [rel for rel, src in sources.items()
+               if not (DATA / rel).is_file() or digest(DATA / rel) != digest(stage / src)]
+    if changed:
         with paths.open('xb') as stream:
-            for rel in sorted(expected):
+            for rel in sorted(changed):
                 dst = DATA / rel
                 dst.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(stage / rel, dst)
-                check(digest(dst) == digest(stage / rel), f'Incomplete copy: {rel}')
+                shutil.copyfile(stage / sources[rel], dst)
+                check(digest(dst) == digest(stage / sources[rel]), f'Incomplete copy: {rel}')
                 stream.write(('data/' + rel.as_posix()).encode() + b'\0')
-        print('Ready to commit:', folder, registry)
+        print('Ready to commit:', sorted(map(str, changed)))
+    else:
+        print('The four verified files are already current.')
+    check(all(digest(DATA / PRODUCT / name) == manifest['workbooks'][name]['sha256'] for name in NAMES),
+          'Installed books do not match the edition')
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
-        print(f'changed={int(not unchanged)}', file=out)
+        print(f'changed={int(bool(changed))}', file=out)
         print(f'release={release}', file=out)
 
 

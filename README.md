@@ -59,10 +59,15 @@ A rejected release does not replace an earlier accepted group. Missing originals
 [Build economic marts](.github/workflows/build-economic-marts.yml) is the independent third stage.
 Choose **Run workflow** on public `main`. The [publisher](scripts/build_economic_marts.py)
 reads committed CSVs offline and runs the two Stratbox scenarios on one snapshot.
-Find each four-book release under [wiki](data/wiki/economic-marts/russia/) and its matching
+The four workbooks replace the current files directly in [wiki](data/wiki/). See the base
 [coverage and provenance manifest](data/_registry/economic-marts/). With `available`, missing
 observations remain blank. With `complete`, any coverage gap blocks publication.
 Neither option runs acquisition, records extraction or a timer.
+
+[Merge macro appendix](.github/workflows/merge-macro-appendix.yml) is a separate manual
+step. Run it after the base build to add the manually supplied appendix to the national
+workbook. It uses only these two XLSX files, preserves the base dates and leaves the
+three regional books unchanged. The next base build replaces the merged workbook.
 
 ## Where to start
 
