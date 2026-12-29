@@ -99,6 +99,14 @@ class EconomicRecords(unittest.TestCase):
         path.unlink()
         self.assertEqual(app.pending(plan, 'update', index)[0], plan)
 
+    def test_reuse_requires_the_reviewed_family_and_both_revision_pins(self):
+        item = dict(family='bank', stratbox='16df4648d0ee54a7a963d034e625823fcd204702')
+        self.assertFalse(app.compatible(item))
+        with patch.object(app, 'STRATBOX_REVISION', '48fc6e8be26b7b0188c223ace48f972fd2af81c0'):
+            self.assertTrue(app.compatible(item))
+            self.assertFalse(app.compatible(dict(item, family='population')))
+            self.assertFalse(app.compatible(dict(item, stratbox='f' * 40)))
+
     def test_manual_trigger_only(self):
         content = (app.ROOT / '.github/workflows/build-economic-records.yml').read_text(encoding='utf-8')
         self.assertIn('on:\n  workflow_dispatch:', content)

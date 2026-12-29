@@ -12,7 +12,7 @@ import re
 import shutil
 import zipfile
 
-STRATBOX_REVISION = '267f7745bab95be3a2b0cee536f40c9849cf217b'
+STRATBOX_REVISION = '10a3089fa0e4d14803ab6b8bdfdff07083c26173'
 DATA = Path(__file__).resolve().parents[1] / 'data'
 RECORDS = DATA / 'records'
 AUTHORITIES = RECORDS / 'russia/authorities'
@@ -46,7 +46,7 @@ def release_id(through, snapshot):
 def select(as_of, through):
     from stratbox.actions.products.economic_marts.snapshot import TARGETS, WIDE
     from stratbox.actions.products.regional_mart.periods.catalog import OPENING, POPULATION
-    from stratbox.domains.fns.common.calendars import aligned, candidate
+    from stratbox.domains.russia.fns.common.calendars import aligned, candidate
 
     index = json.loads(INDEX.read_bytes())
     check(index['format'] == 1, 'Unknown records index')

@@ -25,9 +25,9 @@ if __package__:
 else:
     from corpus_paths import require_layout
 
-STRATBOX_REVISION = '48fc6e8be26b7b0188c223ace48f972fd2af81c0'
-# Preserve the original parser revisions for reviewed, unchanged routes.
-# This revision changes only population hierarchy rules relative to its parent.
+STRATBOX_REVISION = '10a3089fa0e4d14803ab6b8bdfdff07083c26173'
+# Reuse requires a reviewed source and destination revision for this family.
+# A new destination pin never inherits an earlier review.
 COMPATIBLE = {
     ('16df4648d0ee54a7a963d034e625823fcd204702', '48fc6e8be26b7b0188c223ace48f972fd2af81c0'):
         frozenset({'bank', 'debt', 'issuance', 'escrow'}),

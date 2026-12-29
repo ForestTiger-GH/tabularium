@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build local Rosstat population records from the reviewed Tabularium originals.
 
-Run from the checkout with Python 3.10+ and Stratbox 26.1219.0010
+Run from the checkout with Python 3.11+ and the Stratbox revision pinned in build_economic_records.py
 (excel and excel-legacy extras). No download, persistent SDK profile or Git write.
 
     python -B scripts/build_rosstat_population_records.py --dry-run
@@ -22,7 +22,7 @@ from corpus_paths import ORIGINALS, RECORDS, require_layout
 ROOT = Path(__file__).resolve().parents[1]
 COLLECTION = Path("russia/authorities/rosstat/population-municipalities")
 SOURCE_REVISION = "6a924486d905d3af230ece08b8101183602b9cda"
-ACTION = "operation.rosstat.population.extract"
+ACTION = "operation.records.extract_group"
 ROLES = ("regions", "municipalities")
 
 # SHA-256 of the outer file and count of nonempty totals on the municipal sheet.
@@ -59,7 +59,7 @@ def local_path(root, relative):
 
 
 def select(root, year, channel):
-    from stratbox.domains.rosstat.common.population.editions import CHANNELS, LAYOUTS, candidate
+    from stratbox.domains.russia.rosstat.common.population.editions import CHANNELS, LAYOUTS, candidate
 
     source = local_path(root, Path(ORIGINALS) / COLLECTION)
     for path in sorted(source.iterdir()):
@@ -87,8 +87,8 @@ def select(root, year, channel):
 
 
 def extract(box, path, target, issue, kind, data):
-    from stratbox.domains.rosstat.common.population.editions import ASSETS, LAYOUTS
-    from stratbox.domains.rosstat.common.population.records import MEMBERS
+    from stratbox.domains.russia.rosstat.common.population.editions import ASSETS, LAYOUTS
+    from stratbox.domains.russia.rosstat.common.population.records import MEMBERS
     from stratbox.shared.data.materials.carriers import Material
 
     digest, expected_totals = REVIEWED[path.name]
@@ -106,18 +106,19 @@ def extract(box, path, target, issue, kind, data):
         if (metadata["source_sha256"] != digest or metadata["coverage"] != "complete"
                 or metadata["layout_id"] != f"{kind}-{issue}"):
             raise ValueError("Incomplete extraction or wrong original")
+        tables = result.output("tables")
+        if metadata["hierarchy"]["counts"]["nonempty_totals"] != expected_totals:
+            raise ValueError("Unexpected number of published population totals")
         # Stratbox has already read back and validated every row of both CSVs.
         files = {}
         for role in ROLES:
-            payload = result.output(role)
+            payload = tables[role]
             info = metadata["tables"][MEMBERS[role]]
             if (info["coverage"] != "complete" or len(payload) != info["size"]
                     or sha256(payload).hexdigest() != info["sha256"]):
                 raise ValueError(f"Invalid output: {role}")
             if role == "regions" and info["row_count"] != edition.subject_rows:
                 raise ValueError("Unexpected subject coverage")
-            if role == "municipalities" and info["nonempty_totals"] != expected_totals:
-                raise ValueError("Unexpected number of municipal totals")
             files[role] = payload
             print(f"  {role}: {info['row_count']} rows, {len(payload)} bytes", flush=True)
         if edition.regional:

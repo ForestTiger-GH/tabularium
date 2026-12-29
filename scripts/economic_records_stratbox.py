@@ -10,9 +10,9 @@ from pathlib import Path
 from types import SimpleNamespace
 from urllib.parse import urlsplit
 
-from stratbox.domains.cbr.domain import DOMAIN
-from stratbox.domains.minfin import records as fiscal
-from stratbox.domains.rosstat.common.population import compact, editions, records as population
+from stratbox.domains.russia.cbr.domain import DOMAIN
+from stratbox.domains.russia.minfin import records as fiscal
+from stratbox.domains.russia.rosstat.common.population import compact, editions, records as population
 from stratbox.sdk.economic_originals import SCOPE
 from stratbox.sdk.space.acquisition.sources import invoke
 from stratbox.sdk.space.acquisition.writer import _stage, record_rows
@@ -50,8 +50,8 @@ def identify(family, path):
 def _population(box, item, material, folder):
     target, year = item['target'], item['issue']
     from stratbox.core.formats.archives.members import RarArchiveReader
-    from stratbox.domains.rosstat.methods.population.extract import encode
-    from stratbox.domains.rosstat.series.population import RULES, OPERATIONAL_RULES
+    from stratbox.domains.russia.rosstat.methods.population.extract import encode
+    from stratbox.domains.russia.rosstat.series.population import RULES, OPERATIONAL_RULES
 
     rules = RULES if target == editions.BULLETIN else OPERATIONAL_RULES
     fmt = Path(item['source']).suffix[1:]
@@ -101,10 +101,10 @@ def _population(box, item, material, folder):
 
 def _national(material, issue):
     """Keep decoded cells local to a single extraction, outside subsequent plan inputs."""
-    from stratbox.domains.rosstat.methods.tables.extraction import decode_kep2, extract
-    from stratbox.domains.rosstat.methods.interpretation.tables import interpret
-    from stratbox.domains.rosstat.methods.validation.observations import validate
-    from stratbox.domains.rosstat.series.kep2 import RULES
+    from stratbox.domains.russia.rosstat.methods.tables.extraction import decode_kep2, extract
+    from stratbox.domains.russia.rosstat.methods.interpretation.tables import interpret
+    from stratbox.domains.russia.rosstat.methods.validation.observations import validate
+    from stratbox.domains.russia.rosstat.series.kep2 import RULES
 
     context = SimpleNamespace(parameters=dict(issue_id=issue, workbook_read_profile='exact_source',
                               workbook_sheet_scope='method'), budget=None, checkpoint=lambda: None)
