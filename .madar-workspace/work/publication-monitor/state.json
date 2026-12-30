@@ -50,21 +50,21 @@
     },
     "debt_cur-mat_new": {
       "first_seen_at": "2026-11-10T16:19:59Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-30T13:14:20Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/credit_statistics/debt/debt_cur-mat_new.xlsx",
-      "sha256": "9c8dabdaba901ffd9b03f796a90cef5328ba07f608d41abd7fc305668623af64"
+      "sha256": "05bc94858202a4cbce918293faf5fcf0c91970c70b5cd65e6e342370a5195152"
     },
     "debt_maturity": {
       "first_seen_at": "2026-11-10T16:19:58Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-30T13:14:19Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/credit_statistics/debt/debt_maturity.xlsx",
-      "sha256": "5dd1b2b2760b58ef029db64f962deba9c91db1a7c67bff2ca9f78a792790e3af"
+      "sha256": "3876b82cd393f5dd8c254d845df600dd4c281d76ce9385c5725d21d8cb47e5b5"
     },
     "debt_new": {
       "first_seen_at": "2026-11-10T16:19:58Z",
-      "last_change_at": null,
+      "last_change_at": "2026-12-30T13:14:17Z",
       "resolved_url": "https://www.cbr.ru/vfs/statistics/credit_statistics/debt/debt_new.xlsx",
-      "sha256": "7d016cad6c5a7143f1538f95cd09afe83dac61079f2d0afce8f84bb367c0a274"
+      "sha256": "8b992a4bfc32a1bf976940915351933be5dfaa130703501a13bbf6b187b0912b"
     },
     "debt_securities": {
       "first_seen_at": "2026-11-10T16:19:36Z",
