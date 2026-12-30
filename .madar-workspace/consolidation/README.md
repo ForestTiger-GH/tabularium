@@ -1,0 +1,8 @@
+# Tabularium knowledge consolidation
+
+Start at `STATE.md` to restore the next action. Use `PROGRAM.md` for authority and the order of work, `METHOD.md` for the working method and `BASELINE.md` to qualify inputs.
+
+- [Knowledge design](architecture/) defines the reader tasks, division of meaning and processing boundary to challenge before assembly.
+- [Verification](verification/) supplies discriminating cases and bounded checks for the next review.
+
+Use the current checkpoint to reach the specific subject in progress. Keep public documentation readable on its own.
