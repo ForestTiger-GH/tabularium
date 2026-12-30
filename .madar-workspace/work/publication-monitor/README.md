@@ -9,10 +9,10 @@ The versioned `registry.json` contains 41 fixed Bank of Russia links and three M
 From the repository root, using Python 3.12+ and the standard library:
 
 ```bash
-python _mw/work/publication-monitor/monitor.py validate
-python -m unittest discover -s _mw/work/publication-monitor/tests -p 'test_*.py' -q
-python _mw/work/publication-monitor/monitor.py check --dry-run
-python _mw/work/publication-monitor/monitor.py bootstrap
+python .madar-workspace/work/publication-monitor/monitor.py validate
+python -m unittest discover -s .madar-workspace/work/publication-monitor/tests -p 'test_*.py' -q
+python .madar-workspace/work/publication-monitor/monitor.py check --dry-run
+python .madar-workspace/work/publication-monitor/monitor.py bootstrap
 ```
 
 `bootstrap` silently records a first valid checksum **only for IDs without a checkpoint**. A failed or unavailable source remains unbaselined and is retried later. `check --dry-run` has no network-side Telegram effects and does not modify checkpoints. A normal `check` requires `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` in the environment; `TELEGRAM_THREAD_ID` is optional. A first-seen source creates a silent baseline. Later byte changes produce messages; successful delivery is verified before a checkpoint advances. The one-time `test-telegram` mode sends a clearly marked test message.
@@ -51,6 +51,6 @@ The source-specific Form 1-YUR adapter (`scripts/capture_fns_1yur.py`) and histo
 
 Each new or materially changed CSV is committed together with a 1-YUR publication event in `fns_1yur_events.jsonl` (created upon the first publication), then the independent Telegram outbox sends an event-specific notification and appends a `NOTIFIED` acknowledgment. There are no revisions or unchanged-scan commits. Archive/member hashes, original member filename, date, source URL, parser commit, and CSV hash belong to that event, not to the regional rows. Outbox delivery is at-least-once. An invalid source leaves the existing CSV unchanged. Source-internal disagreements between category and territorial views are recorded as provenance, while the original category-sheet observations remain unchanged. Historical `BASELINE_IMPORTED`, `BASELINE_CORRECTED`, and one-time `SCHEMA_MIGRATED` events are silent and independent of Telegram. Future capture events include source-coded CSV hashes and exact canonical field aliases.
 
-Regular checks inspect only the latest few published dates and bounded recent missing releases. Manual modes `fns-1yur-dry-run`, `fns-1yur-verify`, `fns-1yur-backfill`, and `fns-1yur-check` act only on this source. Backfill uses its **own** `fns_1yur_from_date` / `fns_1yur_to_date` inputs and accepts no more than 15 official linked dates per invocation. For example, `python _mw/work/publication-monitor/fns_1yur_pipeline.py dry-run` checks data without committing or notifying; `python scripts/capture_fns_1yur.py capture --xls path/to/source.xls --date 2026-11-01 --output candidate.csv` provides an offline workbook-to-CSV validation path. A change to historical form layout/classification must be reviewed and supported explicitly before backfill; never fill absent historical codes with zeros.
+Regular checks inspect only the latest few published dates and bounded recent missing releases. Manual modes `fns-1yur-dry-run`, `fns-1yur-verify`, `fns-1yur-backfill`, and `fns-1yur-check` act only on this source. Backfill uses its **own** `fns_1yur_from_date` / `fns_1yur_to_date` inputs and accepts no more than 15 official linked dates per invocation. For example, `python .madar-workspace/work/publication-monitor/fns_1yur_pipeline.py dry-run` checks data without committing or notifying; `python scripts/capture_fns_1yur.py capture --xls path/to/source.xls --date 2026-11-01 --output candidate.csv` provides an offline workbook-to-CSV validation path. A change to historical form layout/classification must be reviewed and supported explicitly before backfill; never fill absent historical codes with zeros.
 
 The source-specific evidence contract and the distinction from SME statistics are documented in legal-entity observations (`data/records/russia/authorities/fns/1yur/`). The old 44-source byte-level register, its checkpoint semantics, and FNS SME's JSON adapter/outbox remain unchanged.

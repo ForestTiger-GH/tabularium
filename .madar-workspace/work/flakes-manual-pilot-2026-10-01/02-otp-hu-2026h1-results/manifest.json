@@ -3,7 +3,7 @@
   "package_id": "otp-hu-2026h1-results-manual-sample",
   "status": "manual_sample_non_authoritative",
   "source": {
-    "path": "_mw/_arrivals/HU_OTP-BANK_2026-06-30_RESULTS.md",
+    "path": ".madar-workspace/_arrivals/HU_OTP-BANK_2026-06-30_RESULTS.md",
     "git_blob_sha": "d7cbd5519fa95e41843ece8b80e74df8ac2493ab",
     "corpus_status": "arrival_staging_not_authoritative_corpus"
   },

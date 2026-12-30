@@ -2,7 +2,7 @@
 
 ## Scope
 
-These instructions apply to all files placed under `_mw/_arrivals/`.
+These instructions apply to all files placed under `.madar-workspace/_arrivals/`.
 
 This directory is a temporary intake queue. It is outside the authoritative source corpus in the source layers of `data/`. An arrival becomes a corpus artifact only after it has been inspected, correctly identified, processed under the applicable source-faithful rules, and placed in its final route.
 
@@ -19,7 +19,7 @@ When the user asks to process arrivals:
 7. **Keep publication units intact.** If one release contains multiple related artifacts, preserve the release as one atomic unit and follow the root rules for issue directories.
 8. **Protect existing corpus artifacts.** Before writing a destination path, check for an existing artifact with the same apparent identity. Do not overwrite or merge it until the source/version relationship is established.
 9. **Verify before cleanup.** Confirm that the final artifact exists at the intended path, has the intended name and representation, and has not lost source content before removing the intake copy.
-10. **Do not leave successful duplicates.** After verified admission to the source layers of `data/`, remove the corresponding file from `_mw/_arrivals/` unless the user explicitly requires the intake copy to remain.
+10. **Do not leave successful duplicates.** After verified admission to the source layers of `data/`, remove the corresponding file from `.madar-workspace/_arrivals/` unless the user explicitly requires the intake copy to remain.
 11. **Do not manufacture certainty.** If a material routing or identity fact remains unresolved, keep the file in arrivals and report the blocker. Missing or unknown information is not a license to infer it.
 
 ## Naming notes

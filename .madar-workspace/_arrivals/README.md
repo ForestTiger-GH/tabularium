@@ -1,6 +1,6 @@
 # Arrivals
 
-`_mw/_arrivals/` is the temporary intake area for newly added source files that have not yet been admitted to the authoritative Tabularium corpus.
+`.madar-workspace/_arrivals/` is the temporary intake area for newly added source files that have not yet been admitted to the authoritative Tabularium corpus.
 
 Files here may arrive with arbitrary or incomplete names. Their presence in this directory does **not** establish final source identity, route, period, accounting framework, reporting perimeter, or publication type, and they must not be treated as authoritative corpus artifacts while they remain here.
 

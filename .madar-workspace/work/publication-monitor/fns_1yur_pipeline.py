@@ -31,7 +31,7 @@ WATCHED_CODE = ("AGENTS.md", "scripts/capture_fns_1yur.py",
                 "scripts/capture_fns_1yur_history.py",
                 "scripts/backfill_fns_1yur_history.py",
                 "scripts/requirements_fns_1yur.txt",
-                "_mw/work/publication-monitor/fns_1yur_pipeline.py",
+                ".madar-workspace/work/publication-monitor/fns_1yur_pipeline.py",
                 ".github/workflows/publication-monitor.yml")
 REPO_NAME = "ForestTiger-GH/tabularium"
 

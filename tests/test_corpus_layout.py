@@ -12,7 +12,7 @@ from corpus_paths import CBR_NETWORK, DATA, REGISTRY, require_layout
 
 def navigation_files():
     for name in ("README.md", "AGENTS.md", "NOTICE.md",
-                 "_mw/work/publication-monitor/README.md",
+                 ".madar-workspace/work/publication-monitor/README.md",
                  f"{REGISTRY}/corporate-disclosures.md",
                  f"{CBR_NETWORK}/bank-offices.md", f"{CBR_NETWORK}/territorial-offices.md"):
         yield ROOT / name

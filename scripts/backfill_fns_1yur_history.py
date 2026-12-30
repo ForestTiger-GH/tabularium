@@ -14,7 +14,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-sys.path.insert(0, str(ROOT / "_mw/work/publication-monitor"))
+sys.path.insert(0, str(ROOT / ".madar-workspace/work/publication-monitor"))
 import capture_fns_1yur_history as history
 import capture_fns_1yur as modern
 from fns_1yur_semantics import convert as canonicalize, SchemaError

@@ -26,7 +26,7 @@ If a later implementation benefits from splitting observations/assertions/bindin
 ## Reports
 
 1. **Sber IFRS 1H 2026** — sampled pages 5–6. Tests stock/flow periods, statement units, EPS exception, comparative columns, source subtotals and balance identities.
-2. **OTP Bank Plc. First Half 2026 Result** — sampled pages 2, 4 and 5; source is still in `_mw/_arrivals/`. Tests reported vs adjusted vs normalized measures, FX-adjusted balances, management ratios, narrative methodology and source rounding.
+2. **OTP Bank Plc. First Half 2026 Result** — sampled pages 2, 4 and 5; source is still in `.madar-workspace/_arrivals/`. Tests reported vs adjusted vs normalized measures, FX-adjusted balances, management ratios, narrative methodology and source rounding.
 3. **Agricultural Bank of China Q1 2026 IFRS H-share report** — complete page-by-page pass under the explicit `financial_core_v0` profile. Tests source duplicates, detailed dimensions, regulatory ratios, PRC-GAAP overrides inside an IFRS publication, hierarchical statement rows, source dashes, unlabeled subtotals, residual bridges and cash-flow identities.
 
 ## Current coverage status

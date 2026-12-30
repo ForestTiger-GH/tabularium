@@ -25,7 +25,7 @@ from corpus_paths import FNS_LEGAL, require_layout
 from migrated_flake_paths import current_csv_path
 
 CORPUS = ROOT / FNS_LEGAL
-EVENTS = ROOT / "_mw/work/publication-monitor/fns_1yur_events.jsonl"
+EVENTS = ROOT / ".madar-workspace/work/publication-monitor/fns_1yur_events.jsonl"
 MANIFEST = CORPUS / "field-provenance.json"
 MANIFEST_VERSION = "fns-1yur-canonical-migration-1"
 EXPECTED_TOTAL = 178

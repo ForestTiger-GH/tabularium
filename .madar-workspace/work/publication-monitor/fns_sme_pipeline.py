@@ -26,7 +26,7 @@ CHANGING_CODE = ("AGENTS.md", "scripts/capture_fns_sme.py",
                  "scripts/corpus_paths.py",
                  "scripts/fns_archive.py",
                  (source.CORPUS / "README.md").as_posix(),
-                 "_mw/work/publication-monitor/fns_sme_pipeline.py",
+                 ".madar-workspace/work/publication-monitor/fns_sme_pipeline.py",
                  ".github/workflows/publication-monitor.yml")
 REPO_NAME = "ForestTiger-GH/tabularium"
 

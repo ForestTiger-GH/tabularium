@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch, Mock
 
 ROOT = Path(__file__).resolve().parents[4]
-sys.path.insert(0, str(ROOT / "_mw/work/publication-monitor"))
+sys.path.insert(0, str(ROOT / ".madar-workspace/work/publication-monitor"))
 sys.path.insert(0, str(ROOT / "scripts"))
 import fns_1yur_pipeline as p
 import capture_fns_1yur as source

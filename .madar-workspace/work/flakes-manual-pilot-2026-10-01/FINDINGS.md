@@ -42,7 +42,7 @@ Sber and OTP remain `sampled`; ABC has now been taken through all 16 pages under
 
 ## 8. Source revision beats path stability
 
-OTP is still in `_mw/_arrivals/`. The pilot remains reproducible because the manifest freezes its Git blob SHA. If the report later moves into `scrolls/` unchanged, that should not create a new economic observation history.
+OTP is still in `.madar-workspace/_arrivals/`. The pilot remains reproducible because the manifest freezes its Git blob SHA. If the report later moves into `scrolls/` unchanged, that should not create a new economic observation history.
 
 ## 9. Full-profile pass result
 
