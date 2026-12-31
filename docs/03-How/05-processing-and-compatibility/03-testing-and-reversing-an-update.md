@@ -21,23 +21,25 @@ Fix the old and proposed methods, resources, adapters, supported environments, e
 
 **Independent expectation.** The analyst asks for April through June in millions of roubles, and a strict decision above 150. Use a January-reset additive flow. Establish from the selected evidence that March is the contribution included in June on the same perimeter and basis. In a valid case the proposed increment must reconstruct the closing amount when added to March. Independently write down the outcome before calling either form. Each row has its own identity and evidence pair.
 
+Use the same case labels as in **Selection and calculation**, article 02. Match the inputs and evidence as well as the label. Row position has no authority.
+
 | Case | March | June | Expected result or reason | Above 150 |
 | --- | ---: | ---: | --- | --- |
-| First issue | 100 | 260 | 160 | Yes |
-| Corrected March and confirmed June basis | 130 | 260 | 130 | No |
-| Different June on original basis | 100 | 230 | 130 | No |
-| Closing change | 100 | 270 | 170 | Yes |
-| Explicit zero under another history | 0 | 260 | 260 | Yes |
-| Prior close absent | — | 260 | Missing March | Undetermined |
-| Changed perimeter | 100 | 260 | Incompatible scope | Undetermined |
-| Correction with old June, common basis unproved | 130 | 260 | Missing compatibility evidence | Undetermined |
-| Boundary | 110 | 260 | 150 | No |
-| Finer precision | 109.999 | 260 | 150.001 | Yes |
-| Closing amount absent | 100 | — | Missing June | Undetermined |
-| New unqualified layout | 100 | 260 | Unsupported extraction | Undetermined |
-| Rate | 100 | 260 | Wrong quantity kind | Undetermined |
-| Definition permitting a negative flow | 260 | 100 | −160 | No |
-| Different scale with no conversion | 100 | 260 | Unit mismatch | Undetermined |
+| T1 · First issue | 100 | 260 | 160 | Yes |
+| T2 · Corrected March and confirmed June basis | 130 | 260 | 130 | No |
+| T3 · Different June on original basis | 100 | 230 | 130 | No |
+| T4 · Closing change | 100 | 270 | 170 | Yes |
+| T5 · Explicit zero under another history | 0 | 260 | 260 | Yes |
+| T6 · Boundary | 110 | 260 | 150 | No |
+| T7 · Finer precision | 109.999 | 260 | 150.001 | Yes |
+| T8 · Definition permitting a negative flow | 260 | 100 | −160 | No |
+| T9 · Prior close absent | — | 260 | Missing March | Undetermined |
+| T10 · Closing amount absent | 100 | — | Missing June | Undetermined |
+| T11 · Changed perimeter | 100 | 260 | Incompatible scope | Undetermined |
+| T12 · Correction with old June, common basis unproved | 130 | 260 | Missing compatibility evidence | Undetermined |
+| T13 · New unqualified layout | 100 | 260 | Unsupported extraction | Undetermined |
+| T14 · Rate | 100 | 260 | Wrong quantity kind | Undetermined |
+| T15 · Different scale with no conversion | 100 | 260 | Unit mismatch | Undetermined |
 
 Treat the printed amounts as exact except in this additional challenge. If the source rounded to whole millions, 110 and 260 can come from 110.4 and 259.6 or from 109.6 and 260.4. The hidden increment could be 149.2 or 150.8. A strict decision on the printed difference is negative. A strict decision on the hidden increment remains undetermined.
 
