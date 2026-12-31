@@ -16,3 +16,9 @@ A third model read only the 22 exported files before three illustrative clarific
 ## Return
 
 Return to 17 from the whole WHAT review. Preserve all unchanged coverage and the exact Science admission. Repair the prior commitments at their owners. Qualify 211 for a detached reader, remove ambiguity between an allowed alternative and a substitution in 409, clarify separate authorities in 07 and explain how one identifies the reading edition. The governing edition remains the selected Git tree. No assertion that copied prose authenticates itself. Examine the complete resulting tree before any decision.
+
+## Repeating the isolated reading
+
+The same cold reader checked all seven scenario outcomes in a separate export of 5757fc5488158e989201e15dcd5d9c3923ce9e92. The original conclusions held. New negative cases reject transfer of repository control, reconfiguration before every pass, loss of a foreign disclosure type and a generic substitute for the monthly recipient. The shared title of editor cannot discharge different responsibilities. A second agent can continue an authorised review of the accumulated scope, pause and resume without permission to issue. The detached Russian pair retains its scope. The edition rule explains why unauthenticated fragments do not identify their own revision.
+
+The consumer can now require the two-letter home jurisdiction. The operator still needs the actual code set. T core 4 already specifies ISO 3166-1 alpha-2. Carry that exact binding to filing and identifier resolution in HOW. No new dictionary choice. The producer checked 87 distinct duty rows against 87 individual traces and re-expanded the 57 original positions. Isolated rendering gave 22 Markdown files, 50 tables and nine local links. These are supplementary checks, pending the separate whole-role verdict.
