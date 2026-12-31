@@ -49,3 +49,9 @@ Rights and economic authority in W1 govern all routes. W2 owns calendar and repo
 - Carry QST Definition and Classification to 008, 302 and 304. Issue and both rights questions constrain 009–012 and 601–613. Retention and Warning constrain 109–112, 412, 507–510 and 606–613. Missing table and Price row constrain 206, 213 and 407–408. Office type, series differences, conversion and event policy constrain 201–207, 304, 311, 404 and 407. A route can be defined without deciding the unresolved facts.
 
 A handoff requires a verified whole-subject tree, including these negative conditions. Any mechanism needing a new promise, beneficiary, authority, exception or meaning must return it here for review before reliance. No publication in the present system, performance assurance or redistribution is inferred.
+
+## Return from the first whole review
+
+Work 17 after VRF-011 at 0db818b. Suspend mechanism use. Restore GitHub repository control in 003 and distinguish the identity of this reference from a downloaded fragment. Preserve the ability to identify the jurisdiction and publication type of a world file in 102. The source must still warrant an accounting label. Give the curator the reusable report and continuing review requests under 208 and 212. Test two reports in the same family. A new operator-supplied definition for every repeated pass now fails. Neither an unqualified new layout nor an expired grant may be forced through.
+
+Clarify the Russian pair in 211, recipient-specific substitutes in 409 and the three authorities in the discussion of 601. Preserve all 87 numbers and all existing decisions on active grants. No new implementation or product mandate. Recheck altered scope, dependent reader paths and all prior challenge outcomes under 18, retaining evidence where the premise is unchanged.

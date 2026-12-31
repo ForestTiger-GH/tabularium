@@ -12,7 +12,7 @@ All processing algorithms in the target are based on Stratbox. A direct invocati
 
 ## 1. One method, two forms
 
-The processing direction covers monitoring, acquisition, conversion, extraction, validation, identity and mapping, search, analysis, rendering, publication support, assessment of impact, notice preparation and automated reader assistance. It includes a rule used by only one product. An editor remains responsible for source acceptance, economic interpretation and the choice to issue. A calculation cannot exercise that discretion.
+The processing direction covers monitoring, acquisition, conversion, extraction, validation, identity and mapping, search, analysis, rendering, publication support, assessment of impact, notice preparation and automated reader assistance. It includes a rule used by only one product. The curator, analyst and publishing authority remain responsible for source acceptance, economic interpretation and the choice to issue respectively. Each decision needs its own authority even when one editor holds all three roles. A calculation cannot exercise that discretion.
 
 | Commitment | Outcome required for the method assessor and its consumers |
 | --- | --- |

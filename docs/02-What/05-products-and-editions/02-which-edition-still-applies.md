@@ -39,7 +39,7 @@ If the next base edition lacks the 45 additions, a reader can still ask what the
 
 | Commitment | What counts as a complete supply |
 | --- | --- |
-| Duty-409 | For a requested file or set, the recipient can distinguish the edition's minimum contents, the exact members requested and those required for the recipient's use. Each required role must resolve to the right version and rendition of that edition. State permissible alternatives and optional members. No substitute, earlier member or success for a wider group can discharge a missing required item. |
+| Duty-409 | For a requested file or set, the recipient can distinguish the edition's minimum contents, the exact members requested and those required for the recipient's use. Each required role must resolve to the right version and rendition of that edition. State permissible alternatives and optional members. Only an alternative explicitly allowed for this role and recipient can fulfil it. An earlier edition or success for a wider group cannot discharge a missing requirement. |
 
 Suppose a distribution qualifies when it supplies the national book and **any one** of the three regional books. A monthly reader requires national and monthly. Of the 16 possible subsets, seven meet the distribution rule and four meet the reader's rule. National plus quarterly, national plus annual and national plus both of those leave the monthly reader short. Conversely, an optional annual failure need not defeat confirmed supply of the national and monthly books.
 
