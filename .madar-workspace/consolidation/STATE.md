@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage WHAT · product commitments
-- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S4 through coverage/SRC-004
-- Next Work 17 · Systems Engineering and Design
+- Stage WHAT · complete candidate awaiting examination
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S5 through coverage/SRC-004
+- Next Work 18 · Evaluation, Verification and Challenge
 
 ## Established
 
-After VRF-008's return the complete Science at c21eced passed VRF-009. DEC-003 admits that exact basis for product definition. VRF-010 adds an adverse publication test. No WHAT or HOW admission.
+DEC-003 admitted Science at c21eced. The WHAT candidate e328168af8fa0dce6089cda0018735f9c3531cb4 defines 87 duties in seven subjects. Coverage ade037175a8ba6bc4893463251b755de3952785f includes RSL-007 and SRC-014–020. No admission for HOW.
 
 ## Next action
 
-Bind the commitment census, dispositions and seven subject responsibilities in ENDO-001 and 003. Apply ENDO-002 across processing. Compare the two new guides at S5 784e4bb7 against S4's basis. Assemble a standalone candidate, trace both ways and challenge the entire WHAT under 18.
+Review the complete WHAT against the original qualifications, decisions, use cases, negative variants and evidence constraints. Test reading with WHAT alone and verify every duty both ways. Correct any defect before an explicit reliance decision. No mechanism design yet.
 
 ## Re-entry
 
