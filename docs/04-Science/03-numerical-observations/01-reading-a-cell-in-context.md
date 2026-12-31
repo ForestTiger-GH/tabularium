@@ -25,7 +25,7 @@ Consider the all-currency total in a Russian lending workbook dated 1 November 2
 | Annotation | The foreign-currency component includes precious metals. Its label matters to any proposed split. |
 | Arithmetic check | The two displayed components add to 7,975,515 million. The one-million gap is compatible with rounding. The printed figures alone do not identify its cause. |
 
-A position works as an address inside a particular edition. From January through June 2026 the national all-currency observation came after the other two currency sheets in the converted records. From July it came first. Taking the first data record every time gives 68,054,369 million instead of 70,540,714 million through October. All ten mistaken or correct choices share the intended country, activity, denomination, measure and interval. The omitted dimension is currency **scope**, distinct from the unit in which an amount is expressed.
+A position works as an address inside a particular edition. From January through June 2026 the national all-currency observation came after the other two currency sheets in the converted records. Starting with the July flow in the issue dated 1 August 2026, it came first. Taking the first data record every time gives 68,054,369 million instead of 70,540,714 million through October. All ten mistaken or correct choices share the intended country, activity, denomination, measure and interval. The omitted dimension is currency **scope**, distinct from the unit in which an amount is expressed.
 
 ## 2. Types and boundaries
 

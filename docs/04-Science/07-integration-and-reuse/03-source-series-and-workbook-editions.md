@@ -71,7 +71,7 @@ An original can also be present before its records enter a product. In one short
 
 ## 4. Where did the revenue row go?
 
-The national base has 118 rows per frequency. A subsequent operation inserts 45 rows from a separate compilation. It moves 84 of the original rows in each frequency. The regional books remain unchanged. The two national readings can therefore share the same closing dates, most underlying values and the same public name while answering a coordinate lookup differently.
+For the November 2026 close, the national base selected as of 24 December has 118 rows per frequency. The 25 December composition inserts 45 rows from a separate compilation. These dates and the checks below distinguish the two readings. Only a comparison with the bound copies can authenticate a particular file. The insertion moves 84 of the original rows in each frequency. The regional books remain unchanged. The two national readings can therefore share the same closing dates, most underlying values and the same public name while answering a coordinate lookup differently.
 
 Monthly September 2026 revenue of **29,665.2895889313 billion rubles** moves from CH46 to CH56. CH46 now gives a price index of 106.08 percent. Matching on row number gives a confident answer in the wrong unit. Even matching on the displayed label can fail. The same period comparison label occurs in two price sections. For the September quarter, AF47 and AF52 give roughly 100.816 and 100.561 percent. One consumer-price label appears within a producer-price section. Retain the section and occurrence and withhold the disputed definition.
 

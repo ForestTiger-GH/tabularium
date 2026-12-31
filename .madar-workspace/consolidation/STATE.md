@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage SCIENCE · returned from whole-layer review
-- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S2 with S3 disposition in coverage/SRC-004
-- Next Work 16 · Knowledge Engineering and Synthesis
+- Stage SCIENCE · corrected candidate
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S2 with S3–4 in coverage/SRC-004
+- Next Work 18 · Evaluation, Verification and Challenge
 
 ## Established
 
-At 456f88c docs be3eafff96ee3bebba47f3e486aafa9417bc8a29 fails the growth test in verification/VRF-008. The isolated reading reached all questions. No downstream admission.
+VRF-008 rejects 456f88c. RSL-006 records the return and repair in docs tree 08cd8909f99d7725fbf629e67140e1976a7b6636 and coverage 1214c77287e242966fa7431fd0b7293b9e26227b. No acceptance or downstream use.
 
 ## Next action
 
-Repair 06/03 §1 and SRC-010 and 012. Address the reader findings and remaining source review on the same frozen revision. Compare S4 3d8095f4. Resume Work 18 on the corrected Science and register, then decide separately on use for WHAT.
+Finish the separate source challenge against the frozen earlier tree, check the revised articles, routes and register against the same whole-layer expectations, then resolve any defect or decide on WHAT admission.
 
 ## Re-entry
 
