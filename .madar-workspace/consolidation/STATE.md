@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage INTAKE · observed mechanisms
+- Stage INTAKE · remaining source dispositions
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891
-- Next Work 06 · Analysis & Modeling
+- Next Work 09 · Knowledge Engineering and Synthesis
 
 ## Established
 
-The source and discovery cut at a4a17d2 is published. RSL-002 and RSL-005 with VRF-003 qualify Economic and Capture for thematic comparison, including the unindexed September original, field migrations and separate notification states. Only local checks and retained effects are admitted. No product or whole-layer finding.
+Capture and Economic at af25c02 are published. coverage/RSL-003–004 complete the four bounded studies in RSL-001. They qualify the paired extracts, pilot, local registry and retrieval exceptions for thematic comparison only. SRC-002 includes the Cognitive and Bridge checks. No independent review, whole-layer admission or operational effect.
 
 ## Next action
 
-Take Financial in coverage/RSL-001. Resolve each pilot record, prior template and report locator, test the actual assertions and compare with SRC-003. Reading is independently eligible. Complete the six Open ranges in SRC-002 and the reference follow-up in SRC-004 under 09. Form the theme map under 11 from confirmed membership.
+Read Names 1–2595, Representation 1–2331, Operations 1–684 and Agrifood 1–576 at the exact blobs in coverage/SRC-002. Complete the reference follow-up under SRC-004 §Reliance. Reconcile the Work 11 theme contracts against these results before the respective syntheses.
 
 ## Re-entry
 
