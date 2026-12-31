@@ -31,6 +31,10 @@ Keep the Sber H1 2025 cash-flow contribution originally reported as 871.0 billio
 
 In companion rows 2177–2193 validate the structured disclosure list under its named category. Resolve an object by extraction revision, logical row and ordinal within that revision. Bind its extra dimensions, unit, interval, perimeter, valuation, sign, measure and qualification to evidence. Compare objects to the primary and fixed companion positions by meaning. Preserve a new dimension separately but suppress a second economic count for a repeated occurrence. Never carry the ordinal across a revised list without matching again.
 
+The structured detail can be much larger than the fixed slots. Consume the approved template with a streaming logical CSV reader. Bound a field to 2,097,152 Unicode scalar values and 8 MiB of decoded UTF-8 before JSON parsing. Limit an issue extraction to 256 MiB, depth 32 and 100,000 structured objects per field. Enforce limits during reading and before construction. Reject unpaired surrogates, invalid escapes and duplicate object keys. Preserve embedded delimiters and line breaks. On excess retain the admitted input and record the offending logical row, measured bound and pending position. Do not clear the field or count the issue as fully reviewed. A separately qualified larger profile must repeat the whole affected reading.
+
+For export carry the original field digest and the ordinal and byte span of each decoded object. The decoded field is the unescaped logical CSV string encoded in UTF-8 with no newline normalisation. Retain the source member bytes separately where promised. A narrow public projection can expose a locator and authorised detail without embedding the original field in a response.
+
 **V02.** Swap Q2 and prior H1 while preserving four tokens. Detect it by interval and heading. Compare the two EPS roles with the two source locations. Changing main bytes invalidates companion admission until rechecked. Inspect both old pins after a correction.
 
 ## 3. Record statements and outcomes

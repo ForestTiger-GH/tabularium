@@ -18,6 +18,10 @@ Example brief. Select all admitted bank licence decisions announced in a week, f
 
 Generate a typed package alongside spreadsheet-friendly values. Escape or render as text any source string that could be interpreted as a spreadsheet formula. Never add that escape to the lossless token. Check visible and hidden content, links, overflow, encoding and formula policy. Neither a derived formula nor a translation becomes source text.
 
+For a page-aligned check, freeze the exact reading and an independently counted physical page roster before layout. Map each selected item and essential qualifier to a bounding region on the corresponding page. Preserve unnumbered inserts, source sequence and printed page labels. Mark an examined page with no selection explicitly. A missing page is a gap. Allow review annotations only as distinct marks. Place the Sber joint EPS row in statement order on page 6 and its explanation on page 43. Do not copy the full report into a selection.
+
+Render with the bound fonts and size. Compare the output page roster and every selected token, sign, local unit, column order and note reference in both directions. Reject off-page or overlapping required regions. For this profile try the approved normal layout then the approved compact layout once each, both above the declared minimum type size. A reviewer may approve one assisted rearrangement within the same page. If neither the automatic options nor that permitted trial passes, withhold the page-aligned claim. A continuation page or section-only reading requires a separately labelled output. Test with a hidden unit, clipped minus sign and an extra inserted page. Each defeats exact placement.
+
 **V01.** Omit the effective date or hide the principal qualification after pagination. The brief fails even when the number is correct. A formula-like label opens as inert text in the spreadsheet and remains exact in the typed file.
 
 ## 2. Fill a four-book edition

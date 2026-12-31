@@ -118,6 +118,10 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R03 | A8014#P01 | implements the owner's decision | Reconcile the outbox |
 | #R03 | A6002, A6011, A6013, A7011 | must preserve the applicable HOW terms | Reconcile the outbox |
 | #R03 | #R02 | requires this local decision | Reconcile the outbox |
+| #R03 | A8012#P01 | requires the port to resolve the issued roster | file delivery |
+| #R03 | L12#R01, L12#R02 | requires content and exact base membership | four-book delivery |
+| #R03 | L12#R03 | requires the actual national rendition | delivery of a composition |
+| #R03 | A5011 | must preserve the recipient selection | any file or group |
 | #R03 | A8001#P01 | requires the port to check authority and persist an attempt or issue | Reconcile the outbox |
 | #R03 | L1#R01, L1#R02, L1#R03 | requires the rule to check authority and persist an attempt or issue | Reconcile the outbox |
 | #R03 | A8015#P01 | requires the port to verify visibility before delivery | Reconcile the outbox |

@@ -39,7 +39,7 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R02 | A8014#P01 | requires the port to read public checks | Use the seven operation families |
 | #R02 | L14#R01, L14#R02 | requires the rule to read public checks | Use the seven operation families |
 | #R02 | A8015#P01 | requires the port to resolve public manifest | Use the seven operation families |
-| #R02 | L15#R01 | requires the rule to resolve public manifest | Use the seven operation families |
+| #R02 | L15#R01 | requires the rule to resolve the manifest and check any requested evidence parts | Use the seven operation families |
 | #V02 | #R02 | tests this rule | Use the seven operation families |
 | #R03 | A8016#P01 | implements the owner's decision | Reopen or refresh |
 | #R03 | A6006, A6007, A6008, A6015 | must preserve the applicable HOW terms | Reopen or refresh |

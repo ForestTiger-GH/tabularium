@@ -22,6 +22,10 @@ Start a check with the complete expected roster. Join worker receipts by check, 
 
 The following seven technical workflow names describe proposed contracts. All cron expressions use UTC every calendar day. Business days and publication expectations are determined by the family calendar, never by inferring an issue from cron. Manual inputs are closed enumerations or validated IDs and ISO civil dates. A missing required ID holds the job. No push, pull request, completion trigger or data commit starts these routes. The coordinator can submit a new workflow_dispatch only under an authorised continuation with a fresh run ID and verified prerequisite receipt.
 
+Keep due, reserved, assigned, observed and adopted distinct. A saved schedule reserves no physical observation. The planner credits only a named receipt meeting the applicable observation window and method. Reuse across positions is forbidden unless both mandates explicitly accept the identical observation in an overlapping interval. Record a separate discharge for each satisfied position. While earlier identities are unavailable, reserve for all uncovered positions or report insufficient guaranteed capacity. Never start a second possible effect to discover what the first did.
+
+For instance four sources need two rounds. The first ends at turn four. The next has exactly four turns beginning with turn four. If two prior successes are known by name before turn three, observe the missing two on turns three and four, credit the overlap if permitted and complete the remaining three. If the names arrive only before turn four and any pair is possible, three distinct sources must already have been covered in turns one through three to guarantee success. Budget seven new observations or show the uncovered risk. With distinct sampling required, grant no shared credit.
+
 **V01.** Drop the entire 01:17 trigger and deliver the 02:17 one late. Reconciliation still names the daily position. A later duplicate cannot create another source release. If no trigger arrives, manual Check reconstructs the same ledger. A queued task whose input has expired cannot publish.
 
 ## 2. Run the bounded job graph

@@ -1,18 +1,18 @@
 # Tabularium Architecture and LLD
 
 - Status ACTIVE
-- Stage LLD · complete candidate review
-- Work 18 with bounded delta check
+- Stage ABOUT · final reading and programme audit
+- Work orientation, 21 then 04
 - Basis DEC-010 and BASELINE, with later changes explicitly qualified
 
 ## Established
 
-DEC-015 admits the architecture. VRF-029 returned the first candidate. VRF-030 rechecks the repaired 05-LLD tree 90bdca5dd45a9aec23d6dce82e3685016ba12e2c for submission only.
+After VRF-031 and VRF-032 repairs, VRF-033 passes and DEC-016 admits 05-LLD tree 51d1d64b240bd8bf36a69eb1b03de271aaea3c54 for engineering documentation.
 
 ## Next action
 
-Qualify Stratbox 45c86ce3 to 7a065028 and test the complete 18-mechanism candidate against D1–10, J1–8 and C01–15 including exact reverse paths. No admission yet.
+Orient the reader to the final design, export docs alone, reconstruct working and failure paths, check the last input delta and audit the programme before closure.
 
 ## Re-entry
 
-Read PROGRAM, METHOD, BASELINE, DEC-010–015, architecture/ENDO-004, verification/ENDO-001 and 003, VRF-028–030, RSL-011, SRC-029–030 and the complete 05-LLD. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
+Read PROGRAM, METHOD, BASELINE, DEC-010–016, verification/ENDO-001 and 003, VRF-028–033, SRC-029–031, RSL-011 and QST-001. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
