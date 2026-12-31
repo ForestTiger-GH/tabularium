@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage HOW · selective return from AUDIT
+- Stage ABOUT · selective return from AUDIT
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
-- Next Work 24 · Systems Engineering and Design
+- Next Orientation under ENDO-003 · Communication and Documentation
 
 ## Established
 
-VRF-018 and DEC-007 restore Science and the exact WHAT for mechanism design. VRF-017 still stands at 002878d. No global blocker.
+VRF-018 and DEC-007 readmit the three complete roles at their corrected trees. VRF-017 still stands at 002878d. No global blocker.
 
 ## Next action
 
-Correct the C13 period and validation of Duty-408 in HOW 06/02 §2. Follow the family trial, issue and recovery before checking the whole mechanism set under 18. Decide reliance before touching orientation.
+Rebind About 02/02 §2 and 03/01 §2.3 with RSL-009, retest the guide and freeze the exact revised candidate for the separate programme audit.
 
 ## Re-entry
 
