@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage WHAT · selective return from AUDIT
+- Stage HOW · selective return from AUDIT
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
-- Next Work 17 · Systems Engineering and Design
+- Next Work 24 · Systems Engineering and Design
 
 ## Established
 
-VRF-018 and DEC-007 restore Science for explanatory use. VRF-017 still stands at 002878d. No global blocker.
+VRF-018 and DEC-007 restore Science and the exact WHAT for mechanism design. VRF-017 still stands at 002878d. No global blocker.
 
 ## Next action
 
-Correct the C13 period and citation in WHAT 05/02 §2, rebind SRC-018, then check the full definition under 18. Decide reliance before touching mechanisms.
+Correct the C13 period and validation of Duty-408 in HOW 06/02 §2. Follow the family trial, issue and recovery before checking the whole mechanism set under 18. Decide reliance before touching orientation.
 
 ## Re-entry
 
