@@ -1,17 +1,17 @@
 # Tabularium Architecture and LLD
 
 - Status ACTIVE
-- Stage LLD · sources and consumers
+- Stage LLD · public access and automation
 - Work 41
 - Basis DEC-010 and BASELINE, with later changes explicitly qualified
 
 ## Established
 
-DEC-015 admits the architecture at 62311b6. L1, L3 and L4 pass local checks in RSL-011. The whole set remains open.
+L1 and L3 through L13 have bounded producer checks in RSL-011. The architecture and protected definitions remain unchanged.
 
 ## Next action
 
-Bind watches, office observations, report review and catalogue to the common contracts. Continue with analysis, editions, reading and the complete assignment graph.
+Complete L14–L18 on public issues, static deployment and reading, then L2 job contracts. Reconcile all interactions before the separate 18 verdict.
 
 ## Re-entry
 

@@ -13,3 +13,9 @@ Resolve MADAR through the bound manifest. Core 01 and 14 retain actual force by 
 ## First producer check
 
 Tree 0dbee194a2354fd1565bf504c004178b0f18781e contains only L1, L3 and L4. Use role and condition expansion on their separate sections. Ten rules, ten checks, 78 facts, three directed required exchanges and 28 protected allocation uses. Check typed examples, the lost H1 reply after H2, removal of an indirect resource and the dropped fields of RSL-010. The release guard, method card and custody constraints are fit to use in subsequent candidate work. No whole-set verdict.
+
+## Evidence, analysis and composition
+
+At tree f76f5dcbc6313856b2fba3886b1f1bd7bae8254d inspect L1 and L3 through L13 together. Reconstruct the bank and territory clocks, the full header before selecting total, checkpoint before resuming the joint EPS note, registration and geographic alternatives, common eligibility and restored audience. J1 uses RSL-010 with an expressly synthetic additional registration. J2 uses RSL-003 report and companion pins, reading the two periods in their different orders. J3 uses RSL-002 September M34 through O34, preserving the unissued status of the refresh. J4 uses the same base and secondary map, including the space, the two distinct price sections and all three untouched regional identities. The period rehearsal against six alternatives and two readers yields one jointly sound outcome among 36 pairs and five matching unsupported pairs. The correct amount in the wrong interval is one such trap.
+
+The 12 contributions have 37 decision and test pairs, 416 expanded facts, 36 port exchanges and 88 protected uses. Rendered 138 docs with 175 working links including all twelve section anchors. This permits continued assembly. The job, site, bulletin and direct access contracts and whole-set review are still outstanding.
