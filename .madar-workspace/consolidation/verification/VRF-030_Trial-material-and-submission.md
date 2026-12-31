@@ -1,0 +1,15 @@
+# Which claims can go to complete-set review?
+
+Work 41. Return after VRF-029 to the approved architecture and the same controlling WHAT and HOW. Repair the identified owners directly. Restore the screen table. Move action pin evidence to SRC-030. Preserve the runtime lock requirement in the contract. Add the trigger and continuation order, credentials, bridge fields, five distinct monthly regimes, historical and later field mappings, supplemental object identity and corrected replay comparison. Narrow formal uses to the named exchange and applicable branch. Bind L4 R03 to the actual remote-reading authority as well as a stable citation.
+
+## Capacity evidence
+
+Use the RSL-010 proxy, no website build, with its exact 4,000 ordered series and 398 direct office blocks. Store unique block names by SHA-256. Add 40 leaves of 100 entries with number, Indicator plus number, term plus number, pct, digest and length. Three previous roots share the current blocks except that each changes the next disjoint 200 series by replacing suffix 0.00 with 1.00, 2.00 or 3.00 respectively in the wire tokens. Include array directories of the earlier series and office references, groups of 50 office block references and the current leaf directory. Add 2,000 issue files with ordinal, status and 1,000 repetitions of a five-character word. Use low-compressibility stand-ins for three shell assets of 6,000, 187,000 and 16,000 bytes and four 1 MB metadata objects. No user or service data.
+
+Observed 7,058 files, 110,740,202 raw bytes, 17,906,107 bytes in a gzip 6 tar. Selected cold path of three shell assets, pointer, manifest, first leaf, series and issue gave eight requests and 240,053 bytes raw or 218,872 compressed separately. One local run spent 4.41 seconds through construction, 7.84 including tar and 8.42 including reopening and byte comparison of every member. A proxy includes deliberately repetitive bulletin text. These are storage and transfer observations only. It has neither the actual evidence distribution nor the complete proposed client, index, signing, accessibility, hosting or history contract. The 150 MB allowance, build and deployment deadlines and traffic projections in L15 are design assumptions subject to the live artifact gates. A full checkout, runtime or commercial service is not assumed to fit Pages.
+
+## Re-entry conditions
+
+Submit 05-LLD tree 90bdca5dd45a9aec23d6dce82e3685016ba12e2c only after the producer recheck. Use all prior cases and D1–10. Challenge independently by walking the command-to-effect paths and attempting counterexamples on frozen inputs. Inspect each allocation and consumer including negative cases. A finding here does not admit the candidate.
+
+Producer recheck passed for submission only. All 146 documents render, with 308 tables, 183 links and 18 exact section anchors. Reconcile 57 rules, 57 checks, 728 expanded facts, 116 HOW uses and 73 required exchanges. The two method pins are unchanged. Stratbox advanced to 7a065028bd720cf19e3ee12c3a75c02f9d2b2550 during assembly. Qualify that delta before relying on the complete candidate.

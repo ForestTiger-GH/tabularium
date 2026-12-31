@@ -63,4 +63,15 @@ Export the table with its exact manifest, referenced context and exceptions. Dec
 
 **R03.** Given edition, observation and requested capability, read the immutable decision and its exact representation. Resolve aliases under their effective version only, check member identity and source coordinate, then compare the cited token and note. A derived result additionally needs its ordered parents and method. Confirm rights again for the intended audience. Return the material, a supported narrower tier such as retained transcription only, or an explicit missing component. Stop at a missing parent or a repeated parent on the active path. Keep a visited set keyed by edition and member to share already verified subtrees. Never request a mutable URL to mend a historical digest.
 
+For a public bank form bind a request such as `{"institution":"bank17","form":"0409102","symbol":"01000","date":"2026-06-01","need":"reported"}`. Resolve the legal registration and the separate bank registration from the applicable authority index. Reject competing or absent bindings before lookup. For forms 0409101 and 0409102 start with the form presentation. For 0409123 and 0409135 start with the institution entry. Use an admitted official service response or dated bulk DBF with its format description for extra detail only where disclosure permits. Require a bounded read, a matching institution, date and form in the response and a unique requested field.
+
+| Form | Field check and failure |
+| --- | --- |
+| 0409101 | Resolve account, side, effective grouping and opening, movement or balance column. A closing balance cannot replace withheld turnover. |
+| 0409102 | Preserve part, section, exact leading-zero symbol and cumulative window. A derived quarter cannot be emitted as reported. |
+| 0409123 | Match the effective capital definition and exact code such as 000. Missing components remain missing. |
+| 0409135 | Match the section and original indicator characters. Section 3 H27 before February 2026 is outside this example regime. |
+
+Return reported only with a located value. Distinguish evidenced suppression, documented nonavailability, failed retrieval and unresolved absence. An old proxy identifies its own supplier and date. A changed response cannot satisfy a retained-response request.
+
 **V03.** For a bank form with only a request and no surviving response, a numerical primary-evidence request must fail. An independently retained historical extract can still be displayed under its own qualification. Replacing the evidence with today's successful response must fail the historical match.

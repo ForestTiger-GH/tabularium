@@ -1,6 +1,6 @@
 # How a decision runs
 
-Use [coordination and authority](01-coordination-and-authority/) for a run, an approval or a contested write. Use [evidence and review](02-evidence-and-review/) for a source, a report or a missing item. Use [analysis and recalculation](03-analysis-and-recalculation/) for eligibility, a numerical result or its invalidation. Use [editions and delivery](04-editions-and-delivery/) for a public edition, recovery or a lost notification.
+Use [coordination and authority](01-coordination-and-authority/) for a run, an approval or a contested write. Use [evidence and review](02-evidence-and-review/) for a source, a report or a missing item. Use [analysis and recalculation](03-analysis-and-recalculation/) for eligibility, a numerical result or its invalidation. Use [editions and delivery](04-editions-and-delivery/) for a public edition, recovery or a lost notification. Use [reading and assistance](05-reading-and-assistance/) for a saved question, site or tool.
 
 Read the [allocation](../04-Architecture/) and this design at one revision. Each mechanism has a permanent LLD identity. Find L3, for example, by 000003. Read the decision and its test together. Follow the exact dependency link. Rules are FIXED for the target configuration unless explicitly bounded or blocked. Worked IDs are local examples. The design grants no operational authority.
 

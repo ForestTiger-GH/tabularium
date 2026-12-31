@@ -29,6 +29,8 @@ For Sber Group first half 2026 the statement on page 6 and note on page 43 suppo
 
 Keep the Sber H1 2025 cash-flow contribution originally reported as 871.0 billion RUB distinct from the later 885.2 comparator after reclassification. Select by the user's vintage. An aggregate reconciliation of offsetting adjustments cannot replace the original.
 
+In companion rows 2177–2193 validate the structured disclosure list under its named category. Resolve an object by extraction revision, logical row and ordinal within that revision. Bind its extra dimensions, unit, interval, perimeter, valuation, sign, measure and qualification to evidence. Compare objects to the primary and fixed companion positions by meaning. Preserve a new dimension separately but suppress a second economic count for a repeated occurrence. Never carry the ordinal across a revised list without matching again.
+
 **V02.** Swap Q2 and prior H1 while preserving four tokens. Detect it by interval and heading. Compare the two EPS roles with the two source locations. Changing main bytes invalidates companion admission until rechecked. Inspect both old pins after a correction.
 
 ## 3. Record statements and outcomes
