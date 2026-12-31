@@ -17,3 +17,19 @@ WHAT 03/02 §3 and SRC-016 now identify 4.20, 4.11 and the altered 4.21 as ficti
 Sber readable 19671fcac13e pages 6 and 43 confirms the first-half 2026 joint 46.05 roubles per share and explanation preserved in 05/01. Blank diluted fields in 9850de4351e7 do not contradict that disclosure.
 
 Compared with 687c8ae, all 87 duty definitions remain identical. Retain unaffected VRF-018 findings under DEC-007. I did not author the revision and share the producer’s model family and evidence. Separate admission remains necessary.
+
+## Mechanism formation
+
+Work 24 against the admitted WHAT at b311a4f. In 02/03 §3 keep the independent note and remove the two illustrative coordinates that also locate the real case. Require the exact real page placement in the actual checking view. Bind SRC-022 accordingly. Comparing every defining row and both directions to 3b5e1f6 shows no change to the decisions. The new export retained every relationship through 204 definition edits and 1,026 single relation challenges. All files rendered.
+
+The first immediate remote observation after updating main to b311a4f still returned the parent. I made no second write. An independent fetch and the later main observation both established b311a4f3b81bdae2081cc9db4ebb7503e64cc3f6, parent caa1c0f, tree a075fc052f00a8d0e561c97895f2b1687e03baff matching every staged path. This resolved the uncertain effect before using WHAT.
+
+## Separate mechanism finding
+
+**Work 18 · PASS for the complete Target HOW** at 9b40b809d3ee6c1c4222dbda38bbc95c2cf2f462, HOW a08ca464d2f6616146cd0c828b78a6eed41faa9a, coverage 674b8d629943fa976d25d250af84b99f50955e61, against WHAT d1d343d307554af57341f21a7a768dd93f05ed6a.
+
+HOW 02/03 §3 and SRC-022 explicitly identify the 4.20 exercise as fictional and omit Sber’s page numbers. Removing the note leaves the joint disclosure intact but withdraws its unsupported explanation. Separate equal lines remain distinct occurrences. Under 001013, changing the main extraction invalidates the companion’s review of the revised pair.
+
+Sber readable 19671fcac13e pages 6 and 43 confirms the actual 46.05 roubles per share and explanation preserved in 06/01.
+
+All 102 defining rows, 444 duty references and 582 allocation references remain unchanged. Retain unaffected VRF-018 findings under DEC-007. I did not author the revision. Shared evidence and model family limit independence. Admission remains separate.

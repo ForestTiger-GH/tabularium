@@ -9,3 +9,7 @@ Start at WHAT 03/02 §3 under 17. Annotate the exercise at its owner. Recheck th
 ## Reliance on the clarified definition
 
 After the separate VRF-020 definition finding I admit WHAT d1d343d307554af57341f21a7a768dd93f05ed6a with coverage 2a03927b603cd6de399458b71e49bc7fe41e9626 on the DEC-007 Science basis for the same whole use in HOW. The distinction now survives reading a single article. Keep the hypothetical change available as a test of the review, with the actual reported amount in its own case. All original restrictions survive. Restore the corresponding mechanism only after its own review.
+
+## Reliance on the clarified mechanisms
+
+With the separate VRF-020 mechanism finding, I admit HOW a08ca464d2f6616146cd0c828b78a6eed41faa9a with coverage 674b8d629943fa976d25d250af84b99f50955e61 against the whole clarified WHAT d1d343d307554af57341f21a7a768dd93f05ed6a for orientation and composed review. Keep the two page assignments in the real checking file. The exercise tests what a missing note does and remains useful without a borrowed page number. DEC-007 and earlier restrictions continue on unchanged premises. Resume orientation at the IFRS lookup row and compare the entire guide against these exact owners. Return the revised whole to audit without changing the product scope.

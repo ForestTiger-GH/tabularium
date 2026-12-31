@@ -53,7 +53,7 @@ Read logical CSV rows with the specified UTF-8 byte order mark, semicolon delimi
 
 Test balances at instants, cumulative flows, discrete quarters, averages and later comparatives separately. Preserve gross and net, impairment categories, measurement basis, group scope and publisher adjustments. An unchanged number repeated in another period does not supply a missing comparative. Use the actual period labels when a statement orders columns as half-year, prior half-year, quarter, prior quarter and the companion switches the middle two.
 
-**Earnings per share.** Suppose page 6 expressly gives basic and diluted earnings per ordinary share as 4.20 roubles on a page otherwise in billions. Keep the local unit and both roles at one occurrence. A separate empty diluted slot cannot disprove the joint wording. Page 43 may explain the equality. Remove that note and withdraw only the unsupported explanation and any review requiring it. Two separately labelled lines showing 4.20 are two occurrences. A later 4.20 and 4.11 must also survive. No standing equality rule follows.
+**Fictional earnings per share.** Suppose a statement gives basic and diluted earnings per ordinary share together as 4.20 roubles on a page otherwise in billions. Keep the local unit and both roles at one occurrence. A separate empty diluted slot cannot disprove the joint wording. A separate note may explain the equality. Remove that note and withdraw only the unsupported explanation and any review requiring it. Two separately labelled lines showing 4.20 are two occurrences. A later 4.20 and 4.11 must also survive. No standing equality rule follows.
 
 ## 4. Keep checking the collection
 

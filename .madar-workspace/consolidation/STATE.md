@@ -1,17 +1,17 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage HOW · selective return from AUDIT
+- Stage ABOUT · selective return from AUDIT
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
-- Next Work 24 · Systems Engineering and Design
+- Next Orientation under ENDO-003 · Communication and Documentation
 
 ## Established
 
-VRF-020 and DEC-008 admit the clarified definition for HOW. VRF-017 still stands at 002878d. No global blocker.
+VRF-020 and DEC-008 admit the clarified owners for orientation. VRF-017 still stands at 002878d. No global blocker.
 
 ## Next action
 
-Bind HOW 02/03 §3 and SRC-022 to the clarified fictional exercise. Verify the whole mechanism use under 18, decide reliance, then repeat orientation and resume audit.
+Recheck the guide, especially the IFRS route, on these exact versions. Freeze the resulting claim for Work 21 and preserve the original reader trial at caa1c0f.
 
 ## Re-entry
 
