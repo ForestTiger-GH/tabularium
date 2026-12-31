@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage SYNTHESIS · theme contracts and source follow-up
+- Stage SYNTHESIS · separate thematic results
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891
 - Next Work 12 · Knowledge Engineering and Synthesis
 
 ## Established
 
-All four bounded studies are published through ae945fa. The MD Medical carrier error found on returning to Operations was corrected and checked in coverage/RSL-004. Use that result for the release and the deck. Admit synthesis/RSL-001 for thematic work with the exclusions below. Its 129 assigned entries do not establish conservation.
+Theme contracts at ed17d5a. The six remaining Base reads are accounted for in coverage/SRC-002. Admit the ten contracts for synthesis, SYN-001 for later reconciliation and verification/VRF-004 for quarter and refusal challenges. The collector test recovered five of eight selected Chinese roles. The offline checks used fictional comparators only. Preserve synthesis/QST-001 restrictions. No whole-layer finding.
 
 ## Next action
 
-Start SYN-001 on issue coverage and SYN-004 on attribution using their individual contracts and corrected RSL-004. Before relying on Names or Representation complete SRC-002 at the two Open intervals under 09. Resume S 06/027 per SRC-004 §Reliance. Test the quarter, shared assumptions and scope of offline evidence under 22. Reconcile only after all ten 12 results.
+Form SYN-008 from the operator row of synthesis/RSL-001, contrasting actual publication, failure and delivery paths with M1 R1–10, M2 V1–5, M3 D1–8 and N1–11. Rows 02–07 and 09–10 are independently eligible. Resume S 06/027 per SRC-004 §Reliance before closing affected dependencies. Use 10 only after all ten results and a gap check.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–003, coverage/SRC-001–004 and coverage/RSL-001–005. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11. No section admitted.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–004, coverage/SRC-001–004 and coverage/RSL-001–005. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11.
