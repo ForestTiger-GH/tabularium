@@ -38,7 +38,7 @@ In one retained trial, 94 monthly lending issues each supplied three sheets. Ano
 
 The trial recovered all 177 record files, 2,150,199,191 bytes, from 25,916,227 bytes of uncompressed compact editions and dictionaries. There were 228,630 value overrides and 57,402 annotations. Of these, 1,434 applied at the same coordinates, giving 284,598 distinct detail rows. The sample contained no status override. A claim about restoring a newly suppressed cell needs a further test.
 
-A rectangular reader has a second blind spot. In 22 debt sheets the declared edge was Z, yet AA contained data. Stopping at the declared edge lost 22 × 96 = 2,112 cells. Inspecting the actual cells exposed the omission. A new merged header, hidden column or note can likewise change what the reader needs. Exact reversal within the old shape cannot certify the extension.
+A rectangular reader has a second blind spot. In 22 debt sheets the declared edge was Z, yet AA contained data. Stopping at the declared edge lost 22 × 96 = 2,112 cells. The two affected April 2025 columns began with zero and 25,453. Inspecting the actual cells exposed the omission. A new merged header, hidden column or note can likewise change what the reader needs. Exact reversal within the old shape cannot certify the extension.
 
 ## 3. What did the fast path retrieve?
 

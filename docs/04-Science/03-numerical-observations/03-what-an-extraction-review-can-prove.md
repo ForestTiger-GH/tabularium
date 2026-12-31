@@ -41,7 +41,7 @@ A review therefore has several possible objects. A suspected issuer error, a pos
 
 ## 3. Checking both directions
 
-Start with the publication and ask which expected occurrences made it into the extract. Then start with each extracted claim and ask whether its stated location really supports it. The two questions expose different failures.
+Start with the publication and ask which expected occurrences made it into the extract. Then start with each extracted claim and ask whether its stated location really supports it. The two questions expose different failures. A proposal that a field matches a common definition is a further claim, even when the value and position are both correct.
 
 A trial on the 16-page first-quarter 2026 Agricultural Bank of China report distinguished document blocks, observations, statements, proposed mappings, concerns and checks. It classified all pages under a financial selection that excluded some shareholder detail. The trial recorded 326 numerical observations and 18 checks. Its internal references resolved, including forward references. All 18 recorded arithmetic and equality relations closed when read according to the roles in each expression. One expression lists the total before its components. A positional convention making the last item the result would change the test.
 
