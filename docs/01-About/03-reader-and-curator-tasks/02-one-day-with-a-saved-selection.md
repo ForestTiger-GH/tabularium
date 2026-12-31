@@ -22,11 +22,13 @@ For the actual [office decision](../../05-LLD/02-evidence-and-review/) read L6. 
 
 ## 2. Return to decisions
 
-The curator begins with a source agreement, calendar, review profile and permissions. **Check** accounts for expected positions. **Review changes** separates new, revised, unchanged and unresolved material. A failed publication check is visible even if other sources succeeded. **Release** names exactly what was reviewed and where it is allowed to go.
+The curator begins with a source agreement, calendar, review profile and permissions. Within that agreement, public checks can run while the curator’s computer is off. Temporary GitHub Actions jobs pick up the remaining work from decisions saved in Git. Tabularium runs no separate server. If a scheduled check never starts, the next job can find the gap. It cannot promise to recover a table that has since disappeared.
+
+**Check** accounts for expected positions. **Review changes** separates new, revised, unchanged and unresolved material. A failed publication check is visible even if other sources succeeded. **Release** names exactly what was reviewed and where it is allowed to go.
 
 For a new set of accounts choose **Process this report**. The first reading and its supplement stay tied to that report. **Continue collection review** picks up the outstanding source positions for another agent. A changed note reopens the readings it could affect. An accepted historical answer remains distinguishable from its successor.
 
-Use [the curator procedure](../../03-How/08-recovery-and-reassessment/), article 04, for the human steps. Then see [coordination and authority](../../05-LLD/01-coordination-and-authority/) L2 for jobs and [evidence and review](../../05-LLD/02-evidence-and-review/) L7 for the second reading.
+Use [the curator procedure](../../03-How/08-recovery-and-reassessment/), article 04, for the human steps and article 05 for a morning without an operator. Then see [coordination and authority](../../05-LLD/01-coordination-and-authority/) L2 for jobs and [evidence and review](../../05-LLD/02-evidence-and-review/) L7 for the second reading.
 
 ## 3. Recover after an interruption
 
