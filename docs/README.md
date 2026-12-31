@@ -1,6 +1,6 @@
 # Tabularium
 
-Start with [About Tabularium](01-About/). See [what is available](01-About/01-purpose-and-scope/), try [two worked questions](01-About/02-from-publication-to-answer/) or [find your task](01-About/03-reader-and-curator-tasks/).
+Start with [About Tabularium](01-About/). See [what is available](01-About/01-purpose-and-scope/), try [two worked questions](01-About/02-from-publication-to-answer/) or [find your task](01-About/03-reader-and-curator-tasks/). Start with article 02 there for a working day from a new check to a saved comparison.
 
 Use [the target definition](02-What/) to find what the proposed product owes a reader, who may decide and what happens if a service fails. Begin with [the corpus and its participants](02-What/01-corpus-and-participants/) or go directly to [selection and analysis](02-What/04-selection-and-analysis/) for a disputed comparison.
 
