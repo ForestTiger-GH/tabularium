@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage SYNTHESIS · post-theme reconciliation
-- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S1 in coverage/SRC-004
-- Next Work 10 · Knowledge Engineering and Synthesis
+- Stage STRUCTURE · knowledge ownership
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S2 in coverage/SRC-004
+- Next Work 13 · Knowledge Engineering and Synthesis
 
 ## Established
 
-Ten thematic syntheses through e3a2a1d challenged in VRF-005–006. Use the corrected readings of 006–010 and questions/QST-001 in this revision. Preserve competing issuance parents, the fifth agricultural input, tie policy, decision precision and separate recovery capabilities. No maintained layer or actual runner parity admitted.
+Use the reconciled evidence in synthesis/SYN-011 with decisions/DEC-001. The 59e6cfc inputs and bounded S2 return preserve distinct recovery capabilities and require compatible joint evidence. No knowledge layer admitted. The design in architecture/ENDO-001 remains a proposal.
 
 ## Next action
 
-Bind this revision of synthesis/RSL-001 and SYN-001–010. Reconcile cross-theme premises, evidence dependence, conflicts and downstream use under 10. Record the reliance decision, then test the knowledge architecture under 13 and 14.
+Bind the four assembly contracts to the reconciled questions. Resolve unique owners, study and lookup, retained evidence, selective change and the failure of a claimed independent reading. Freeze the resulting design for separate Work 14 review before drafting.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–006, coverage/SRC-001–004 and coverage/RSL-001–005. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11 and a failed premise to its theme.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001 and VRF-001–006, coverage/SRC-001–004 and RSL-001–005, synthesis/RSL-001 and SYN-001–011, questions/QST-001 and decisions/DEC-001. Check input deltas excluding verified program outputs. No global blocker. Return a changed premise to the affected synthesis.
