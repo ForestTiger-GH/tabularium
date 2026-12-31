@@ -43,7 +43,7 @@ For a missing release, compare expected issues with holdings. For a missing valu
 
 | Question and limit | What | How | Science |
 | --- | --- | --- | --- |
-| **Where did the revenue row go?** Match measure, frequency, date and national edition. A rebuilt base alone cannot authenticate the book with its appendix. | [Workbooks 02](../../02-What/05-products-and-editions/) | [Four books 02](../../03-How/06-editions-and-corrections/) | [Moved rows 03 §4](../../04-Science/07-integration-and-reuse/) |
+| **Where did the revenue row go?** Match the measure, unit, reporting frequency, covered period and national edition. The September column carries nine months of federal budget revenue. A rebuilt base alone cannot authenticate the book with its appendix. | [Workbooks 02](../../02-What/05-products-and-editions/) | [Four books 02](../../03-How/06-editions-and-corrections/) | [Moved rows 03 §4](../../04-Science/07-integration-and-reuse/) |
 | **Does a changed file require a correction?** Compare meaning as well as bytes. Check missed intervals and previously excluded candidates. | [Corrections 02 §4](../../02-What/05-products-and-editions/) | [Reassessment 01](../../03-How/08-recovery-and-reassessment/), [issue 03](../../03-How/06-editions-and-corrections/) | [Revisions 01–02](../../04-Science/08-revision-and-reproducibility/) |
 | **Did the correction reach this reader?** Publication cannot prove receipt. After a timeout, check the original attempt at its destination before considering a retry. | [Delivery 02](../../02-What/07-continuity-and-control/) | [Receipts 03](../../03-How/07-access-and-notification/), [retry 03](../../03-How/08-recovery-and-reassessment/) | [Delivery evidence 02](../../04-Science/09-publication-and-access/) |
 

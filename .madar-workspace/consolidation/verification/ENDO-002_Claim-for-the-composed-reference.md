@@ -1,5 +1,11 @@
 # What the complete reader edition claims
 
+**Renewed claim for Work 21.** The current baseline is the commit adding this paragraph and the corrected introduction. It replaces the offer at 002878d, which failed under VRF-017. Apply the full universe and all tests below to docs da225ba3f2ca6212713bfd2ab78fb24a1cbe6463 including About db18e18738ff691a922284b8d24d4fe5905a04fd, with coverage 2cc170bbce6deabe2fb44cf243e767d4c8b964cd. Use DEC-006–007 and the exact reviewed roles at 149eebe, 687c8ae and 3b5e1f6. Require the return through VRF-015–018 and the renewed orientation recorded in RSL-009. The rest of the original claim remains applicable on unchanged premises. Retain T, S9, the separate later change checks through 56ab29bf and the original METHOD bindings. No new production or design assignment.
+
+In addition to comparing the address and amount, test duration in each affected passage without its neighbours. Test the eligibility of a fiscal citation when the old address now contains prices, the interval is unknown or both methods repeat an incorrect period. Recheck the late-delivery case and all reader entrances. The isolated producer export contains 100 files, 137 working links and 223 rendered tables. The completed reference needs a fresh verdict before any closure decision.
+
+## Original submission and scope at 002878d
+
 **Candidate for Work 21.** The expected outcome is the single English reference defined by PROGRAM and the present commission, through Target HOW with its reader introduction. The proposed terminal use is reading and challenging the documented product. Use the commit introducing this record as the exact baseline, including the control state, admitted predecessor decisions and all their evidence. This statement offers a claim for independent examination. It gives no verdict.
 
 ## Expected universe and custody

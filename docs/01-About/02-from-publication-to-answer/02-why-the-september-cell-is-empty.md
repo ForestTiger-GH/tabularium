@@ -30,7 +30,7 @@ In the target the editor first preserves the national edition the reader opened.
 
 If a new spreadsheet layout invalidates the available method, stop the dependent update. A previous version can continue only on material it still supports. The reader can inspect the identified earlier book and the separately available source. Neither is evidence that a corrected book has been issued.
 
-One more check matters for this national product. A supplementary compilation adds rows. In the examined editions the base revenue entry at CH46 moves to CH56. A reader returning to CH46 in the combined workbook sees a different indicator. Check the exact edition, indicator, date and unit before using a saved coordinate.
+One more check matters for this national product. A supplementary compilation adds rows. On the monthly sheet, the Ministry of Finance reports total federal budget revenue for **January through September 2026** in billions of roubles. It appears at CH46 in the base and CH56 in the combined workbook. A reader returning to CH46 in the combined book finds a price index. Even at CH56, treating nine months of revenue as September alone would give a wrong answer. Check the edition, measure, covered period and unit together.
 
 ## 3. Check what arrived
 

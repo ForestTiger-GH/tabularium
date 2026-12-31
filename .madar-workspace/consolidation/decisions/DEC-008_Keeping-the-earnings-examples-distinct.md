@@ -1,0 +1,7 @@
+# A labelled exercise beside a real disclosure
+
+## Return before the renewed audit
+
+At About, after DEC-007 and before the renewed Work 21 verdict, VRF-019 established correct reading of the fiscal example but avoidable ambiguity in the financial example. Keep the candidate in verification/ENDO-002 as the exact comparison for the reader trial. Hold its terminal use and reopen only the status of the 4.20 exercise. Do not attribute 4.20, 4.21 or 4.11 to the bank. The 46.05 reading, the arithmetic and duty definitions stand.
+
+Start at WHAT 03/02 §3 under 17. Annotate the exercise at its owner. Recheck this distinction and the whole unchanged reliance boundary under 18, then follow it through HOW 02/03 §3 under 24 and 18. Retain the useful joint versus separate line test. References to actual page numbers in an invented scenario serve no necessary purpose. Preserve attribution to actual pages in the real case. Require a separate reading of the corrected pair and review the orientation against the newly admitted editions. Resume immediately before Work 21 on the revised whole. No change to a source, commitment, authority or interpretation of the disclosure.
