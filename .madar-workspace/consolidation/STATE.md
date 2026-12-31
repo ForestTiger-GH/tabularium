@@ -7,11 +7,11 @@
 
 ## Established
 
-SYN-001, QST-001 and VRF-004 published at 5e08469. Admit SYN-004 and SYN-008 for reconciliation, including the corrected paper date in coverage/RSL-004, 311,460 sensitivity trials and the separate notification states. SRC-004 closes Q06/027 through line 779. The reference checks remain use-specific. No runner parity, whole-layer or service verdict.
+SYN-001, 004 and 008 published through 73059ed. Admit SYN-003 and 006 for reconciliation only. Checks distinguished three EPS structures, a stale main pin, competing denominator and allocation methods, and incompatible calendar comparisons. No operational, specialist or whole-layer finding.
 
 ## Next action
 
-Form SYN-006 from the analyst row of synthesis/RSL-001. Test time windows against VRF-004, the revised comparative, signed budget changes, currency, weighting and the two Bridge decompositions. Rows 02, 03, 05, 07, 09 and 10 are independently eligible. Complete the gap review before Work 10.
+Form SYN-009 using the method reviewer row in synthesis/RSL-001, all four studies, SRC-004, architecture/ENDO-002, VRF-004 and the M3 B and D rows. Compare each family, direct and prepared evidence, permission and fallback. Complete rows 02, 05, 07 and 10 independently. Challenge remaining gaps before Work 10.
 
 ## Re-entry
 
