@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage AUDIT · composed reference
+- Stage SCIENCE · selective return from AUDIT
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
-- Next Work 21 · Evaluation, Verification and Challenge
+- Next Work 16 · Knowledge Engineering and Synthesis
 
 ## Established
 
-DEC-003–005 admit the explanatory, definition and mechanism revisions. RSL-009 binds the three orientation subjects and exact docs tree 1ce11a33cef3822eb2d14d8c7125c570fde1fa69 offered for audit. No closure decision.
+VRF-017 failed the composed reference at 002878d. DEC-006 suspends the C13 period claim and dependent uses. No other global blocker.
 
 ## Next action
 
-Audit the full claim in verification/ENDO-002 with the current programme evidence, clean reader edition and reverse lookup. Establish the finding before any repair or decision. Keep the last accepted layers available within their limits.
+Bind the source heading and the two workbook readings to Science 07/03 §4 and SRC-011. Recheck the corrected explanation under 18 before deciding on use in WHAT. Preserve unaffected findings.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, DEC-001–005, architecture/ENDO-001–003, verification/ENDO-001–002 and VRF-001–014, coverage through SRC-028 and RSL-009, SYN-001–011 and questions/QST-001. Check deltas excluding program outputs. No global blocker.
+Use PROGRAM, METHOD, BASELINE, ENDO-003, DEC-003–006, VRF-009, 012 and 014–017, RSL-002, SYN-002 and 007, SRC-011 and QST-001. Follow the dependent WHAT, HOW and About passages under DEC-006. Resume Work 21 on the revised verification/ENDO-002 claim.
