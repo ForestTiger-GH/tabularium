@@ -11,3 +11,5 @@ Use [Science](06-Science/) to follow a public statement from the publication thr
 The explanations describe evidence and its limits. They do not establish that a particular workflow or access service is available.
 
 For **finding data** and checking what a workflow can actually do, visit [publication and access](06-Science/09-publication-and-access/). Article 03 explains search and its limits. Article 01 distinguishes a tested operation from an available service.
+
+For responsibility across jobs and services, use [product architecture](04-Architecture/). Start with coordination to locate the controlling decision, then follow the handoff to the reader.
