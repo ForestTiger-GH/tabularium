@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage SYNTHESIS · separate thematic results
-- Cut T 85e784eefc91d3703603f3041578b2556fb11891
-- Next Work 12 · Knowledge Engineering and Synthesis
+- Stage SYNTHESIS · cross-theme challenge
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S1 in coverage/SRC-004
+- Next Work 22 · Evaluation, Verification and Challenge
 
 ## Established
 
-SYN-001, 004 and 008 published through 73059ed. Admit SYN-003 and 006 for reconciliation only. Checks distinguished three EPS structures, a stale main pin, competing denominator and allocation methods, and incompatible calendar comparisons. No operational, specialist or whole-layer finding.
+Five results through 00bae52. All ten SYN results are now available for gap checks and reconciliation. Use SRC-004's S1 return for SYN-003 and 008. Keep 0104A and 0104D distinct pending the evidence in QST-001. No maintained layer, operational action, redistribution right or execution parity admitted.
 
 ## Next action
 
-Form SYN-009 using the method reviewer row in synthesis/RSL-001, all four studies, SRC-004, architecture/ENDO-002, VRF-004 and the M3 B and D rows. Compare each family, direct and prepared evidence, permission and fallback. Complete rows 02, 05, 07 and 10 independently. Challenge remaining gaps before Work 10.
+Challenge the ten rows of synthesis/RSL-001 in both directions. Check all C01–15 and the question pool, especially the different issuance parents, substitution with identical values and recovered evidence under limited access. Route any gap, then reconcile the exact results under 10. Only then take the knowledge structure through 13 and 14.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–004, coverage/SRC-001–004 and coverage/RSL-001–005. Compare main to T excluding verified program outputs. Keep QST-001 limits. No global blocker. Return disputed inputs to coverage, changed assignments to 11.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–004, coverage/SRC-001–004, coverage/RSL-001–005 and synthesis/SYN-001–010. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11.
