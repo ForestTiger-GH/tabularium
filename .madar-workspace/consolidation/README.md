@@ -1,4 +1,4 @@
-# Tabularium knowledge consolidation
+# Tabularium Architecture and LLD
 
 Start at `STATE.md` to restore the next action. Use `PROGRAM.md` for authority and the order of work, `METHOD.md` for the working method and `BASELINE.md` to qualify inputs.
 
@@ -9,4 +9,4 @@ Start at `STATE.md` to restore the next action. Use `PROGRAM.md` for authority a
 - [Verification](verification/) supplies discriminating cases and bounded checks for the next review.
 - [Decisions](decisions/) limit the use of each assessed result.
 
-Use the current checkpoint to reach the specific subject in progress. Keep public documentation readable on its own.
+Follow DEC-009 for the completed reading edition and DEC-010 for the design extension. Use the current checkpoint to reach the specific subject in progress. Keep public documentation readable on its own.

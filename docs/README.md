@@ -6,8 +6,8 @@ Use [the target definition](02-What/) to find what the proposed product owes a r
 
 For an operating question, open [the proposed mechanisms](03-How/). Before reusing software, check [processing and compatibility](03-How/05-processing-and-compatibility/). After a lost reply, changed input or service failure, use [recovery and reassessment](03-How/08-recovery-and-reassessment/).
 
-Use [Science](04-Science/) to follow a public statement from the publication through its interpretation and any calculation. For a first visit begin with [publication evidence](04-Science/01-publication-evidence/). To check a source table, start with [numerical observations](04-Science/03-numerical-observations/). To investigate an earlier answer, go to [revision and reproducibility](04-Science/08-revision-and-reproducibility/).
+Use [Science](06-Science/) to follow a public statement from the publication through its interpretation and any calculation. For a first visit begin with [publication evidence](06-Science/01-publication-evidence/). To check a source table, start with [numerical observations](06-Science/03-numerical-observations/). To investigate an earlier answer, go to [revision and reproducibility](06-Science/08-revision-and-reproducibility/).
 
 The explanations describe evidence and its limits. They do not establish that a particular workflow or access service is available.
 
-For **finding data** and checking what a workflow can actually do, visit [publication and access](04-Science/09-publication-and-access/). Article 03 explains search and its limits. Article 01 distinguishes a tested operation from an available service.
+For **finding data** and checking what a workflow can actually do, visit [publication and access](06-Science/09-publication-and-access/). Article 03 explains search and its limits. Article 01 distinguishes a tested operation from an available service.

@@ -1,5 +1,9 @@
 # Input qualification and selective re-entry
 
+## Extension baseline
+
+Re-enter at DEC-010. Use Tabularium ce7e7cf91c3ba034c7b0c98b381c954ae60a90ed as the transition parent. Retain the completed T census through DEC-009, all later observations through VRF-023 and the exact pre-move reference at 548728c. Compare all changed inputs on main, including additions, losses, moves and paths with new meaning. Exclude the programme's own effects. Stratbox 45c86ce39d0efcaaa237da09fb024572baf3b797 is the first finite comparison after 3f4eed66. Keep the actual producer pins separate. For platform claims retain date, edition, exact applicable source and fallback in coverage. Recheck material changes at gates. The initial handoff below is historical and has been completed.
+
 ## The first operational cut
 
 Start from Tabularium `9a064884c1dbd64d720eac71d6080477b91f4575`. The first execution must compare it with main and admit an explicit working cut. The setup commit supplies controls. Keep the program's outputs separate from external arrivals so that a checkpoint never reopens itself. Track changed instructions, documentation edits by others and research independently. Use the actual Git tree with complete recursive membership, including hidden paths, Unicode, case and archive members. A partial checkout or truncated listing cannot establish absence.

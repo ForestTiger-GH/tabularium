@@ -8,7 +8,7 @@ This workspace is outside the authoritative public-source corpus in the source l
 
 ## Route
 
-- [Consolidation](consolidation/) — documentation through Target HOW. Use this route for an explicit start or resumption of the knowledge program.
+- [Consolidation](consolidation/) — Tabularium Architecture and LLD, continuing the closed Target HOW edition. Use this route for an explicit start or resumption of the knowledge program.
 - [`_arrivals/`](_arrivals/) — temporary intake staging for newly added source files awaiting identification, naming, conversion where required, and routing into the authoritative corpus.
 - [`research/`](research/) — bounded studies and exploratory engineering work.
 - [`work/`](work/) — temporary hands-on development, pilots, queues, candidates, checkpoints, and other non-authoritative working material.
