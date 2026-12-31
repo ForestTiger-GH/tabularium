@@ -13,3 +13,5 @@ The explanations describe evidence and its limits. They do not establish that a 
 For **finding data** and checking what a workflow can actually do, visit [publication and access](06-Science/09-publication-and-access/). Article 03 explains search and its limits. Article 01 distinguishes a tested operation from an available service.
 
 For responsibility across jobs and services, use [product architecture](04-Architecture/). Start with coordination to locate the controlling decision, then follow the handoff to the reader.
+
+Use [the detailed design](05-LLD/) for decision procedures, examples, refusal conditions and their tests. The dependency links identify the exact upstream rules for a change.
