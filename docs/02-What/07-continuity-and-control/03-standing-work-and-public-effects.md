@@ -6,6 +6,7 @@ The curator defines a standing assignment once and returns to decisions that req
 
 1. **Give a bounded assignment.** Separate recurring work from a new decision.
 2. **Protect visible effects.** Make separate successes and refusals observable.
+3. **Run without a server.** Check which work survives the end of every job.
 
 ## 1. Give a bounded assignment
 
@@ -24,3 +25,13 @@ A curator can approve a monthly expectation and return only when an exception or
 | Duty-617 | A public edition, its indexes and its available historical selections must be mutually consistent at every successful read. Show the supported history and resolution limits. If build, transfer, storage or access allowance runs out, keep the last authorised usable view identified, disclose its age and withhold the unsupported claim. |
 
 For instance, an editor approves a correction while an earlier website build is still pending. The visitor may see the labelled previous issue or the complete corrected issue. A corrected headline over an older table is not an admissible result.
+
+## 3. Run without a server
+
+| Commitment | Required outcome and limit |
+| --- | --- |
+| Duty-618 | A standing public assignment can run and recover using GitHub-hosted jobs and retained evidence. Tabularium operates no separate server, resident database, always-on agent or self-hosted runner. The regular public path requires neither a personal computer left on nor paid compute nor execution in a private repository. Loss of every temporary job must leave enough evidence to resume safely, identify a gap or withhold an uncertain effect. |
+
+For a public source under an existing mandate, the curator can return after several checks and distinguish accepted observations, failures, changes awaiting review and missing windows. An authorised routine change can reach the public bulletin and site without a person starting each stage. A private delivery still requires appropriate custody. If that is missing, keep the public issue independently usable and withhold the transfer. No protected detail may be disclosed to make automation easier.
+
+The promise has a limit. When no job runs, the system cannot reliably warn about its own silence. A dated result must retain its age and qualification. A reader can inspect a saved selection or start a local tool on demand. Neither action takes over the unattended work.

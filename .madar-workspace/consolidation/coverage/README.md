@@ -11,3 +11,5 @@ For direct evidence behind the explanations, use the Science source-use partitio
 For the proposed obligations use RSL-007 and SRC-014–020 in subject order. For the proposed mechanisms use RSL-008 and SRC-021–028. The actual relations are in the defining passages of their respective editions. Use the original disposition and the adverse case when testing a change.
 
 For dispatch paths and changes use SRC-029. For external interface conditions use SRC-030. For the storage and transfer comparison use RSL-010.
+
+For later external counterexamples see SRC-031–032. For the scope of the engineering design see RSL-011. RSL-012 tests what GitHub-hosted jobs can preserve without a separate server.

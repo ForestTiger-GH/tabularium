@@ -5,3 +5,5 @@
 3. **Finding and checking an answer.** Compare bilingual search, explanatory evidence, checking files, charts, software and agents. Identify what a reader can still do during an outage and at what cost.
 
 4. **What a faster read can lose.** Challenge a round trip, estimate the whole cost of a view and distinguish a cached answer from the active request.
+
+5. **What survives a disposable job.** Recover a missed position, distinguish competing commits and locate the limit of an automatic retry.
