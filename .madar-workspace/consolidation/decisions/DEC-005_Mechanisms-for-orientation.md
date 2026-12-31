@@ -1,0 +1,9 @@
+# May a new reader use these mechanisms?
+
+**Controller decision.** Admit the whole proposed HOW at c537862d58e2cf7c79312ff0d96b14f318fa0743, tree d21406b79d23b11f01c5a4df22545b23675e7168, as the mechanism basis for orientation and composed examination. Bind coverage 23c6c9cab179862c412f464a018d7dea0bcad3e8 and the exact DEC-004 definition. Retain DEC-003's explanation scope. Use VRF-014 blob 1b341d83553d9858408fb03ec307cec64f6e0988 for the separate nonauthor finding. VRF-013's rejection stands at 9d3de42. No operational authority follows.
+
+The first version could permit a false handoff with every identifier still present. I prefer the explicit trial barrier and independently usable recovery rehearsal. A third reader repeated the two-table check on the corrected export, distinguishing all fifteen cases, the first isolated recovery, a March period processed in May and the competing creation. The reader had seen the earlier export. This is supplementary reader evidence, without human or specialist assurance.
+
+I rechecked T's disjoint population, the 13,844 archive entries and both VRF-002 digests, the six assignment sets and all 57 original dispositions. All retained the stated scope. The 87 terms match their 87 source rows. No changes outside the two output roots since T. S8 in SRC-004 sharpens a resource and destination test without establishing a new guarantee. Reopen for changed prerequisites, definitions, exclusion, coverage, permissions, environment, audience or an unsatisfied reader task. Maintain the limits in QST-001.
+
+Apply the reviewed ENDO-003 orientation contract. Keep current examples dated and bounded to the observed publication. Require a trace to the exact origin for each availability claim and to the responsible approved owner for every target action. No distinct current procedure, new product promise or other design level is needed. The next decision is on the composed reference after the separate programme audit.
