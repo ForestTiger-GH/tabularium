@@ -1,6 +1,6 @@
 # Ask Tabularius through a bounded local reader
 
-The default visitor needs only the public page. A notebook or desktop agent benefits from a common typed tool catalogue over a verified offline package. Choose local MCP over standard streams for that use. A hosted tool service would require a separately operated access boundary. Pages cannot run it.
+The default visitor needs only the public page. A notebook or desktop agent benefits from a common typed tool catalogue over a verified offline package. Choose local MCP over standard streams for that use. No Tabularium server is operated. Start the optional reader for one local session and close it with that session. A hosted tool service would require an excluded operating boundary. Pages cannot run it.
 
 LLD-TAB-A01-000018 · Target design. [Direct dependencies](01-dependencies.md#l18).
 

@@ -18,7 +18,7 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R01 | A1, A2, A4002, A5014 | must preserve the applicable HOW terms | Name the act and check authority |
 | #V01 | #R01 | tests this rule | Name the act and check authority |
 | #R02 | A8001#P01 | implements the owner's decision | Make the result durable |
-| #R02 | A5002, A7015 | must preserve the applicable HOW terms | Make the result durable |
+| #R02 | A5002, A7015, A7016 | must preserve the applicable HOW terms | Make the result durable |
 | #R02 | #R01 | requires this local decision | Make the result durable |
 | #V02 | #R02 | tests this rule | Make the result durable |
 | #R03 | A8001#P01 | implements the owner's decision | Inquire before retrying |
@@ -31,17 +31,17 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | From | To | Relation | When |
 | --- | --- | --- | --- |
 | #R01 | A8002#P01 | implements the owner's decision | Decide what is due |
-| #R01 | A4, A10, A12, A7004, A7013 | must preserve the applicable HOW terms | Decide what is due |
+| #R01 | A4, A10, A12, A7004, A7013, A7016 | must preserve the applicable HOW terms | Decide what is due |
 | #R01 | A8001#P01 | requires the port to record or inspect work and request approved effects | Decide what is due |
 | #R01 | L1#R01, L1#R02, L1#R03 | requires the rule to record or inspect work and request approved effects | Decide what is due |
 | #R01 | A8003#P01 | requires the port to qualify dispatch computation | Decide what is due |
 | #R01 | L3#R01, L3#R02 | requires the rule to qualify dispatch computation | Decide what is due |
 | #V01 | #R01 | tests this rule | Decide what is due |
 | #R02 | A8002#P01 | implements the owner's decision | Run the bounded job graph |
-| #R02 | A7013 | must preserve the applicable HOW terms | Run the bounded job graph |
+| #R02 | A7013, A7016 | must preserve the applicable HOW terms | Run the bounded job graph |
 | #R02 | #R01 | requires this local decision | Run the bounded job graph |
 | #R02 | A8001#P01 | requires the port to record or inspect work and request approved effects | Run the bounded job graph |
-| #R02 | L1#R01, L1#R02 | requires the rule to record or inspect work and request approved effects | Run the bounded job graph |
+| #R02 | L1#R01, L1#R02, L1#R03 | requires the rule to record or inspect work and request approved effects | Run the bounded job graph |
 | #R02 | A8003#P01 | requires the port to qualify dispatch computation | Run the bounded job graph |
 | #R02 | L3#R01 | requires the rule to qualify dispatch computation | Run the bounded job graph |
 | #R02 | A8005#P01 | requires the port to request a watch | Run the bounded job graph |
@@ -64,7 +64,7 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R02 | L15#R01, L15#R03 | requires the rule to request exposure | Run the bounded job graph |
 | #V02 | #R02 | tests this rule | Run the bounded job graph |
 | #R03 | A8002#P01 | implements the owner's decision | Limit each execution environment |
-| #R03 | A7013 | must preserve the applicable HOW terms | Limit each execution environment |
+| #R03 | A7013, A7016 | must preserve the applicable HOW terms | Limit each execution environment |
 | #R03 | #R01, #R02 | requires this local decision | Limit each execution environment |
 | #R03 | A8001#P01 | requires the port to record or inspect work and request approved effects | Limit each execution environment |
 | #R03 | L1#R01, L1#R02 | requires the rule to record or inspect work and request approved effects | Limit each execution environment |
@@ -103,7 +103,7 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R05 | A8001#P01 | requires the port to record or inspect work and request approved effects | Check the execution boundary |
 | #R05 | L1#R02, L1#R03 | requires the rule to record or inspect work and request approved effects | Check the execution boundary |
 | #V05 | #R05 | tests this rule | Check the execution boundary |
-| #R02 | A8001#P01 | prohibits direct writes from runners | any untrusted worker |
+| #R02 | A8001#P01 | prohibits direct writes from untrusted workers | any untrusted worker |
 
 ### L3
 
@@ -112,7 +112,7 @@ From consumes To. A denotes ARC, L denotes LLD, each with a six-place number aft
 | #R01 | A8003#P01 | implements the owner's decision | Resolve the capability |
 | #R01 | A4001, A4007, A4008 | must preserve the applicable HOW terms | Resolve the capability |
 | #R01 | A8001#P01 | requires the port to resolve admissible rights and record qualification | Resolve the capability |
-| #R01 | L1#R01 | requires the rule to resolve admissible rights and record qualification | Resolve the capability |
+| #R01 | L1#R01, L1#R02 | requires the rule to resolve admissible rights and record qualification | Resolve the capability |
 | #V01 | #R01 | tests this rule | Resolve the capability |
 | #R02 | A8003#P01 | implements the owner's decision | Bind each family |
 | #R02 | A4007, A4008 | must preserve the applicable HOW terms | Bind each family |

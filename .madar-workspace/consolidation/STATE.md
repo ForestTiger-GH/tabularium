@@ -1,18 +1,18 @@
 # Tabularium Architecture and LLD
 
 - Status ACTIVE
-- Stage RETURN · detailed design without a server
-- Work 41 · decision journal, scheduling and consumers
+- Stage ORIENTATION · recheck the complete reference
+- Work 18 · isolated reading after the operating constraint
 - Basis DEC-010 and BASELINE, with later changes explicitly qualified
 
 ## Established
 
-VRF-037 and DEC-019 admit architecture 1fea38c7cda0c7abe241944c3f6443c2f5aaaf21 against DEC-018. 18 elements and 73 exchanges with 118 protected HOW uses.
+Work 41 corrected VRF-038. The whole-set VRF-039 and DEC-020 admit 05-LLD 483a05e8d8a03599aaf9ac1fd3db625a2f414b87 on DEC-018 and DEC-019. 654 direct paths, 73 exchanges and the extra J9. No separate server.
 
 ## Next action
 
-Replace the L1 and L2 host assumption and trace all affected evidence, private custody, delivery, Pages and recovery operations through complete-set Work 18. Return to isolated reading and the terminal audit.
+Reconcile About and the root guide, export only docs and reconstruct a normal day, a dispute and interrupted publication. Then resume the programme audit suspended by DEC-017.
 
 ## Re-entry
 
-Read PROGRAM, METHOD, BASELINE, DEC-017–019, RSL-011–012, SYN-013, VRF-031–037, ENDO-004, verification/ENDO-001 and 003 and QST-001. Verify the introducing commit and any input delta before resuming. No dedicated server, private workflow execution or live trial. The old complete-set verdict is insufficient for this configuration.
+Read PROGRAM, METHOD, BASELINE, DEC-010–011 and 017–020, ENDO-004, verification/ENDO-001 and 003, VRF-033–039, RSL-012, SRC-032 and QST-001. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
