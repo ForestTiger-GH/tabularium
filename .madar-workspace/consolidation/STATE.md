@@ -1,18 +1,18 @@
 # Tabularium Architecture and LLD
 
 - Status ACTIVE
-- Stage SCIENCE · eligibility for deeper design
-- Work 16 then 18
+- Stage ARCHITECTURE · assign the complete product
+- Work 25 then 26
 - Basis DEC-010 and BASELINE, with later changes explicitly qualified
 
 ## Established
 
-6b01c54 preserves the accepted bodies and new routes. SRC-029 and SRC-030, RSL-010 and SYN-012 reconcile calls, service constraints and both table widths. DEC-011 accepts ENDO-004 after VRF-024.
+DEC-012–014 admit Science, 95 duties and 108 HOW allocations on their exact trees. The early About check in VRF-027 passes.
 
 ## Next action
 
-Extend publication and access explanations and re-evaluate the whole Science basis against the independent cases.
+Allocate cross-boundary state, handoffs, variants and controls under 04-Architecture and test the complete candidate before LLD.
 
 ## Re-entry
 
-Read PROGRAM, METHOD, BASELINE, DEC-010–011, architecture/ENDO-003–004, verification/ENDO-001 and 003, RSL-010, SYN-012 and VRF-024. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
+Read PROGRAM, METHOD, BASELINE, DEC-010–014, architecture/ENDO-004, verification/ENDO-001 and 003, VRF-024–027, SRC-029–030 and RSL-010. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
