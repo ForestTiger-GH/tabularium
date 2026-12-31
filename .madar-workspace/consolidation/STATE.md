@@ -1,26 +1,18 @@
 # Tabularium documentation checkpoint
 
-- Status READY
-- Stage INTAKE
-- Phase Qualify the first execution cut
-- Subject Full Tabularium input boundary and material Stratbox dependencies
-- Next Work 09 · RESEARCH_CORPUS_CONTENT_ASSEMBLY
-- Practice Knowledge Engineering & Synthesis
-- Preparation cut 9a064884c1dbd64d720eac71d6080477b91f4575
-- Method binding METHOD.md
+- Status ACTIVE
+- Stage INTAKE · first working population admitted for examination
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891
+- Next Work 09 · Knowledge Engineering & Synthesis
 
 ## Established
 
-The program, proposed reading structure and bounded controls are prepared. No synthesis, structure approval, layer acceptance or product change is claimed.
+Use coverage/SRC-001 and verification/VRF-002 for navigation, selection and challenge only. Every tracked occurrence is bound. No scientific or target admission. No pending data operation.
 
 ## Next action
 
-Compare the input cut with current main and separate program outputs from arrivals. Under BASELINE.md, account for the complete research and evidence populations and qualify relevant Stratbox changes. Check the original intent in the base-ideas user requirements, including sections 4–6, against the three main studies and current constraints. Start the theme map once membership is established.
+Resolve Base and Main in coverage/SRC-001. Complete subject dispositions for the base studies and pilot, original intent including sections 4–6 versus all three main studies, and the historical and current Stratbox comparison. Bind only verified results. Then establish the current mechanism coverage under 05 and set the theme contracts under 11.
 
-## Required context
+## Re-entry
 
-PROGRAM.md, METHOD.md, BASELINE.md, architecture/ENDO-001 and ENDO-002, verification/VRF-001 and ENDO-001. Use the actual owners selected by those contracts.
-
-## Return or blocker
-
-None known for intake. Science precedes WHAT, HOW and the final About.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001 and ENDO-002, verification/ENDO-001 and VRF-001–002. Compare main to T, separating program outputs. No global blocker. Return any membership discrepancy to SRC-001 before dependent use.

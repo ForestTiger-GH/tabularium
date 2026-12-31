@@ -1,0 +1,33 @@
+# Membership and series checks at T
+
+Producer recheck of VRF-001 against coverage/SRC-001. Suitable for the next current-state study and counterexamples. These tests establish no independent publisher assurance, live service health or knowledge-layer verdict.
+
+## Tree and container boundaries
+
+Rebuild T with `git ls-tree -rlz` on a full history. Resolve each path against the selectors independently and compare multisets of (path, mode, object, bytes) in both directions. All 2,530 assigned exactly once, with 2,506 unique blobs, mode 100644 and 4,354,803,507 bytes counting multiplicities. All checked-out lengths and Git blob identities agreed. The tracked index also matched. For a second implementation, sort those tuples lexically by original path and hash tab-separated UTF-8 fields, decimal bytes and LF per tuple. SHA-256 is `d633785dce8294187db37d40b649a3e40345bc6badf05753e4889d2a186cdc11`.
+
+Without writing to the corpus, remove the 16 December 2026 daily Office tuple and separately duplicate it. Each yields exactly one unmatched occurrence on the appropriate side. Change just its path, then separately replace its blob ID at the same path. Each yields one old and one new tuple despite an unchanged total. Against T's parent the late 31 December occurrence appears alone. No pass based solely on a count or the latest link would suffice.
+
+Group all paths by blob. Seventeen repeated identities account for 24 excess occurrences. Eight repeated daily Office identities account for 15. Six paired municipal tables (localities and municipalities in each of 2020, 2021 and 2024) coincide across bulletin and operational channels. Three pairs of annual strategy routes share navigation text across jurisdictions. None warrants deleting an occurrence or counting it as independent corroboration.
+
+Read and CRC-check all entries in 304 workbook packages and 13 ZIPs without executing members. Descend into embedded ZIP signatures. Workbook roots hold 9,331 file and 651 directory entries. The ten municipal bulletins hold 311 and 16, the two regional archives 106 and 32, the pilot 786 and zero. Nested packages add 1,103 municipal and 1,508 regional file entries. No duplicate decoded name within a container. Across all 13,844 entries the SHA-256 of sorted tuples (outer path extended by ! and each enclosing member ordinal, integer ordinal, decoded name, uncompressed length, uncompressed SHA-256) with the same serialization is `1b65a85706216937201e67955e3af142caec18c5c2e515dcb5f5c080e8a36cc5`. Use Python zipfile's default filename decoding. This counts ZIP package parts, not observations. It does not interpret binary document internals.
+
+## Presence versus coverage
+
+- Economic. At the index blob in VRF-001 the keys equal the stated source paths. Recomputed SHA-256 for 333 of 333 indexed sources and 378 of 378 different tables, and all table sizes agree. The reverse difference over all 334 non-control originals is exactly the September 2026 short-term workbook. Its addition and the earlier index commit remain as in VRF-001. There are 315 complete and 18 partial source entries by the index's own labels. No claim about attempts, calendar completeness or parser accuracy follows.
+- Financial. Parsed all eight quarters from 2024 year-end through September 2026 with 15 pairs each. Compare the first three columns including order to each corresponding template, using UTF-8 with BOM handling, semicolon quoting and a raised field limit. All rows have four fields. Both companion control hashes match in all pairs. Excluding headers, 33,198 of 155,280 primary and 17,343 of 263,040 additional fourth fields contain non-whitespace. Those are populated slots, including administrative text. They are neither a fact count nor a disclosure rate.
+- Comparative. The exact two blobs and lines in VRF-001 still distinguish the original 871.0, reclassified 885.2 and new 230.4 billion roubles. Note 3 also gives the offset of −14.2 in other assets and liability changes of −15.2, +1.9 and +13.3. Zero net reclassification across the affected rows does not justify substituting a component. Retain the question's chosen presentation.
+- Output. All four hashes in the November base manifest named in VRF-001 match the parent of the overlay commit. Only the national file changed there. At T the three regional hashes still agree and the national SHA-256 is `fb13f806b0e0f343096d4bf8d6ad6fdc5242cc0c07193ce00f841c398f2f6be2`. A valid base digest is insufficient for the current national answer.
+
+## Every dated direct table
+
+Select the full suffix, parse the literal header and date, enumerate dates within the stated test range, and count distinct header tuples independently of width.
+
+| Selection | Observed population | Exception and consequence |
+| --- | --- | --- |
+| Office daily | 87 dates, 72 blobs. Nine 12-column and 78 nine-column instances. | 36 isolated labels before 9 November 2026, starting 28 March 2020. In 9 November through 31 December inclusive 51 of 53 days exist. 22 November and 2 December are absent. An interval test cannot establish why or prove when automation was effective. |
+| Office monthly | 90 of 90 firsts from July 2019 through December 2026. | Five exact headers. One 11-column group through March 2022 and four eight-column groups including singleton April 2022 and October 2023. Equal width does not certify equal categories. |
+| Legal entities | 179 of 180 firsts from January 2012 through December 2026. | July 2015 is an explicit unavailable Part I stock. Seven header variants with widths 24, 30, 68, 4, 101, 110 and 113 in order of first appearance. June 2019 has only two measures plus two geography fields. January to February 2023 has 93 then 97 data rows despite a shared header. |
+| SME | 125 of 125 months from August 2016 through December 2026, one nine-field header. | The first observation is on the first, the other 124 on the tenth. Neither retrieval time nor month-end alignment follows from the partition. |
+
+On 16, 29, 30 and 31 December the daily table has respectively 2,195, 2,200, 2,198 and 2,198 unique (registration, region label) pairs, 358 registrations each. Summing the published final field over each day's own rows gives 21,128, 21,075, 21,018 and 20,952. Recheck the new occurrence at blob `20d907ef5df918785f6cbf3e34163fbaa2f0e19e`. For registration 1810 the corresponding totals are 139, 142, 142 and 142. Restricting to common pairs gives −1 instead of +3 from the 16th to either the 30th or 31st. The narrower calculation discards real membership changes. These are checks on captured institutions and literal keys, with no bank-only or stable-geography claim.

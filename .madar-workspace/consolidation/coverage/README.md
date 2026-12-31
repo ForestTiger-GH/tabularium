@@ -1,0 +1,3 @@
+# Source coverage
+
+Use SRC-001 to resolve the frozen population, role and membership tests. Follow the subject keys to the applicable source, meaning and exception records. Read verification results at their stated scope. Source admission permits examination only.
