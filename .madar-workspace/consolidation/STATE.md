@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage INTAKE · first working population admitted for examination
+- Stage INTAKE · source dispositions and current mechanisms
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891
-- Next Work 09 · Knowledge Engineering & Synthesis
+- Next Work 06 · Analysis & Modeling
 
 ## Established
 
-Use coverage/SRC-001 and verification/VRF-002 for navigation, selection and challenge only. Every tracked occurrence is bound. No scientific or target admission. No pending data operation.
+The population and checks in 8a314e3 are published. Use coverage/SRC-001–004 for source resolution and scoped challenges, RSL-001 for study selection. No whole-text conservation, layer acceptance or product effect.
 
 ## Next action
 
-Resolve Base and Main in coverage/SRC-001. Complete subject dispositions for the base studies and pilot, original intent including sections 4–6 versus all three main studies, and the historical and current Stratbox comparison. Bind only verified results. Then establish the current mechanism coverage under 05 and set the theme contracts under 11.
+Establish the Capture study in RSL-001. Reconcile Monitor events and Tax mappings with exact historic and current files. Check Office commit provenance, alert failure and recovery. Economic, Financial and Reading are independently eligible. Complete the six Open ranges in SRC-002 under 09 and the reference follow-up at SRC-004 §Reliance. Begin 11 from established membership, keeping pending evidence explicit.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001 and ENDO-002, verification/ENDO-001 and VRF-001–002. Compare main to T, separating program outputs. No global blocker. Return any membership discrepancy to SRC-001 before dependent use.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001 and VRF-001–002. Compare main to T excluding verified program outputs. No global blocker. Return disputed coverage to its source owner before dependent use.
