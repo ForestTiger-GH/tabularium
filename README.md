@@ -1,152 +1,122 @@
 # 📜 Tabularium
 
-Machine-readable corpus of primary public financial, corporate, statistical, and institutional publications, plus documented bridges to canonical high-volume primary datasets.
+Tabularium is an independent, public collection of financial statements, corporate disclosures, economic statistics and institutional research from Russia and around the world. It preserves primary publications alongside machine-readable observations so analysts and AI agents can trace a figure to its source, check what it measures and compare editions.
 
-## Manual economic originals
-
-[Collect economic originals](.github/workflows/collect-economic-originals.yml) runs only on an explicit
-dispatch from public main. Choose a closed observation month range and a family. The default `all`
-covers the required Bank of Russia workbooks, corporate activity reports, project finance, Rosstat
-short-term indicators, regional archives and population publications. The optional `budget` family
-selects nine Ministry of Finance workbooks separately. FNS and service-network captures retain
-their independent direct-to-records routes.
-
-| Mode | Result |
-| --- | --- |
-| `preview` | Check the local inventory and relevant publication listings. Fixed URLs are candidates until downloaded. |
-| `collect` | Retrieve current workbooks and missing dated issues. Keep unchanged bytes and report unavailable issues. |
-| `refresh` | Also recheck retained dated issues for publisher revisions. A format change requires separate review. |
-
-The default range starts in December 2019. The issue calendar includes the months required for
-the opening annual flow and the actual exceptional escrow dates. The end defaults to the last
-closed month in Moscow. Split large requests by family or dates when the 768 MiB batch limit is reached.
-An unavailable issue stays visible in the run summary. A selection with no usable issues fails.
-The run summary lists unavailable issues separately. Expand **Originals by destination** for the selected
-paths, sizes and SHA-256 values. A preview marks the previously saved hash as `prior` when available.
-If another publication moves main, repeat the dispatch on the current revision.
-
-The [collector](scripts/collect_economic_originals.py) loads pinned Stratbox sources outside the checkout.
-Its acquisition job has read access. An independent publishing job validates the manifest digest, base
-commit, byte identities, formats and destinations. Only the exact changed originals and minimal route
-notes are staged. Current workbooks share a publisher directory. Dated publications have one series
-directory. Runtime state and the transfer manifest stay outside the corpus. This workflow does not
-run the records or wiki stages.
-
-## Manual economic records
-
-[Build economic records](.github/workflows/build-economic-records.yml) is the independent second stage.
-Choose a family or use all available collections. The [builder](scripts/build_economic_records.py)
-enumerates local originals. Gaps in an issue calendar do not generate requests or placeholder rows.
-It does not run acquisition, update direct FNS or office captures, or publish workbooks.
-
-| Mode | Work performed |
-|---|---|
-| `update` | Reuse an indexed release when its source and all CSV digests match and its Stratbox revision is current or reviewed for this family. Process new and revised releases. |
-| `rebuild` | Run the selected parsers again from the local originals. Retain identical files unchanged. |
-
-Read the [source-to-table index](data/_registry/economic-records.json) with the
-[public-authority collections](data/records/russia/authorities/). Source paths are relative to
-`data/originals/russia/authorities/`, record paths to `data/records/`. The availability date is the
-first local records build date for these source bytes in Moscow. It does not assert a publisher release date.
-An unchanged digest preserves that date. Check both file digests before reusing a release.
-
-The extraction workers have read-only checkout access. A separate job verifies the files again against
-the same revision and publishes the named paths together. Inspect rejected inputs in the workflow summary.
-A rejected release does not replace an earlier accepted group. Missing originals never trigger deletion.
-
-## Manual economic workbooks
-
-[Build economic marts](.github/workflows/build-economic-marts.yml) is the independent third stage.
-Choose **Run workflow** on public `main`. The [publisher](scripts/build_economic_marts.py)
-reads committed CSVs offline and runs the two Stratbox scenarios on one snapshot.
-The four workbooks replace the current files directly in [wiki](data/wiki/). See the base
-[coverage and provenance manifest](data/_registry/economic-marts/). With `available`, missing
-observations remain blank. With `complete`, any coverage gap blocks publication.
-Neither option runs acquisition, records extraction or a timer.
-
-[Merge macro appendix](.github/workflows/merge-macro-appendix.yml) is a separate manual
-step. Run it after the base build to add the manually supplied appendix to the national
-workbook. It uses only these two XLSX files, preserves the base dates and leaves the
-three regional books unchanged. The next base build replaces the merged workbook.
+**Did a bank’s network grow?** [Bank of Russia records](data/records/russia/authorities/cbr/service-network/) show 139 offices for the bank registered under No. 1810 on 16 December 2026 and 142 on 31 December. In the 27 regions where the bank appears on both dates, the count fell from 139 to 138. Four additional regions contributed one office each to the second total. [Follow the comparison](docs/01-About/03-reader-and-curator-tasks/02-one-day-with-a-saved-selection.md) to see how the choice of regions changes the answer.
 
 ## Where to start
 
-Choose a source and the [form of evidence](data/) you need.
-
-- [Corporate disclosures index](data/_registry/corporate-disclosures.md) — latest reporting and strategy links.
-- [Originals](data/originals/) — selected untouched publisher files.
-- [Readable publications](data/readables/) — [Russia](data/readables/russia/) and [world](data/readables/world/).
-- [Source records](data/records/) — observations by [public authority](data/records/russia/authorities/) and [corporate reporting family](data/records/russia/corporate-disclosures/).
-- [Wiki](data/wiki/) — selected generated outputs, separate from the source corpus.
-
-For older links, see the [address changes](data/#historical-citations).
-
-## Corpus map
-
-This map lists populated material classes and documented source routes.
-
-### Russia
-
-- [Corporate disclosures](data/readables/russia/corporate-disclosures/)
-  - [Financial reporting](data/readables/russia/corporate-disclosures/financial-reporting/) — IFRS, Russian Accounting Standards reporting, and Bank of Russia regulatory bank-reporting bridges.
-  - [Annual reports](data/readables/russia/corporate-disclosures/annual-reports/).
-  - [Operating disclosures](data/readables/russia/corporate-disclosures/operational/).
-  - [Issuer reports](data/readables/russia/corporate-disclosures/issuer-reports/).
-  - [Strategies](data/readables/russia/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
-- [Authorities](data/readables/russia/authorities/)
-  - [Bank of Russia](data/readables/russia/authorities/cbr/)
-    - [Medium-Term Forecast](data/readables/russia/authorities/cbr/medium-term-forecast/).
-    - [Banking Sector Dynamics](data/readables/russia/authorities/cbr/banking-sector-dynamics/) — monthly information-analytical publications on the development of Russia’s banking sector.
-  - [Ministry of Economic Development](data/readables/russia/authorities/ministry-of-economic-development/)
-    - [Socio-Economic Development Forecast](data/readables/russia/authorities/ministry-of-economic-development/socio-economic-development-forecast/).
-  - [Rosstat](data/readables/russia/authorities/rosstat/)
-    - [Social and Economic Situation of Russia](data/readables/russia/authorities/rosstat/socioeconomic-russia/).
-- [Surveys](data/readables/russia/surveys/)
-  - [DOM.RF Analytics](data/readables/russia/surveys/dom-rf-analytics/)
-    - [Largest Mortgage Banks Results](data/readables/russia/surveys/dom-rf-analytics/largest-mortgage-banks-results/).
-  - [Moscow Exchange](data/readables/russia/surveys/moex-exchange/) — index reviews, cumulative trading-volume data, bond-market secondary trading, market-wide trading results, and retail investor activity.
-  - [SPB Exchange](data/readables/russia/surveys/spb-exchange/) — trading results.
-
-### World
-
-- [Corporate disclosures](data/readables/world/corporate-disclosures/)
-  - [Financial reporting](data/readables/world/corporate-disclosures/financial-reporting/) — non-Russian corporate financial statements and admitted financial-reporting filings, including SEC representations where applicable.
-  - [Annual reports](data/readables/world/corporate-disclosures/annual-reports/) — broad annual and integrated corporate reports.
-  - [Strategies](data/readables/world/corporate-disclosures/strategies/) — standalone corporate strategy, development-plan, guidance, outlook, and forecast publications, grouped by publication year.
-- [Authorities](data/readables/world/authorities/) — publications from non-Russian and international public authorities, central banks, statistical agencies, regulators, and similar public bodies.
-- [Surveys](data/readables/world/surveys/)
-  - [Anthropic](data/readables/world/surveys/usa-anthropic/).
-  - [Stanford](data/readables/world/surveys/usa-stanford/) — admitted public-source publications from Stanford University and its units.
-  - [McKinsey](data/readables/world/surveys/usa-mckinsey/) — admitted public publications from McKinsey & Company preserved as source objects of that publisher.
-  - [ICCO](data/readables/world/surveys/icco/) — primary public publications of the International Cocoa Organization.
-
-## Native Rosstat source archives
-
-- [Short-Term Economic Indicators](data/originals/russia/authorities/rosstat/short-term-indicators/) — source XLSX workbooks.
-- [Population of the Russian Federation by Municipalities](data/originals/russia/authorities/rosstat/population-municipalities/) — annual Rosstat statistical bulletins and standalone municipal population tables.
-- [Social and Economic Situation of Russia's Regions](data/originals/russia/authorities/rosstat/socioeconomic-regions/) — original Rosstat regional statistical bulletin archives.
-
-## Source observations
-
-- [Bank-by-region offices](data/records/russia/authorities/cbr/service-network/bank-offices.md) and [monthly territorial offices](data/records/russia/authorities/cbr/service-network/territorial-offices.md) — distinct Bank of Russia source-extracted series.
-- [Legal-entity population](data/records/russia/authorities/fns/1yur/) — FNS Form 1-YUR registered legal entities.
-- [SME register population](data/records/russia/authorities/fns/sme/) — FNS legal-entity and entrepreneur regional counts.
-- [IFRS extracts](data/records/russia/corporate-disclosures/financial-reporting/ifrs/) — paired main and additional observations by reporting period and entity.
-
-## Scope
-
-Retain the publisher's words, numbers, definitions and qualifications. Each series has its own contract. A native file may already be readable, and a direct capture may have no local source copy. A shared column name does not establish comparability across series.
-
-A remote bridge defines how to retrieve a high-volume primary dataset. It preserves the identity of the source and distinguishes reported values, suppression, source unavailability and retrieval failures.
-
-Operational monitoring may read the series directly. Keep calculations, interpretation and cross-series harmonization outside the evidence layers. Downstream systems own integrated databases and analytical marts. Selected public outputs may be published separately with their inputs and methods.
-
-When an original primary publication is no longer publicly accessible, an explicitly documented third-party preservation proxy may be retained to preserve the historical record. Such a proxy must retain its actual provenance and must not be represented as the unavailable primary-source original.
+| Task | Starting point |
+| --- | --- |
+| Find a company report or strategy | [Corporate disclosures index](data/_registry/corporate-disclosures.md). For earlier editions, browse [Russia](data/readables/russia/) or [World](data/readables/world/). |
+| Check the original wording, table or footnote | [Readable publications](data/readables/) and selected [original publisher files](data/originals/). |
+| Load observations into a notebook | [Source records](data/records/) from [public authorities](data/records/russia/authorities/) and [corporate reports](data/records/russia/corporate-disclosures/). For regional data, see [Reading from Stratbox](data/#reading-from-stratbox). |
+| Explore economic indicators | [National and regional workbooks for Russia](data/wiki/) and the [inputs and coverage of each base edition](data/_registry/economic-marts/). |
+| Check a revision or a blank cell | [Worked examples](docs/01-About/02-from-publication-to-answer/) explain a revised Sber comparison and a missing Rosstat value. |
+| Understand the project | [About Tabularium](docs/01-About/) introduces the collection and the [engineering reference](docs/) describes the proposed product. |
 
 ## Data verification notice
 
 > [!WARNING]
 > Tabularium is a source-faithful research corpus and may contain transcription, extraction, parsing, conversion, or source-level errors. Do not rely on the repository as the sole source for material decisions. Verify important information against the original primary source.
+
+## Scope
+
+The [data guide](data/) distinguishes three forms of evidence. A source may appear in just one.
+
+- **Originals** preserve selected files byte for byte.
+- **Readables** preserve the publisher’s words, tables and notes, including native HTML where suitable. For large datasets such as [regulatory bank reports](data/readables/russia/corporate-disclosures/financial-reporting/ras-banks/), retrieval guides document access at the official source.
+- **Records** hold selected observations, including direct captures. Matching column names alone do not establish comparability. Check units, periods, entities and geographic coverage. A blank, a suppressed value, a failed retrieval and a reported zero have different meanings.
+
+Calculations, interpretation and cross-source harmonization belong outside the evidence layers. The [wiki](data/wiki/) holds selected generated products. To cite a result, record the edition and Git revision, then follow the inputs back to the publisher. See [historical citations](data/#historical-citations) for older paths. If the original is no longer available and a third party preserved a copy, cite that copy’s actual provenance.
+
+## Corpus map
+
+### Russia
+
+- [Corporate disclosures](data/readables/russia/corporate-disclosures/) cover [financial reporting](data/readables/russia/corporate-disclosures/financial-reporting/) under IFRS and Russian Accounting Standards, [annual reports](data/readables/russia/corporate-disclosures/annual-reports/), [operating results](data/readables/russia/corporate-disclosures/operational/), [issuer reports](data/readables/russia/corporate-disclosures/issuer-reports/) and [strategies, guidance and forecasts](data/readables/russia/corporate-disclosures/strategies/).
+- [Public authorities](data/readables/russia/authorities/)
+  - [Bank of Russia](data/readables/russia/authorities/cbr/) — [Medium-Term Forecast](data/readables/russia/authorities/cbr/medium-term-forecast/) and monthly [Banking Sector Dynamics](data/readables/russia/authorities/cbr/banking-sector-dynamics/).
+  - [Ministry of Economic Development](data/readables/russia/authorities/ministry-of-economic-development/) — [Socio-Economic Development Forecast](data/readables/russia/authorities/ministry-of-economic-development/socio-economic-development-forecast/).
+  - [Rosstat](data/readables/russia/authorities/rosstat/) — [Social and Economic Situation of Russia](data/readables/russia/authorities/rosstat/socioeconomic-russia/).
+- [Surveys and market reports](data/readables/russia/surveys/)
+  - [DOM.RF Analytics](data/readables/russia/surveys/dom-rf-analytics/) — [Largest Mortgage Banks Results](data/readables/russia/surveys/dom-rf-analytics/largest-mortgage-banks-results/).
+  - [Moscow Exchange](data/readables/russia/surveys/moex-exchange/) — index reviews, trading volumes, secondary bond trading, market results and retail activity.
+  - [SPB Exchange](data/readables/russia/surveys/spb-exchange/) — trading results.
+
+### World
+
+- [Corporate disclosures](data/readables/world/corporate-disclosures/) — [financial statements and regulatory filings](data/readables/world/corporate-disclosures/financial-reporting/), including SEC filings where applicable, [annual and integrated reports](data/readables/world/corporate-disclosures/annual-reports/) and [strategies, guidance and forecasts](data/readables/world/corporate-disclosures/strategies/).
+- [Public authorities](data/readables/world/authorities/) — collection structure for central banks, statistical agencies, regulators and international institutions.
+- [Research and surveys](data/readables/world/surveys/) — [Anthropic](data/readables/world/surveys/usa-anthropic/), [Stanford](data/readables/world/surveys/usa-stanford/), [McKinsey](data/readables/world/surveys/usa-mckinsey/) and the [International Cocoa Organization](data/readables/world/surveys/icco/).
+
+### Source observations
+
+| Source | Collections |
+| --- | --- |
+| [Bank of Russia](data/records/russia/authorities/cbr/) | [Daily bank-by-region snapshots](data/records/russia/authorities/cbr/service-network/bank-offices.md) and [monthly territorial totals](data/records/russia/authorities/cbr/service-network/territorial-offices.md) use different dates and groupings. Also see [corporate debt](data/records/russia/authorities/cbr/debt-0105a/), [new lending](data/records/russia/authorities/cbr/issuance-0104a/) and [project finance and escrow](data/records/russia/authorities/cbr/project-finance/). |
+| [Ministry of Finance](data/records/russia/authorities/minfin/) | Federal, consolidated and regional budget tables. |
+| [Federal Tax Service](data/records/russia/authorities/fns/) | [Registered legal entities (Form 1-YUR)](data/records/russia/authorities/fns/1yur/) and [regional SME register counts](data/records/russia/authorities/fns/sme/). |
+| [Rosstat](data/records/russia/authorities/rosstat/) | Municipal population, short-term indicators and regional industrial production. |
+| [Banks and financial groups](data/readables/russia/corporate-disclosures/financial-reporting/ifrs/) | [Paired IFRS extracts](data/records/russia/corporate-disclosures/financial-reporting/ifrs/) by entity and period. The companion adds observations and review notes to the main extract. |
+
+### Native Rosstat source archives
+
+- [Short-Term Economic Indicators](data/originals/russia/authorities/rosstat/short-term-indicators/) — original XLSX workbooks.
+- [Population of the Russian Federation by Municipalities](data/originals/russia/authorities/rosstat/population-municipalities/) — annual bulletins and municipal tables.
+- [Social and Economic Situation of Russia’s Regions](data/originals/russia/authorities/rosstat/socioeconomic-regions/) — regional bulletin archives.
+
+## Documentation and product design
+
+Use [Science](docs/06-Science/) to assess evidence, compare periods and interpret revisions. For the target product, follow the [requirements](docs/02-What/) through [operating procedures](docs/03-How/), [architecture](docs/04-Architecture/) and [low-level design](docs/05-LLD/).
+
+The proposed system uses [GitHub Actions and Git history](docs/03-How/08-recovery-and-reassessment/) to run public checks without a dedicated server. It would publish [Tabularius bulletins on GitHub Pages](docs/05-LLD/04-editions-and-delivery/). Readers would use [Explorer](docs/05-LLD/05-reading-and-assistance/) to save and revisit comparisons, with optional access to a local assistant via the Model Context Protocol (MCP). For the automation implemented in this repository, see the [workflows](.github/workflows/).
+
+## How the collection is updated
+
+Scheduled workflows [capture daily office counts](.github/workflows/capture-cbr-offices.yml), [check monthly territorial releases](.github/workflows/capture-cbr-offices-reg.yml) and [monitor publications and collect tax statistics](.github/workflows/publication-monitor.yml). The economic workbook pipeline uses separate manual runs. Collection, extraction and workbook generation each use a pinned revision of Stratbox.
+
+<details>
+<summary><strong>Manual workflows for economic originals, CSV records and workbooks</strong></summary>
+
+Run each stage separately on the public repository’s `main` branch. Completing one stage does not start the next. The tax and office series have their own direct capture workflows.
+
+### Manual economic originals
+
+[Collect economic originals](.github/workflows/collect-economic-originals.yml) accepts a family and a range of closed observation months. The default `all` covers Bank of Russia workbooks, corporate lending by industry, project finance, Rosstat indicators, regional archives and population publications. Select `budget` separately for nine Ministry of Finance workbooks.
+
+| Mode | Result |
+| --- | --- |
+| `preview` | Check the local inventory and publication listings. Fixed URLs remain candidates until downloaded. |
+| `collect` | Retrieve current workbooks and missing dated issues. Keep unchanged bytes and report unavailable issues. |
+| `refresh` | Also recheck retained dated issues for publisher revisions. A format change requires separate review. |
+
+The default range starts in December 2019 and ends with the last closed month in Moscow. The calendar includes the months needed for the opening annual flow and handles exceptional escrow dates. Split requests by family or dates at the 768 MiB batch limit.
+
+Expand **Originals by destination** in the run summary for paths, sizes and SHA-256 values. A preview marks a saved hash as `prior`. The summary lists unavailable issues. A selection with no usable issues fails.
+
+The [collector](scripts/collect_economic_originals.py) has read-only access to the repository and loads Stratbox outside the checkout. A separate publishing job verifies the manifest, base commit, bytes, formats and destinations before staging changed originals and necessary directory notes. If another publication advances `main`, repeat the dispatch on the current revision.
+
+### Manual economic records
+
+[Build economic records](.github/workflows/build-economic-records.yml) reads retained originals. Choose a family or all available collections. The [builder](scripts/build_economic_records.py) leaves calendar gaps open without fetching files or adding placeholder rows.
+
+| Mode | Result |
+| --- | --- |
+| `update` | Reuse an indexed release when its source and all CSV digests match and its Stratbox revision is current or reviewed for the family. Process new and revised releases. |
+| `rebuild` | Rerun the selected parsers on local originals. Preserve identical files. |
+
+In the [source-to-table index](data/_registry/economic-records.json), resolve source paths under `data/originals/russia/authorities/` and table paths under `data/records/`. Check both digests. The availability date records the first local build in Moscow for those source bytes. The publisher’s release date can differ.
+
+Read-only workers extract the tables. A separate job verifies and publishes the named paths together. Inspect rejected inputs in the workflow summary. Rejected releases and missing originals leave earlier accepted tables intact.
+
+### Manual economic workbooks
+
+[Build economic marts](.github/workflows/build-economic-marts.yml) reads committed CSVs offline. The [publisher](scripts/build_economic_marts.py) runs two Stratbox scenarios on one snapshot and replaces the national workbook and three regional workbooks (monthly, quarterly and annual) together. With `available`, missing observations remain blank. With `complete`, any coverage gap blocks publication.
+
+[Merge macro appendix](.github/workflows/merge-macro-appendix.yml) optionally adds the supplied appendix to the national workbook, preserving the base dates and all three regional books. Repeat this step after each base build if you need the additional series.
+
+</details>
 
 ## Licensing
 
