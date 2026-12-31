@@ -20,11 +20,17 @@ A required read of another element may use an immutable, verified result of the 
 
 | Zone | Permitted contents and effects | Failure signal |
 | --- | --- | --- |
-| Public Git | Collection contracts, public evidence, dated decisions and references to exact issued products. Only the operation journal's controlled writer can move the public reference. | A different predecessor forces reconciliation. |
+| Public Git | Collection contracts, approved public check receipts, irreversible public attempt decisions, dated issues and public evidence. Only the operation journal's controlled writer can move the public reference. | A different predecessor forces reconciliation. |
 | Isolated worker | Pinned input, qualified code and local resources, disposable candidates and diagnostics. Network only for an admitted acquisition. | A missing dependency stops the affected operation. No deployment or channel credential enters this zone. |
-| Restricted operator | Mandates, private jobs, audience and reply evidence under separate custody. Credentialed jobs receive only their allowed action and an already verified proposal. | An expired grant stops new effects. Record any existing result before another attempt. |
+| Protected job | A temporary trusted job performs the exact approved transition. A public attempt must be safe to acknowledge openly. For confidential decisions use only eligible passive private GitHub custody with all Actions disabled there. | An expired grant or unavailable required custody stops new effects. Record an existing result before another attempt. |
 | Derived storage | Versioned analytical partitions, search and build products, explicitly retained packages. Each has a manifest and an independent recovery route or stated loss. | A checksum or context mismatch isolates the item. |
 | Public client | Approved static projection, cited edition, optional local cache and a private selection. The site host has no analytical or submission role. | A changed or unavailable dependency limits only the corresponding assertion. |
+
+Run the seven workflow families on standard GitHub-hosted runners in the public repository. No dedicated server, continuously running database, private runner, separate scheduler or listening service belongs to this system. A release entry, a scheduled review and an on-demand query are independent starting points. The local reader exits with its session.
+
+**Public route.** The coordinator hands an assignment and a selected cutoff to the worker. A protected job checks the returned material and uses the journal contract to add only authorised facts to the public history. Fresh jobs reconstruct the remaining positions, issue, build and dispatch from those facts. The static publisher and the delivery desk must each obtain a single-use attempt decision through the journal before contacting an outlet. They report their outcomes separately. No long-running intermediary is needed. A perpetual private queue would unnecessarily make the public path depend on its availability.
+
+**Confidential route.** The same journal contract binds one authorised history per act. No private act can fall back to a public entry. Only the public release decision controls the edition. A separately authorised transfer reads that public identity and keeps private handling evidence in its own approved history. There is no cross-repository atomic change. When custody, permission, metadata protection or evidence is insufficient, refuse the affected use. Public service does not wait for private receipt storage.
 
 The journal arbitrates the recorded effects. It cannot grant delivery, revoke copies, force a host to expose an edition or turn an editor into an independent reviewer. Every writer reports its actual observation after the attempt. Join records by occurrence and target. Never infer an effect from the initiating workflow's final status.
 

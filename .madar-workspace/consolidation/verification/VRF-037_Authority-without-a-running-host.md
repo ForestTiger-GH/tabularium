@@ -1,0 +1,9 @@
+# Which owner survives when the runner disappears?
+
+**Work 26 · PASS for architecture 1fea38c7cda0c7abe241944c3f6443c2f5aaaf21** under DEC-018, VRF-035 and 036. Work 25 kept responsibilities stable and reassigned their execution. One journal contract governs a history selected for each act. The coordinator derives the ledger on demand. A dedicated service is no longer a prerequisite. This view resolves the joint decision about which history can prove which fact.
+
+Rebuild the definitions from the whole WHAT, HOW and product architecture. All 96 duties and 109 allocations resolve. There are 18 elements, 118 protected allocation uses and the same 73 required directed exchanges. Only the journal and coordinator acquire 007016 directly. Lifting a private read into a public receipt or treating the coordinator as authorised to release would defeat that split. The assistant still consumes 006009 on the session-only branch. Retain the five complete family checks in VRF-028, including all three external entry points.
+
+J9. Remove every working volume. Recompute the public due set from agreements, terminal facts and actual history. The coordinator, office, watch, economic and report roles have a direct port to the journal. Both public outlet roles require it. A committed issue survives a lost channel reply. The frozen bulletin before deployment and observed exposure before transfer still break the apparent cycle. The private store has no role in hosting the page, reconstructing a public duty or authenticating the visitor. A private-repository workflow or a hidden continuously running queue would fail. A permanent external operator would add an uncommissioned owner.
+
+Author review using a new adversarial scenario, relation reconstruction and separate role reading. No independent reviewer or GitHub execution. Demonstrate the actual single-use boundary, job privileges, history lookup and interrupted outcomes at LLD before further reliance.

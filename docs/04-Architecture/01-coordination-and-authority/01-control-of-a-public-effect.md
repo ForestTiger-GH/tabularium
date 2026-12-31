@@ -16,21 +16,21 @@ A timer finds a reporting window. The coordinator creates a durable position and
 
 ## 2. Operation and effect journal
 
-Custodian and release authority. Own the public decision, predecessor, material roots and amendment history in the controlling Git repository. The protected operator keeps restricted intents in a separate durable store.
+Custodian and release authority. Own the public decision, predecessor, material roots and amendment history in the controlling Git repository. A protected job operates the journal for a single transition. Permanent state consists of accepted Git records. A confidential act requires an isolated, passive private history. There is no operator process between jobs.
 
 | Element | Provided contract | Protected HOW decisions |
 | --- | --- | --- |
-| ARC-TAB-A01-008001 | **P01.** A writer submits an exact scope, manifest and grant against one predecessor. Return a committed witness, an unchanged result, a superseded request or an unresolved effect. Read status by original identity without resubmitting. | ARC-TAB-A01-000001, ARC-TAB-A01-000002, ARC-TAB-A01-004002, ARC-TAB-A01-005002, ARC-TAB-A01-005014, ARC-TAB-A01-007003, ARC-TAB-A01-007012, ARC-TAB-A01-007015 |
+| ARC-TAB-A01-008001 | **P01.** A writer submits an exact scope, manifest and grant against one predecessor. Return a committed witness, an unchanged result, a superseded request or an unresolved effect. Read status by original identity without resubmitting. | ARC-TAB-A01-000001, ARC-TAB-A01-000002, ARC-TAB-A01-004002, ARC-TAB-A01-005002, ARC-TAB-A01-005014, ARC-TAB-A01-007003, ARC-TAB-A01-007012, ARC-TAB-A01-007015, ARC-TAB-A01-007016 |
 
 **Boundary test.** Contest two successors. Reconcile ancestry and actual payload after an ambiguous reply. No implicit grant through a subordinate job.
 
 ## 3. Assignment coordinator
 
-Curator owns agreements, calendars, manual work and the durable due ledger. Hosted jobs are disposable executors. The coordinator can request an effect only under an applicable standing or specific decision.
+The curator owns agreements, calendars and manual work. Each public GitHub Actions run reconstructs the due ledger from accepted schedules and receipts. Checkpoint facts pass through the journal. Hosted workers are disposable. The coordinator can request an effect only under an applicable standing or specific decision.
 
 | Element | Provided contract | Protected HOW decisions |
 | --- | --- | --- |
-| ARC-TAB-A01-008002 | **P01.** A timer or curator supplies a scope and cutoff. Issue bounded assignments, collect receipts per position and report coverage to the curator and bulletin editor. After any restart compare due with completed. | ARC-TAB-A01-000004, ARC-TAB-A01-000010, ARC-TAB-A01-000012, ARC-TAB-A01-007004, ARC-TAB-A01-007013 |
+| ARC-TAB-A01-008002 | **P01.** A timer or curator supplies a scope and cutoff. Issue bounded assignments, collect receipts per position and report coverage to the curator and bulletin editor. After any restart compare due with completed. | ARC-TAB-A01-000004, ARC-TAB-A01-000010, ARC-TAB-A01-000012, ARC-TAB-A01-007004, ARC-TAB-A01-007013, ARC-TAB-A01-007016 |
 
 Required exchanges under the stated operation.
 

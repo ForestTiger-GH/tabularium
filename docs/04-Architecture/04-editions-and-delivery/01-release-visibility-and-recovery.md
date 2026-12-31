@@ -57,7 +57,7 @@ Required exchanges under the stated operation.
 
 ## 4. Bulletin and delivery desk
 
-Bulletin editor owns the issue and revision chain. A restricted dispatch operator owns audience, consent, outbox, claim and reply. Channel owns transport acceptance.
+Bulletin editor owns the issue and revision chain. A protected dispatch job applies audience and consent decisions and records the claim and reply in the journal authorised for that audience. Its machine can disappear after any step. Channel owns transport acceptance.
 
 | Element | Provided contract | Protected HOW decisions |
 | --- | --- | --- |
