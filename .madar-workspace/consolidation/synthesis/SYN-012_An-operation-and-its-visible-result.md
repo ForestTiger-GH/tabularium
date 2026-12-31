@@ -1,0 +1,14 @@
+# Which completed act can the next participant rely on?
+
+Work 11, 12 and 10 on DEC-010. Reopen SYN-001–011 only at the intersections below. Bind SRC-029–030 and RSL-010 to 6b01c54 and their stated dates. The question joining the original 57 intent units, all three main studies, 022, 023 and the actual paths is what a consumer can safely reuse after a change. Do not count pilots and the reports of those pilots twice.
+
+| Concern and source | Competing readings and distinguishing case | Disposition for deeper design |
+| --- | --- | --- |
+| Daily work · SRC-003, DEC-010 A | Repeating a full instruction or a standing profile with a checkpoint. Changing the first extraction defeats naive continuation. | Retain one command per decision and bind saved work to profile, issue and dependency versions. Require a distinct second reader where promised. |
+| Processing · SRC-004, 029, SYN-009 | Separate triggers can succeed on different revisions. Availability of a helper or a passing example cannot admit another format. | Keep working scope, require explicit handoffs and a capability trial per family and form. Local interim reading remains labelled. |
+| Custody · M1 and M2 in SRC-003, RSL-010 | Shared typed columns save space but can conceal a shifted heading. A global latest index hides an absent issue. | Require extraction against the dated physical schema and an independent membership obligation before harmonisation. Prefer cheap text for compact exchange, measure analytical and public projections separately. |
+| Public reads · 022, 023 sections 2–7, M3, SRC-030 | A static client can answer bounded reads. It cannot provide an always-running tool process. T04 without edition could silently resolve another occurrence. | Preserve seven jobs including two T05 reads. Require edition and access scope throughout. Prefer local optional transport, with deterministic direct reads in its absence. |
+| Issuance · M3 and RSL-005 | Monitor may send before checkpoint. Tax flows may issue first. Neither supplies one complete account of a check. | Separate accepted source events, editorial issue, public visibility and receipt. Require a durable work identity and one bounded issue per changed check, including failures. |
+| Return · SYN-008, VRF-021, new archive inquiry | A matching previous digest permits byte sharing. It cannot prove the same occurrence or renewed permission. | Preserve every transition, selected members, omissions and the previous read path. Block only acts with missing authority or evidence. |
+
+The counterfactual is a public answer assembled from a changed workbook, an old identity index and an acknowledged message. Each carrier could pass a local check. The set still lacks a common edition. Make the selection and effect boundaries explicit before assigning detailed consumers. Existing limitations in QST-001 continue. No dependency here establishes a right, real-world equivalence or production service.

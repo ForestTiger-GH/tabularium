@@ -1,0 +1,22 @@
+# How to find and change a decision
+
+Work 13 under DEC-010. Bind the relocated reference at 6b01c54, SYN-012 and the independent expectations in verification/ENDO-003. Retain ENDO-001–003 outside the extensions here. One English corpus. Preserve all prior decisions and subjects with Science at 06. Separate the question a reader asks from which mechanism has to change.
+
+## Ownership and routes
+
+- Science 09 extends the explanation of physical and presentation losses. WHAT 06 and 07 own the requested ordinary day, static read and operational limits. HOW 07 and 08 join already defined mechanisms into positive operational paths. About 03 gives shortcuts with status. Review the entire corresponding layer against new dependencies before admission.
+- 04-Architecture owns collaborating elements and their inputs, authority and outcomes. Use numbered topics for coordination, evidence, analysis, release and reading. Keep state with its deciding participant and use a typed handoff for shared work. Trace to all applicable HOW allocations directly. Distinguish the role operating a service from authority for the effect.
+- 05-LLD uses numbered subjects for the same five practical questions. Separate decisions by what can change independently. Begin with identities, storage, qualification and effect control, then acquisition and review, computation and editions, and reader, bulletin and operating surfaces. Do not couple numbering to headings. A short job route and a change route must work without the workspace. Each article owns its positive sequence, exceptions, examples, outcome and discriminating checks. The nearest separate dependency file owns all formal direct LLD uses for those consumers.
+- From the docs root choose the task, then the topic README. For implementation questions find an exact decision by literal term, then open its mechanism and the linked dependency section. For an incident begin with the last observable effect. Give a shortcut for the engineer as well as a curator and reader. Use directory navigation for catalogues. Article links can point to related articles or exact sections.
+
+## Address contract
+
+Search of the predecessor and decisions reveals no previously issued LLD addresses and no allocations outside the eight HOW blocks. Keep these blocks and duty reservations. Reserve TAB A01 allocations 008001 through 008999 for distinct collaborating elements, LLD 000001 through 000999 for this assembly under controller ownership. Persistent six-place names use the specialised prefix, code, series, number and descriptive subject. No second index. Preserve identifiers on move and revision. Split by retaining the original meaning at its owner with explicit successors or retire the address permanently. Record any retirement in decisions. No number geography implies dependency.
+
+Use local R for decision rules, P for ports, I for invariants and V for tests as separately consumed. Full first-column declarations or explicit member definitions identify them once. In separate dependency tables bind TAB/A01, the same repository cut, configuration and exact condition. A and L short names use unpadded positive integers. Bare # members resolve only against the declared local owner. From consumes To. State the role and force. Expand comma lists as a Cartesian product only for identical meanings. Keep checks separate. No ranges, paths as identity or implied parent expansion. Qualify external versions at the interface contract. Exact anchor links are part of the assembly.
+
+For reverse change lookup scan every partition and allocation including member targets, retaining conditions, force and edition. Recover incoming facts, then upstream consumers recursively with a visited set including the variant. Keep cycle-closing facts. Match actual uses and expected roles independently. Publish amended owners, links and mapping together. Reassess also missing, new and newly excluded members. Do not let a cached inversion establish completeness.
+
+## Review and stop
+
+Freeze by Git tree at each gate. Compare against original expectations, earlier accepted scope and current inputs. Require an adverse witness and a normal witness for every decision family. Separate blocked external effects from indeterminate design. Return to the earliest defective owner and qualify any dependent use. A result with a missing mechanism, conflicting owner, unbounded variant or unreachable decision cannot proceed as complete.

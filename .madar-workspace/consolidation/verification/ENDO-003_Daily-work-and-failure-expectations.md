@@ -1,0 +1,18 @@
+# Expected decisions before examining the proposed design
+
+Derive from DEC-010 A–F, SRC-003 intent, operational paths SRC-029, the thirteen jobs at HOW 05/02 and prior ENDO-001 C01–15. Use at 14, 26, 18 and 21. Keep the prior two-form quarter oracle unchanged. Count distinct acts and handoffs, including absences. A successful chart alone cannot satisfy an evidence request.
+
+| Key | Stimulus and required cooperation | A plausible wrong effect to detect |
+| --- | --- | --- |
+| D1 | Profile and calendar to scheduled and manual work to least-privilege job and result ledger. Account for all ten old routes, helpers, inline probes and four separate approvals for data, visibility, delivery and retry. | A missed slot vanishes, a late replay takes over or the publisher retriggers its own intake. |
+| D2 | Resolve original, native representation, direct record, bridge, evidence, context, registry and revisions. Round trip wide and short data by field and original address. | A width-truncated comparison passes, a missing item turns zero or an old alias inherits current meaning. |
+| D3 | Daily bank and monthly territory to dated keys, tax releases, page and attachment watcher, feed changes into a bounded check. Reconcile failure and unchanged. | Confuse clock, district, checkpoint, replacement or notification. |
+| D4 | World and Russian publication to profile, main, extra, second agent, events, forecast and correction. Resume after an upstream change. | Omit a late call, collapse EPS meanings, leak a future actual or let review approve its own claim. |
+| D5 | All thirteen jobs, exact caller, method and two forms with resources and rights, trial oracle and rollback. | A shared wrong number, missing dictionary or previously accepted reader for a new layout passes. |
+| D6 | Mapping and definitions to dated cohort, Universe, lossless comparison, aligned books, appendix and impact. | A new entrant is invisible, CH46 stays fixed or nine months turn into one. |
+| D7 | Independent approvals to expected-head effect and subsequent observed state. Compete, correct, lose reply, revert bytes, recover or withdraw. | A later check reissues, restores a revoked link or treats two similar contents as one act. |
+| D8 | Static artifact to desktop and phone, bilingual search, evidence, accessible chart, export and correction. Budget bytes, reads, builds and traffic. | Page deployment consumes repository docs, stale June appears as July or a missing block is read from another edition. |
+| D9 | Same saved question through seven typed jobs, plain Python, download, optional local tools and bounded assistant. | Credentials or arbitrary commands escape, a stale cursor passes, unavailable evidence generates confident prose. |
+| D10 | All saved source outcomes to one check publication, long history and bounded channel summaries. | A partial check looks complete, correction erases history or an ambiguous delivery repeats. |
+
+Exercise eight journeys separately. J1 is VRF-002 registration 1810 on December 16 and 31 plus a simulated new entrant. J2 uses the two real Sber meanings and repeated occurrences alongside the separate instructional example. J3 uses revised July and missing September. J4 uses the displaced national row and unchanged regions. J5 challenges both forms, J6 competing and ambiguous effects, J7 one answer on four surfaces with partial losses, J8 partial coverage, long issue, uncertain delivery and correction. Use the actual historical and latest evidence where distinct. Expect independent manual outcomes before reading implementation detail. Confirm no privileged effect occurs just by asking.

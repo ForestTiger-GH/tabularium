@@ -9,3 +9,5 @@ For observed behavior start with the question in RSL-001. RSL-002 traces economi
 For direct evidence behind the explanations, use the Science source-use partition for the numbered subject. Add four to the subject number to locate its SRC number. Use the article number, section and claim to reach the specific object, observation or derivation.
 
 For the proposed obligations use RSL-007 and SRC-014–020 in subject order. For the proposed mechanisms use RSL-008 and SRC-021–028. The actual relations are in the defining passages of their respective editions. Use the original disposition and the adverse case when testing a change.
+
+For dispatch paths and changes use SRC-029. For external interface conditions use SRC-030. For the storage and transfer comparison use RSL-010.
