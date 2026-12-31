@@ -2,7 +2,7 @@
 
 **Work 12 · Method reviewer · 09.** A method can be stable across two ways of running it if the eligible inputs, treatment, results, findings and reasons to decline are stable for the intended use. The deployable object, runtime and permitted use can still differ. The evidence supports several precisely identified direct dependencies. It does not establish a qualified autonomous derivative for any family examined here.
 
-Use synthesis/RSL-001 at ed17d5a, T, S and the producer history in coverage/SRC-001–004 through 00bae52 with the S1 supplement. Use coverage/RSL-002–005 for the current host paths. B, D, S and Y numbers here refer to M3 `2–3 and 15, with the supporting studies and original U wording in SRC-003. The controlling direction is the commission and architecture/ENDO-002.
+Use synthesis/RSL-001 at ed17d5a, T, S and the producer history in coverage/SRC-001–004 through 00bae52 with the S1 supplement. Use coverage/RSL-002–005 for the current host paths. B, D, S and Y numbers here refer to M3 sections 2–3 and 15, with the supporting studies and original U wording in SRC-003. The controlling direction is the commission and architecture/ENDO-002.
 
 ## Who owns the method and who owns the issue?
 

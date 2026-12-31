@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage SYNTHESIS · cross-theme challenge
+- Stage SYNTHESIS · post-theme reconciliation
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S1 in coverage/SRC-004
-- Next Work 22 · Evaluation, Verification and Challenge
+- Next Work 10 · Knowledge Engineering and Synthesis
 
 ## Established
 
-Five results through 00bae52. All ten SYN results are now available for gap checks and reconciliation. Use SRC-004's S1 return for SYN-003 and 008. Keep 0104A and 0104D distinct pending the evidence in QST-001. No maintained layer, operational action, redistribution right or execution parity admitted.
+Ten thematic syntheses through e3a2a1d challenged in VRF-005–006. Use the corrected readings of 006–010 and questions/QST-001 in this revision. Preserve competing issuance parents, the fifth agricultural input, tie policy, decision precision and separate recovery capabilities. No maintained layer or actual runner parity admitted.
 
 ## Next action
 
-Challenge the ten rows of synthesis/RSL-001 in both directions. Check all C01–15 and the question pool, especially the different issuance parents, substitution with identical values and recovered evidence under limited access. Route any gap, then reconcile the exact results under 10. Only then take the knowledge structure through 13 and 14.
+Bind this revision of synthesis/RSL-001 and SYN-001–010. Reconcile cross-theme premises, evidence dependence, conflicts and downstream use under 10. Record the reliance decision, then test the knowledge architecture under 13 and 14.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–004, coverage/SRC-001–004, coverage/RSL-001–005 and synthesis/SYN-001–010. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11.
+Use PROGRAM, METHOD, BASELINE, architecture/ENDO-001–002, verification/ENDO-001, VRF-001–006, coverage/SRC-001–004 and coverage/RSL-001–005. Compare main to T excluding verified program outputs. No global blocker. Return disputed inputs to coverage, changed assignments to 11 and a failed premise to its theme.
