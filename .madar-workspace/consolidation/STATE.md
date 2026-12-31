@@ -1,18 +1,14 @@
 # Tabularium Architecture and LLD
 
-- Status ACTIVE
-- Stage AUDIT · submitted complete reference
-- Work 21 · programme, engineering coverage and standalone use
-- Basis DEC-010 and BASELINE, with later changes explicitly qualified
+- Status COMPLETE
+- Stage AUDIT · documentation accepted through LLD
+- Work 21 PASS in VRF-041, controller decision DEC-021, Work 04 reconciled
+- Scope DEC-010 and DEC-017. No separate server or operational grant.
 
 ## Established
 
-VRF-040 passed for docs e2aa0f238d194ca00a97b4992f7090027c1506d8. The only changes after DEC-020 within docs are About and its root route. Verification/ENDO-004 identifies the submission.
+Accepted main submission ff13456b511c642509c6e20f7d2e245689f4f7b2, docs e2aa0f238d194ca00a97b4992f7090027c1506d8. DEC-018–020 and VRF-040 bind all six sections. The commit introducing DEC-021 closes the programme without changing docs. No outstanding documentary return. QST-001 limits actual uses.
 
-## Next action
+## Next entry
 
-Audit the commit introducing verification/ENDO-004. Check history, original and revised scope, dependency and failure controls, isolated export and external cut. Record the finding separately, resolve any return, then reconcile under Work 04.
-
-## Re-entry
-
-Read PROGRAM, METHOD, BASELINE, DEC-009–020, architecture/ENDO-004, verification/ENDO-001 and 003–004, VRF-023–040, SRC-029–032, RSL-010–012, SYN-012–013 and QST-001. Verify the introducing commit and any input delta before resuming. No programme blocker. QST-001 limits actual operations.
+Verify that commit and its parent on main. Read PROGRAM, METHOD, BASELINE, DEC-021 and VRF-041. Compare new inputs against T, SRC-029–032 and the later screen in VRF-041. No action on an unchanged basis. On substantive change use Work 04 to locate the first affected owner, including newly eligible members. Use architecture/ENDO-004 and verification/ENDO-001, 003 and 004 to recheck dependent results before replacing the decision.

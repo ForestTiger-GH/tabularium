@@ -9,4 +9,4 @@ Start at `STATE.md` to restore the next action. Use `PROGRAM.md` for authority a
 - [Verification](verification/) supplies discriminating cases and bounded checks for the next review.
 - [Decisions](decisions/) limit the use of each assessed result.
 
-Follow DEC-009 for the completed reading edition and DEC-010 for the design extension. Use the current checkpoint to reach the specific subject in progress. Keep public documentation readable on its own.
+Follow DEC-009 for the completed reading edition and DEC-010 for the design extension. For the accepted engineering reference without a separate server, use [the final audit](verification/VRF-041_Final-engineering-audit.md) and [the acceptance decision](decisions/DEC-021_Accept-the-engineering-reference.md). The checkpoint describes selective re-entry. Keep public documentation readable on its own.
