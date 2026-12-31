@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage ABOUT · selective return from AUDIT
+- Stage AUDIT · final composed claim
 - Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
-- Next Orientation under ENDO-003 · Communication and Documentation
+- Next Work 21 · Evaluation, Verification and Challenge
 
 ## Established
 
-VRF-020 and DEC-008 admit the clarified owners for orientation. VRF-017 still stands at 002878d. No global blocker.
+DEC-007–008 admit the corrected roles. RSL-009 binds the introduction and clean reading at docs be38bfa93bac4894d5e0d0f3dc4d7a56ac3571a8. No closure decision or global blocker.
 
 ## Next action
 
-Recheck the guide, especially the IFRS route, on these exact versions. Freeze the resulting claim for Work 21 and preserve the original reader trial at caa1c0f.
+Audit the full current claim in verification/ENDO-002, including the two returns, reader routes and evidence recovery. Establish a separate finding before decision. Return a failure to its earliest owner.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, architecture/ENDO-003, DEC-003–008, VRF-009, 012 and 014–020, RSL-002, RSL-006–009, SRC-010–011, SRC-016, SRC-018, SRC-022, SRC-025–026, SRC-028 and QST-001. Restore only checked uses under DEC-006–008. Resume Work 21 at verification/ENDO-002 on the revised whole.
+Use PROGRAM, METHOD, BASELINE, DEC-001–008, architecture/ENDO-001–003, verification/ENDO-001–002, VRF-001–021, coverage through SRC-028 and RSL-009, SYN-001–011 and questions/QST-001. Recheck changes against the admitted inputs and later observations in VRF-015, 018 and 021.
