@@ -1,5 +1,7 @@
 # Tabularium
 
+Start with [About Tabularium](01-About/). See [what is available](01-About/01-purpose-and-scope/), try [two worked questions](01-About/02-from-publication-to-answer/) or [find your task](01-About/03-reader-and-curator-tasks/).
+
 Use [the target definition](02-What/) to find what the proposed product owes a reader, who may decide and what happens if a service fails. Begin with [the corpus and its participants](02-What/01-corpus-and-participants/) or go directly to [selection and analysis](02-What/04-selection-and-analysis/) for a disputed comparison.
 
 For an operating question, open [the proposed mechanisms](03-How/). Before reusing software, check [processing and compatibility](03-How/05-processing-and-compatibility/). After a lost reply, changed input or service failure, use [recovery and reassessment](03-How/08-recovery-and-reassessment/).

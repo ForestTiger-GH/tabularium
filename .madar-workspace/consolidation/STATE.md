@@ -1,18 +1,18 @@
 # Tabularium documentation checkpoint
 
 - Status ACTIVE
-- Stage ABOUT · reader orientation
-- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S8 through coverage/SRC-004
-- Next orientation contract · Communication and Documentation
+- Stage AUDIT · composed reference
+- Cut T 85e784eefc91d3703603f3041578b2556fb11891, S9 through coverage/SRC-004
+- Next Work 21 · Evaluation, Verification and Challenge
 
 ## Established
 
-After VRF-013's return, HOW d21406b79d23b11f01c5a4df22545b23675e7168 passed VRF-014. DEC-005 admits the full revision at c537862 for orientation alongside DEC-003 and DEC-004. No operational admission.
+DEC-003–005 admit the explanatory, definition and mechanism revisions. RSL-009 binds the three orientation subjects and exact docs tree 1ce11a33cef3822eb2d14d8c7125c570fde1fa69 offered for audit. No closure decision.
 
 ## Next action
 
-Derive the three About subjects. Check observed scope and target status, disclosure and statistical examples, and task routes. Prepare the exact composed candidate for Work 21.
+Audit the full claim in verification/ENDO-002 with the current programme evidence, clean reader edition and reverse lookup. Establish the finding before any repair or decision. Keep the last accepted layers available within their limits.
 
 ## Re-entry
 
-Use PROGRAM, METHOD, BASELINE, DEC-001–005, architecture/ENDO-001–003, verification/ENDO-001 and VRF-001–014, coverage through SRC-028, SYN-001–011 and questions/QST-001. Check deltas excluding program outputs. No global blocker.
+Use PROGRAM, METHOD, BASELINE, DEC-001–005, architecture/ENDO-001–003, verification/ENDO-001–002 and VRF-001–014, coverage through SRC-028 and RSL-009, SYN-001–011 and questions/QST-001. Check deltas excluding program outputs. No global blocker.
