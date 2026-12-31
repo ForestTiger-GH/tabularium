@@ -3,3 +3,5 @@
 Use SRC-001 to resolve the frozen population, role and membership tests. Follow the subject keys to the applicable source, meaning and exception records. Read verification results at their stated scope. Source admission permits examination only.
 
 For the early proposals and experimental readers use SRC-002. For the scope of each request and its later reassessments use SRC-003. Resolve processing revisions and previously published results through SRC-004.
+
+For observed behavior start with the question in RSL-001. RSL-002 traces economic releases through the national overlay. RSL-005 follows dated captures, monitor checkpoints and publication journals. Use verification/VRF-003 to distinguish a re-extraction, field migration and delivery.
